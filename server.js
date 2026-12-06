@@ -8,6 +8,10 @@ const app = express();
 
 app.use(cors());
 app.use(express.json());
+const path = require("path");
+
+// Mostrar el frontend
+app.use(express.static(path.join(__dirname)));
 
 // Conexión con MySQL
 const db = mysql.createPool({
