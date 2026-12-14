@@ -11,6 +11,7 @@
     <link rel="stylesheet" href="css/entrada.css">
     <script src="js/entrada.js" defer></script>
     <script type="module" src="js/proteger.js"></script>
+    <script type="module" src="js/cerrar-sesion.js"></script>
 </head>
 
 <body>
@@ -82,9 +83,18 @@
                     <h1>Registrar entrada</h1>
                 </div>
 
-                <div class="user-info">
-                    <span class="user-indicator"></span>
-                    Almacén
+                <div class="topbar-actions">
+
+                    <div class="user-info">
+                        <span class="user-indicator"></span>
+                        Almacén
+                    </div>
+
+                    <button id="btnCerrarSesion" class="btn-cerrar-sesion">
+                        <span>↪</span>
+                        Cerrar sesión
+                    </button>
+
                 </div>
 
             </header>

@@ -5,7 +5,7 @@
 
 /* PRESENTACIÓN */
 .entry-header {
-    background: #202020;
+    background: linear-gradient(120deg, #0B1F38, #12345A);
     color: #ffffff;
     padding: 28px 32px;
     border-radius: 14px;
@@ -87,8 +87,8 @@
 .form-group input:focus,
 .form-group select:focus,
 .form-group textarea:focus {
-    border-color: #b91c2b;
-    box-shadow: 0 0 0 3px rgba(185, 28, 43, 0.10);
+    border-color: #1D5B91;
+    box-shadow: 0 0 0 3px rgba(29, 91, 145, 0.12);
 }
 
 .form-group input[readonly] {
@@ -124,13 +124,14 @@
 }
 
 .btn-primary {
-    background: #b91c2b;
+    background: #142D4E;
     color: #ffffff;
-    border: 1px solid #b91c2b;
+    border: 1px solid #142D4E;
 }
 
 .btn-primary:hover {
-    background: #941522;
+    background: #1D5B91;
+    border-color: #1D5B91;
 }
 
 .btn-secondary {
@@ -145,8 +146,8 @@
 
 /* HISTORIAL */
 .entry-counter {
-    background: #f8e9eb;
-    color: #a51e2b;
+    background: #E4EDF7;
+    color: #12345A;
     padding: 8px 13px;
     border-radius: 20px;
     font-size: 13px;

@@ -1,16 +1,23 @@
-
-/* =====================================
-   CONFIGURACIÓN GENERAL
-===================================== */
-
 :root {
+    /* COLORES CORPORATIVOS */
+    --azul-oscuro: #0B1F38;
+--azul-marino: #12345A;
+--azul: #1D5B91;
+--azul-claro: #E4EDF7;
+
+    /* COLORES GENERALES */
     --rojo: #e51d2a;
-    --negro: #171717;
+    --negro: #142D4E;
     --gris: #f4f5f7;
     --blanco: #ffffff;
     --texto: #292929;
     --texto-secundario: #777777;
     --borde: #e5e5e5;
+
+    /* COLORES DEL TEMA */
+    --fondo-principal: #f4f5f7;
+    --fondo-tarjeta: #ffffff;
+    --texto-principal: #292929;
 }
 
 * {
@@ -46,7 +53,7 @@ button {
 .sidebar {
     width: 250px;
     min-height: 100vh;
-    background: var(--negro);
+    background: var(--azul-oscuro);
     color: var(--blanco);
     padding: 25px 16px;
     display: flex;
@@ -101,14 +108,14 @@ button {
 }
 
 .menu-item:hover {
-    background: #302326;
+    background: var(--azul-marino);
     color: var(--blanco);
 }
 
 .menu-item.active {
-    background: #392326;
+    background: var(--azul-marino);
     color: var(--blanco);
-    border-left: 3px solid var(--rojo);
+    border-left: 3px solid var(--azul);
 }
 
 .sidebar-footer {
@@ -149,7 +156,7 @@ button {
 }
 
 .company-name {
-    color: var(--rojo);
+    color: var(--azul);
     font-size: 10px;
     font-weight: bold;
     letter-spacing: 1.5px;
@@ -183,7 +190,7 @@ button {
 ===================================== */
 
 .welcome-section {
-    background: linear-gradient(110deg, #191919, #353535);
+    background: linear-gradient(110deg, #142D4E, #1D4772);
     color: var(--blanco);
     border-radius: 12px;
     padding: 32px;
@@ -191,10 +198,7 @@ button {
 }
 
 .welcome-label {
-    color: #ff6972;
-    font-size: 10px;
-    font-weight: bold;
-    letter-spacing: 1.5px;
+    color: #A9D4FA;
 }
 
 .welcome-section h2 {
@@ -238,9 +242,7 @@ button {
 }
 
 .dashboard-card h2 {
-    font-size: 30px;
-    margin: 13px 0 5px;
-    color: var(--negro);
+    color: var(--azul-oscuro);
 }
 
 .dashboard-card small {
@@ -290,13 +292,50 @@ button {
 .quick-button span {
     display: block;
     font-size: 25px;
-    color: var(--rojo);
+    color: var(--azul);
     margin-bottom: 10px;
 }
 
 .quick-button:hover {
-    border-color: var(--rojo);
-    background: #fff8f8;
+    border-color: var(--azul);
+    background: var(--azul-claro);
+}
+
+/* =====================================
+   BARRA SUPERIOR Y CERRAR SESIÓN
+===================================== */
+
+.topbar-actions {
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    gap: 12px;
+    flex-shrink: 0;
+}
+
+.topbar .btn-cerrar-sesion {
+    padding: 11px 16px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    background: #0B1F38;
+    color: #ffffff;
+    border: 1px solid #0B1F38;
+    border-radius: 25px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.topbar .btn-cerrar-sesion:hover {
+    background: #1D5B91;
+    border-color: #1D5B91;
+}
+
+.topbar .btn-cerrar-sesion span {
+    font-size: 16px;
 }
 
 /* =====================================

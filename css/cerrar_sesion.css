@@ -1,0 +1,30 @@
+.topbar-actions {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.btn-cerrar-sesion {
+    padding: 11px 16px;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--azul-oscuro);
+    color: white;
+    border: 1px solid var(--azul-oscuro);
+    border-radius: 25px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.btn-cerrar-sesion:hover {
+    background: var(--azul);
+    border-color: var(--azul);
+}
+
+.btn-cerrar-sesion:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}

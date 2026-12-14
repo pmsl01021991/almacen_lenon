@@ -1,9 +1,13 @@
 
+import { db } from "./firebase-config.js";
+import {
+    collection,
+    getDocs
+} from "https://www.gstatic.com/firebasejs/13.5.0/firebase-firestore.js";
+
 class Movimientos {
 
     constructor() {
-
-        this.API_URL = "/api/registro-diario";
 
         this.registros = [];
         this.datosGrafico = [];
@@ -27,7 +31,15 @@ class Movimientos {
 
         if (!fecha) return "";
 
-        return String(fecha).slice(0, 10);
+        if (typeof fecha === "string") {
+            return fecha.slice(0, 10);
+        }
+
+        if (fecha.toDate) {
+            return fecha.toDate().toISOString().slice(0, 10);
+        }
+
+        return "";
 
     }
 
@@ -35,38 +47,38 @@ class Movimientos {
 
         try {
 
-            const respuesta = await fetch(this.API_URL);
+            const consulta = await getDocs(
+                collection(db, "registro_diario")
+            );
 
-            if (!respuesta.ok) {
-                throw new Error("No se pudieron consultar los registros.");
-            }
+            this.registros = consulta.docs.map(documento => {
 
-            const datos = await respuesta.json();
+                const registro = documento.data();
 
-            this.registros = datos.map(registro => ({
+                return {
 
-                id: registro.id_registro,
-                fecha: this.normalizarFecha(registro.fecha),
-                dia: registro.dia,
-                tipo: registro.tipo_movimiento
+                    id: registro.id_registro ?? documento.id,
+                    fecha: this.normalizarFecha(registro.fecha),
+                    dia: registro.dia,
+                    tipo: registro.tipo_movimiento
 
-            }));
+                };
+
+            });
 
             this.actualizarFlujo();
 
         } catch (error) {
 
-            console.error("Error al obtener movimientos:", error);
+            console.error("Error al obtener movimientos desde Firestore:", error);
 
             this.tabla.innerHTML = `
                 <tr>
                     <td colspan="3" class="empty-message">
-                        Error al conectar con el servidor.
+                        No se pudieron cargar los movimientos.
                     </td>
                 </tr>
             `;
-
-            alert("No se pudieron cargar los movimientos desde MySQL.");
 
         }
 

@@ -9,8 +9,10 @@
     <title>MEGA ESTRUCTURAS | Sistema de Almacén</title>
 
     <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/cerrar_sesion.css">
     <script src="js/app.js" defer></script>
     <script type="module" src="js/proteger.js"></script>
+    <script type="module" src="js/cerrar-sesion.js"></script>
 </head>
 
 <body>
@@ -84,9 +86,18 @@
                     <h1>Dashboard</h1>
                 </div>
 
-                <div class="user-info">
-                    <span class="user-indicator"></span>
-                    Almacén
+                <div class="topbar-actions">
+
+                    <div class="user-info">
+                        <span class="user-indicator"></span>
+                        Almacén
+                    </div>
+
+                    <button id="btnCerrarSesion" class="btn-cerrar-sesion">
+                        <span>↪</span>
+                        Cerrar sesión
+                    </button>
+
                 </div>
 
             </header>

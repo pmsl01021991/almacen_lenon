@@ -8,7 +8,7 @@
     justify-content: space-between;
     align-items: center;
     gap: 20px;
-    background: linear-gradient(120deg, #202020, #303030);
+    background: linear-gradient(120deg, #0B1F38, #12345A);
     color: white;
     padding: 28px 35px;
     border-radius: 14px;
@@ -27,7 +27,7 @@
 
 .daily-header .btn-primary,
 .modal-actions .btn-primary {
-    background: #d71920;
+    background: #142D4E;
     color: white;
     border: none;
     border-radius: 8px;
@@ -35,6 +35,12 @@
     font-weight: 600;
     cursor: pointer;
     white-space: nowrap;
+    transition: 0.3s ease;
+}
+
+.daily-header .btn-primary:hover,
+.modal-actions .btn-primary:hover {
+    background: #1D5B91;
 }
 
 .daily-stats {
@@ -109,7 +115,7 @@
 .filter-field select:focus,
 .form-group input:focus,
 .form-group textarea:focus {
-    border-color: #d71920;
+    border-color: #1D5B91;
 }
 
 .btn-secondary {

@@ -6,40 +6,149 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Acceso | MEGA ESTRUCTURAS</title>
     <link rel="stylesheet" href="css/login.css">
-    <script type="module" src="js/login.js"></script>
 </head>
+
 <body>
 
-    <main class="login-container">
-        <div class="login-box">
-            <h1>MEGA ESTRUCTURAS</h1>
-            <p>Ingresa tus credenciales para continuar</p>
+    <main class="login-page">
 
-            <form id="formLogin">
-                <label for="usuario">Usuario</label>
-                <input
-                    type="text"
-                    id="usuario"
-                    placeholder="Ingresa tu usuario"
-                    required
-                >
+        <section class="login-panel">
 
-                <label for="contrasena">Contraseña</label>
-                <input
-                    type="password"
-                    id="contrasena"
-                    placeholder="Ingresa tu contraseña"
-                    required
-                >
+            <div class="login-brand">
 
-                <button type="submit" id="btnLogin">
-                    Iniciar sesión
-                </button>
+                <div class="brand-logo">
+                    <img src="assets/Logo_Mega_Estructuras.png"
+                         alt="Logo MEGA ESTRUCTURAS">
+                </div>
 
-                <p id="mensaje"></p>
-            </form>
-        </div>
+                <div class="brand-content">
+                    <span class="brand-tag">SISTEMA DE GESTIÓN</span>
+
+                    <h1>MEGA<br>ESTRUCTURAS</h1>
+
+                    <div class="brand-line"></div>
+
+                    <h2>Control y administración de almacén</h2>
+
+                    <p>
+                        Gestiona tus operaciones, controla tus movimientos
+                        y mantén organizada toda la información de tu almacén.
+                    </p>
+                </div>
+
+                <div class="brand-footer">
+                    <span class="status-dot"></span>
+                    Plataforma de gestión empresarial
+                </div>
+
+            </div>
+
+            <div class="login-form-section">
+
+                <div class="login-form-container">
+
+                    <div class="mobile-logo">
+                        <img src="assets/Logo_Mega_Estructuras.png"
+                             alt="MEGA ESTRUCTURAS">
+                    </div>
+
+                    <div class="form-heading">
+                        <span class="form-tag">BIENVENIDO</span>
+                        <h2>Iniciar sesión</h2>
+                        <p>Ingresa tus credenciales para acceder al sistema.</p>
+                    </div>
+
+                    <form id="formLogin">
+
+                        <div class="form-group">
+
+                            <label for="usuario">Usuario</label>
+
+                            <div class="input-container">
+                                <span class="input-icon">♙</span>
+
+                                <input
+                                    type="text"
+                                    id="usuario"
+                                    placeholder="Ingresa tu usuario"
+                                    autocomplete="username"
+                                    required
+                                >
+                            </div>
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="contrasena">Contraseña</label>
+
+                            <div class="input-container">
+                                <span class="input-icon">♙</span>
+
+                                <input
+                                    type="password"
+                                    id="contrasena"
+                                    placeholder="Ingresa tu contraseña"
+                                    autocomplete="current-password"
+                                    required
+                                >
+
+                                <button
+                                    type="button"
+                                    id="mostrarContrasena"
+                                    class="toggle-password"
+                                    aria-label="Mostrar contraseña"
+                                >
+                                    Ver
+                                </button>
+                            </div>
+
+                        </div>
+
+                        <button type="submit" id="btnLogin" class="btn-login">
+                            <span>Iniciar sesión</span>
+                            <span class="btn-arrow">→</span>
+                        </button>
+
+                        <p id="mensaje" role="alert"></p>
+
+                    </form>
+
+                    <div class="login-security">
+                        <span>♧</span>
+                        Acceso seguro y privado
+                    </div>
+
+                </div>
+
+                <footer class="login-footer">
+                    © 2026 MEGA ESTRUCTURAS
+                    <span>Sistema de gestión de almacén</span>
+                </footer>
+
+            </div>
+
+        </section>
+
     </main>
+
+    <script type="module" src="js/login.js"></script>
+
+    <script>
+        const campo = document.getElementById("contrasena");
+        const boton = document.getElementById("mostrarContrasena");
+
+        boton.addEventListener("click", () => {
+            const mostrar = campo.type === "password";
+
+            campo.type = mostrar ? "text" : "password";
+            boton.textContent = mostrar ? "Ocultar" : "Ver";
+            boton.setAttribute(
+                "aria-label",
+                mostrar ? "Ocultar contraseña" : "Mostrar contraseña"
+            );
+        });
+    </script>
 
 </body>
 </html>

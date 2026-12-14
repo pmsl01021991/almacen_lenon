@@ -12,6 +12,7 @@
     <script src="js/calculo-resumen.js" defer></script>
     <script src="js/resumen.js" defer></script>
     <script type="module" src="js/proteger.js"></script>
+    <script type="module" src="js/cerrar-sesion.js"></script>
 </head>
 
 <body>
@@ -76,10 +77,19 @@
                 <h1>Resumen</h1>
             </div>
 
-            <div class="user-info">
-                <span class="user-indicator"></span>
-                Almacén
-            </div>
+            <div class="topbar-actions">
+
+                    <div class="user-info">
+                        <span class="user-indicator"></span>
+                        Almacén
+                    </div>
+
+                    <button id="btnCerrarSesion" class="btn-cerrar-sesion">
+                        <span>↪</span>
+                        Cerrar sesión
+                    </button>
+
+                </div>
         </header>
 
         <!-- TÍTULO DEL REPORTE -->

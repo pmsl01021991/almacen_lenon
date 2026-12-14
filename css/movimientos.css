@@ -4,7 +4,7 @@
 ========================================== */
 
 .flow-header {
-    background: linear-gradient(120deg, #202020, #303030);
+    background: linear-gradient(120deg, #0B1F38, #12345A);
     color: white;
     padding: 30px 35px;
     border-radius: 14px;
@@ -12,7 +12,7 @@
 }
 
 .flow-header span {
-    color: #ff5258;
+    color: #A9D4FA;
     font-size: 12px;
     font-weight: 700;
     letter-spacing: 1px;
@@ -161,7 +161,7 @@
     width: 12px;
     height: 12px;
     border-radius: 3px;
-    background: #d71920;
+    background: #1D5B91;
 }
 
 /* TABLA */
@@ -201,7 +201,7 @@
 }
 
 .flow-table tfoot td:last-child {
-    color: #d71920;
+    color: #12345A;
     font-size: 16px;
 }
 
