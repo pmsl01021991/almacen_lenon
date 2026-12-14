@@ -1,9 +1,17 @@
 
+import { db } from "./firebase-config.js";
+
+import {
+    collection,
+    getDocs,
+    addDoc,
+    serverTimestamp
+} from "https://www.gstatic.com/firebasejs/13.5.0/firebase-firestore.js";
+
+
 class RegistroDiario {
 
     constructor() {
-
-        this.API_URL = "/api/registro-diario";
 
         this.registros = [];
 
@@ -81,29 +89,32 @@ class RegistroDiario {
 
     }
 
+    // CONSULTAR REGISTROS DESDE FIRESTORE
     async obtenerRegistros() {
 
         try {
 
-            const respuesta = await fetch(this.API_URL);
+            const consulta = collection(db, "registro_diario");
 
-            if (!respuesta.ok) {
-                throw new Error("No se pudieron consultar los registros.");
-            }
+            const respuesta = await getDocs(consulta);
 
-            const datos = await respuesta.json();
+            this.registros = respuesta.docs.map(documento => {
 
-            this.registros = datos.map(registro => ({
+                const registro = documento.data();
 
-                id: registro.id_registro,
-                fecha: this.normalizarFecha(registro.fecha),
-                dia: registro.dia,
-                hora: registro.hora,
-                tipo: registro.tipo_movimiento,
-                persona: registro.persona_empresa,
-                detalle: registro.detalle_registro
+                return {
 
-            }));
+                    id: documento.id,
+                    fecha: this.normalizarFecha(registro.fecha),
+                    dia: registro.dia,
+                    hora: registro.hora,
+                    tipo: registro.tipo_movimiento,
+                    persona: registro.persona_empresa,
+                    detalle: registro.detalle_registro
+
+                };
+
+            });
 
             this.mostrarRegistros();
 
@@ -114,12 +125,12 @@ class RegistroDiario {
             this.tabla.innerHTML = `
                 <tr>
                     <td colspan="6" class="empty-message">
-                        Error al conectar con el servidor.
+                        Error al conectar con Firestore.
                     </td>
                 </tr>
             `;
 
-            alert("No se pudieron cargar los registros desde MySQL.");
+            alert("No se pudieron cargar los registros desde Firestore.");
 
         }
 
@@ -278,6 +289,7 @@ class RegistroDiario {
 
     }
 
+    // GUARDAR REGISTRO DIRECTAMENTE EN FIRESTORE
     async registrarRegistro(event) {
 
         event.preventDefault();
@@ -302,43 +314,30 @@ class RegistroDiario {
                 || "No indicado",
 
             detalle_registro:
-                document.getElementById("nuevoDetalle").value.trim()
+                document.getElementById("nuevoDetalle").value.trim(),
+
+            fecha_creacion: serverTimestamp()
 
         };
 
         try {
 
-            const respuesta = await fetch(this.API_URL, {
-
-                method: "POST",
-
-                headers: {
-                    "Content-Type": "application/json"
-                },
-
-                body: JSON.stringify(nuevo)
-
-            });
-
-            const resultado = await respuesta.json();
-
-            if (!respuesta.ok) {
-                throw new Error(
-                    resultado.mensaje || "No se pudo guardar el registro."
-                );
-            }
+            await addDoc(
+                collection(db, "registro_diario"),
+                nuevo
+            );
 
             this.cerrarModal();
 
             await this.obtenerRegistros();
 
-            alert("Registro guardado correctamente en MySQL.");
+            alert("Registro guardado correctamente en Firestore.");
 
         } catch (error) {
 
             console.error("Error al guardar registro:", error);
 
-            alert(error.message || "Error al guardar el registro.");
+            alert("No se pudo guardar el registro en Firestore.");
 
         }
 

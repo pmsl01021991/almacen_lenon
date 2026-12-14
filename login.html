@@ -1,0 +1,45 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Acceso | MEGA ESTRUCTURAS</title>
+    <link rel="stylesheet" href="css/login.css">
+    <script type="module" src="js/login.js"></script>
+</head>
+<body>
+
+    <main class="login-container">
+        <div class="login-box">
+            <h1>MEGA ESTRUCTURAS</h1>
+            <p>Ingresa tus credenciales para continuar</p>
+
+            <form id="formLogin">
+                <label for="usuario">Usuario</label>
+                <input
+                    type="text"
+                    id="usuario"
+                    placeholder="Ingresa tu usuario"
+                    required
+                >
+
+                <label for="contrasena">Contraseña</label>
+                <input
+                    type="password"
+                    id="contrasena"
+                    placeholder="Ingresa tu contraseña"
+                    required
+                >
+
+                <button type="submit" id="btnLogin">
+                    Iniciar sesión
+                </button>
+
+                <p id="mensaje"></p>
+            </form>
+        </div>
+    </main>
+
+</body>
+</html>

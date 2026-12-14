@@ -1,0 +1,261 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MEGA ESTRUCTURAS | Registrar salida</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/salida.css">
+    <script type="module" src="js/proteger.js"></script>
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- MENÚ LATERAL -->
+        <aside class="sidebar">
+
+            <div class="logo-container">
+                <img src="assets/Logo_Mega_Estructuras.png"
+                     alt="MEGA ESTRUCTURAS">
+            </div>
+
+            <div class="menu-title">MENÚ PRINCIPAL</div>
+
+            <nav class="menu">
+
+                <a href="index.html" class="menu-item">
+                    <span>▦</span>
+                    Dashboard
+                </a>
+
+                <a href="inventario.html" class="menu-item">
+                    <span>▤</span>
+                    Inventario
+                </a>
+
+                <a href="entrada.html" class="menu-item">
+                    <span>＋</span>
+                    Registrar entrada
+                </a>
+
+                <a href="salida.html" class="menu-item active">
+                    <span>−</span>
+                    Registrar salida
+                </a>
+
+                <a href="registro-diario.html" class="menu-item">
+                    <span>☷</span>
+                    Registro diario
+                </a>
+
+                <a href="resumen.html" class="menu-item">
+                    <span>▥</span>
+                    Reportes
+                </a>
+
+                <a href="movimientos.html" class="menu-item">
+                    <span>▥</span>
+                    Movimientos
+                </a>
+
+            </nav>
+
+            <div class="sidebar-footer">
+                Sistema de gestión de almacén
+                <small>MEGA ESTRUCTURAS</small>
+            </div>
+
+        </aside>
+
+        <!-- CONTENIDO PRINCIPAL -->
+        <main class="main-content">
+
+            <header class="topbar">
+
+                <div>
+                    <span class="company-name">MEGA ESTRUCTURAS</span>
+                    <h1>Registrar salida</h1>
+                </div>
+
+                <div class="user-info">
+                    <span class="user-indicator"></span>
+                    Almacén
+                </div>
+
+            </header>
+
+            <!-- PRESENTACIÓN -->
+            <section class="entry-header">
+
+                <div>
+                    <h2>Salida de materiales</h2>
+
+                    <p>
+                        Registra los materiales que salen del almacén
+                        y controla las entregas realizadas al personal.
+                    </p>
+                </div>
+
+            </section>
+
+            <!-- FORMULARIO -->
+            <section class="entry-form-section">
+
+                <div class="section-heading">
+                    <div>
+                        <h3>Datos de la salida</h3>
+                        <p>Completa la información del material entregado.</p>
+                    </div>
+                </div>
+
+                <form id="formSalida">
+
+                    <div class="form-grid">
+
+                        <div class="form-group">
+                            <label for="fechaSalida">Fecha de salida *</label>
+                            <input type="date"
+                                   id="fechaSalida"
+                                   required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="materialSalida">Material *</label>
+
+                            <select id="materialSalida" required>
+                                <option value="">
+                                    Seleccionar material
+                                </option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="codigoSalida">Código del material</label>
+
+                            <input type="text"
+                                   id="codigoSalida"
+                                   placeholder="Se completará al seleccionar material"
+                                   readonly>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="cantidadSalida">Cantidad *</label>
+
+                            <input type="number"
+                                   id="cantidadSalida"
+                                   min="0.01"
+                                   step="0.01"
+                                   placeholder="Cantidad a entregar"
+                                   required>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="unidadSalida">Unidad de medida *</label>
+
+                            <select id="unidadSalida" required>
+                                <option value="">
+                                    Seleccionar unidad
+                                </option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="personaRecibe">Persona que recibe *</label>
+
+                            <input type="text"
+                                   id="personaRecibe"
+                                   placeholder="Nombre de quien recibe"
+                                   required>
+                        </div>
+
+                        <div class="form-group full-width">
+                            <label for="observacionesSalida">Observaciones</label>
+
+                            <textarea
+                                id="observacionesSalida"
+                                rows="3"
+                                placeholder="Detalles adicionales de la entrega..."
+                            ></textarea>
+                        </div>
+
+                    </div>
+
+                    <div class="form-actions">
+
+                        <button type="reset" class="btn-secondary">
+                            Limpiar formulario
+                        </button>
+
+                        <button type="submit" class="btn-primary">
+                            − Registrar salida
+                        </button>
+
+                    </div>
+
+                </form>
+
+            </section>
+
+            <!-- HISTORIAL -->
+            <section class="entry-history">
+
+                <div class="section-heading">
+
+                    <div>
+                        <h3>Historial de salidas</h3>
+                        <p>Últimos materiales entregados.</p>
+                    </div>
+
+                    <span id="totalSalidas" class="entry-counter">
+                        0 registros
+                    </span>
+
+                </div>
+
+                <div class="table-responsive">
+
+                    <table class="entry-table">
+
+                        <thead>
+                            <tr>
+                                <th>Fecha</th>
+                                <th>Código</th>
+                                <th>Material</th>
+                                <th>Cantidad</th>
+                                <th>Unidad</th>
+                                <th>Persona que recibe</th>
+                            </tr>
+                        </thead>
+
+                        <tbody id="tablaSalidas">
+
+                            <tr>
+                                <td colspan="6" class="empty-message">
+                                    Todavía no hay salidas registradas.
+                                </td>
+                            </tr>
+
+                        </tbody>
+
+                    </table>
+
+                </div>
+
+            </section>
+
+            <footer class="main-footer">
+                © 2026 MEGA ESTRUCTURAS - Sistema de gestión de almacén
+            </footer>
+
+        </main>
+
+    </div>
+
+</body>
+</html>
