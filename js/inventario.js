@@ -1,86 +1,97 @@
 
- // ==========================================
- // MEGA ESTRUCTURAS - MÓDULO DE INVENTARIO
- // ==========================================
+class Inventario {
 
-document.addEventListener("DOMContentLoaded", () => {
+    constructor() {
 
-    const tabla = document.getElementById("tablaInventario");
-    const buscador = document.getElementById("buscarMaterial");
-    const filtroCategoria = document.getElementById("filtrarCategoria");
-    const filtroEstado = document.getElementById("filtrarEstado");
-    const btnActualizar = document.getElementById("btnActualizar");
+        this.tabla = document.getElementById("tablaInventario");
+        this.buscador = document.getElementById("buscarMaterial");
+        this.filtroCategoria = document.getElementById("filtrarCategoria");
+        this.filtroEstado = document.getElementById("filtrarEstado");
+        this.btnActualizar = document.getElementById("btnActualizar");
 
-    const totalMateriales = document.getElementById("totalMateriales");
-    const materialesConfirmados = document.getElementById("materialesConfirmados");
-    const materialesPendientes = document.getElementById("materialesPendientes");
+        this.totalMateriales = document.getElementById("totalMateriales");
+        this.materialesConfirmados = document.getElementById("materialesConfirmados");
+        this.materialesPendientes = document.getElementById("materialesPendientes");
 
-    const STORAGE_KEY = "mega_inventario";
+        this.STORAGE_KEY = "mega_inventario";
 
-    // Cargar inventario inicial desde el HTML
-    function obtenerInventario() {
+    }
 
-        const guardado = localStorage.getItem(STORAGE_KEY);
+    obtenerInventario() {
+
+        const guardado = localStorage.getItem(this.STORAGE_KEY);
 
         if (guardado) {
+
             try {
                 return JSON.parse(guardado);
             } catch (error) {
                 console.error("Error leyendo inventario:", error);
             }
+
         }
 
-        const materiales = Array.from(tabla.querySelectorAll("tr"))
-            .filter(fila => fila.cells.length === 7)
+        const materiales = Array.from(this.tabla.querySelectorAll("tr"))
+            .filter(fila => fila.cells.length === 8)
             .map(fila => {
 
                 const cantidad = fila.cells[3].textContent.trim();
                 const unidad = fila.cells[4].textContent.trim();
-                const estado = fila.cells[5].textContent.trim();
+                const estado = fila.cells[6].textContent.trim();
 
                 let stock = [];
 
-                // Conservar las cantidades mixtas
                 if (cantidad === "5 paquetes + 7 unidades") {
+
                     stock = [
                         { unidad: "Paquetes", cantidad: 5 },
                         { unidad: "Unidades", cantidad: 7 }
                     ];
+
                 } else if (
                     cantidad !== "—" &&
                     !isNaN(Number(cantidad)) &&
                     unidad !== "—" &&
                     unidad !== "Mixto"
                 ) {
+
                     stock = [
                         { unidad, cantidad: Number(cantidad) }
                     ];
+
                 }
 
                 return {
+
                     codigo: fila.cells[0].textContent.trim(),
                     categoria: fila.cells[1].textContent.trim(),
                     material: fila.cells[2].textContent.trim(),
                     cantidadAnotada: cantidad,
                     unidadAnotada: unidad,
                     estado,
-                    observaciones: fila.cells[6].textContent.trim(),
+                    observaciones: fila.cells[7].textContent.trim(),
                     stock
+
                 };
+
             });
 
-        localStorage.setItem(STORAGE_KEY, JSON.stringify(materiales));
+        this.guardarInventario(materiales);
 
         return materiales;
+
     }
 
-    // Guardar inventario
-    function guardarInventario(materiales) {
-        localStorage.setItem(STORAGE_KEY, JSON.stringify(materiales));
+    guardarInventario(materiales) {
+
+        localStorage.setItem(
+            this.STORAGE_KEY,
+            JSON.stringify(materiales)
+        );
+
     }
 
-    // Mostrar stock sin mezclar unidades
-    function mostrarStock(stock) {
+    mostrarStock(stock) {
 
         if (!stock || stock.length === 0) {
             return "Sin existencias confirmadas";
@@ -89,14 +100,14 @@ document.addEventListener("DOMContentLoaded", () => {
         return stock.map(item =>
             `${item.cantidad} ${item.unidad.toLowerCase()}`
         ).join(" + ");
+
     }
 
-    // Actualizar tabla
-    function mostrarInventario() {
+    mostrarInventario() {
 
-        const materiales = obtenerInventario();
+        const materiales = this.obtenerInventario();
 
-        tabla.innerHTML = "";
+        this.tabla.innerHTML = "";
 
         materiales.forEach(material => {
 
@@ -108,7 +119,7 @@ document.addEventListener("DOMContentLoaded", () => {
                 material.material,
                 material.cantidadAnotada || "—",
                 material.unidadAnotada || "—",
-                mostrarStock(material.stock),
+                this.mostrarStock(material.stock),
                 material.estado,
                 material.observaciones || "—"
             ];
@@ -133,24 +144,26 @@ document.addEventListener("DOMContentLoaded", () => {
                     celda.appendChild(estado);
 
                 } else {
+
                     celda.textContent = valor;
+
                 }
 
                 fila.appendChild(celda);
 
             });
 
-            tabla.appendChild(fila);
+            this.tabla.appendChild(fila);
 
         });
 
-        actualizarIndicadores(materiales);
-        cargarCategorias(materiales);
-        filtrarMateriales();
+        this.actualizarIndicadores(materiales);
+        this.cargarCategorias(materiales);
+        this.filtrarMateriales();
+
     }
 
-    // Indicadores
-    function actualizarIndicadores(materiales) {
+    actualizarIndicadores(materiales) {
 
         const confirmados = materiales.filter(material =>
             material.estado === "Confirmado"
@@ -160,21 +173,21 @@ document.addEventListener("DOMContentLoaded", () => {
             material.estado === "Por confirmar"
         );
 
-        totalMateriales.textContent = materiales.length;
-        materialesConfirmados.textContent = confirmados.length;
-        materialesPendientes.textContent = pendientes.length;
+        this.totalMateriales.textContent = materiales.length;
+        this.materialesConfirmados.textContent = confirmados.length;
+        this.materialesPendientes.textContent = pendientes.length;
+
     }
 
-    // Categorías
-    function cargarCategorias(materiales) {
+    cargarCategorias(materiales) {
 
-        const categoriaActual = filtroCategoria.value;
+        const categoriaActual = this.filtroCategoria.value;
 
         const categorias = [...new Set(
             materiales.map(material => material.categoria)
         )];
 
-        filtroCategoria.innerHTML =
+        this.filtroCategoria.innerHTML =
             '<option value="">Todas las categorías</option>';
 
         categorias.forEach(categoria => {
@@ -184,21 +197,21 @@ document.addEventListener("DOMContentLoaded", () => {
             opcion.value = categoria;
             opcion.textContent = categoria;
 
-            filtroCategoria.appendChild(opcion);
+            this.filtroCategoria.appendChild(opcion);
 
         });
 
-        filtroCategoria.value = categoriaActual;
+        this.filtroCategoria.value = categoriaActual;
+
     }
 
-    // Buscar y filtrar
-    function filtrarMateriales() {
+    filtrarMateriales() {
 
-        const texto = buscador.value.toLowerCase().trim();
-        const categoria = filtroCategoria.value;
-        const estado = filtroEstado.value;
+        const texto = this.buscador.value.toLowerCase().trim();
+        const categoria = this.filtroCategoria.value;
+        const estado = this.filtroEstado.value;
 
-        Array.from(tabla.querySelectorAll("tr")).forEach(fila => {
+        Array.from(this.tabla.querySelectorAll("tr")).forEach(fila => {
 
             const codigo = fila.cells[0].textContent.toLowerCase();
             const nombre = fila.cells[2].textContent.toLowerCase();
@@ -220,24 +233,48 @@ document.addEventListener("DOMContentLoaded", () => {
                     : "none";
 
         });
+
     }
 
-    // Eventos
-    buscador.addEventListener("input", filtrarMateriales);
-    filtroCategoria.addEventListener("change", filtrarMateriales);
-    filtroEstado.addEventListener("change", filtrarMateriales);
+    configurarEventos() {
 
-    btnActualizar.addEventListener("click", () => {
+        this.buscador.addEventListener("input", () => {
+            this.filtrarMateriales();
+        });
 
-        buscador.value = "";
-        filtroCategoria.value = "";
-        filtroEstado.value = "";
+        this.filtroCategoria.addEventListener("change", () => {
+            this.filtrarMateriales();
+        });
 
-        mostrarInventario();
+        this.filtroEstado.addEventListener("change", () => {
+            this.filtrarMateriales();
+        });
 
-    });
+        this.btnActualizar.addEventListener("click", () => {
 
-    // Inicializar
-    mostrarInventario();
+            this.buscador.value = "";
+            this.filtroCategoria.value = "";
+            this.filtroEstado.value = "";
+
+            this.mostrarInventario();
+
+        });
+
+    }
+
+    iniciar() {
+
+        this.configurarEventos();
+        this.mostrarInventario();
+
+    }
+
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    const inventario = new Inventario();
+
+    inventario.iniciar();
 
 });

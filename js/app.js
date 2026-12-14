@@ -1,45 +1,88 @@
 
-// ==========================================
-// MEGA ESTRUCTURAS - DASHBOARD
-// ==========================================
+class Dashboard {
 
-document.addEventListener("DOMContentLoaded", () => {
+    constructor() {
 
-    // Elementos principales
-    const pageTitle = document.querySelector(".topbar h1");
-    const welcomeTitle = document.querySelector(".welcome-section h2");
-    const welcomeDescription = document.querySelector(".welcome-section p");
+        // Elementos principales
+        this.pageTitle = document.querySelector(".topbar h1");
+        this.welcomeTitle = document.querySelector(".welcome-section h2");
+        this.welcomeDescription = document.querySelector(".welcome-section p");
 
-    // Información del Dashboard
-    const dashboard = {
-        title: "Control de almacén",
-        description: "Administra las existencias, registra entregas y consulta los movimientos del almacén."
-    };
+        // Información del Dashboard
+        this.dashboard = {
+            title: "Control de almacén",
+            description: "Administra las existencias, registra entregas y consulta los movimientos del almacén."
+        };
 
-    // Actualizar Dashboard
-    if (pageTitle && welcomeTitle && welcomeDescription) {
-        pageTitle.textContent = "Dashboard";
-        welcomeTitle.textContent = dashboard.title;
-        welcomeDescription.textContent = dashboard.description;
+        // Botones de acceso rápido
+        this.quickButtons = document.querySelectorAll(".quick-button");
+
     }
 
-    // Botones de acceso rápido
-    const quickButtons = document.querySelectorAll(".quick-button");
+    // Inicializar Dashboard
+    iniciar() {
 
-    quickButtons.forEach(button => {
-        button.addEventListener("click", () => {
+        this.actualizarDashboard();
+        this.configurarBotones();
 
-            const buttonText = button.textContent.trim().toLowerCase();
+    }
 
-            if (buttonText.includes("inventario")) {
-                window.location.href = "inventario.html";
-            }
+    // Actualizar información del Dashboard
+    actualizarDashboard() {
 
-            if (buttonText.includes("entrada")) {
-                window.location.href = "entrada.html";
-            }
+        if (
+            this.pageTitle &&
+            this.welcomeTitle &&
+            this.welcomeDescription
+        ) {
+
+            this.pageTitle.textContent = "Dashboard";
+            this.welcomeTitle.textContent = this.dashboard.title;
+            this.welcomeDescription.textContent = this.dashboard.description;
+
+        }
+
+    }
+
+    // Configurar botones de acceso rápido
+    configurarBotones() {
+
+        this.quickButtons.forEach(button => {
+
+            button.addEventListener("click", () => {
+
+                this.navegar(button);
+
+            });
 
         });
-    });
+
+    }
+
+    // Navegar entre módulos
+    navegar(button) {
+
+        const buttonText = button.textContent.trim().toLowerCase();
+
+        if (buttonText.includes("inventario")) {
+
+            window.location.href = "inventario.html";
+
+        } else if (buttonText.includes("entrada")) {
+
+            window.location.href = "entrada.html";
+
+        }
+
+    }
+
+}
+
+// Inicializar cuando el DOM esté cargado
+document.addEventListener("DOMContentLoaded", () => {
+
+    const dashboard = new Dashboard();
+
+    dashboard.iniciar();
 
 });

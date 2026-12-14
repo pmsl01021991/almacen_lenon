@@ -1,18 +1,18 @@
 
-// ==========================================
-// MEGA ESTRUCTURAS - REGISTRAR ENTRADAS
-// ==========================================
+class Entradas {
 
-document.addEventListener("DOMContentLoaded", () => {
+    constructor() {
 
-    const formEntrada = document.getElementById("formEntrada");
-    const tablaEntradas = document.getElementById("tablaEntradas");
-    const totalEntradas = document.getElementById("totalEntradas");
+        this.formEntrada = document.getElementById("formEntrada");
+        this.tablaEntradas = document.getElementById("tablaEntradas");
+        this.totalEntradas = document.getElementById("totalEntradas");
 
-    const ENTRADAS_KEY = "mega_entradas";
-    const INVENTARIO_KEY = "mega_inventario";
+        this.ENTRADAS_KEY = "mega_entradas";
+        this.INVENTARIO_KEY = "mega_inventario";
 
-    function obtenerFechaActual() {
+    }
+
+    obtenerFechaActual() {
 
         const ahora = new Date();
 
@@ -21,29 +21,32 @@ document.addEventListener("DOMContentLoaded", () => {
         const dia = String(ahora.getDate()).padStart(2, "0");
 
         return `${anio}-${mes}-${dia}`;
+
     }
 
-    function obtenerDatos(clave) {
+    obtenerDatos(clave) {
 
         try {
             return JSON.parse(localStorage.getItem(clave)) || [];
         } catch (error) {
             return [];
         }
+
     }
 
-    function guardarDatos(clave, datos) {
+    guardarDatos(clave, datos) {
+
         localStorage.setItem(clave, JSON.stringify(datos));
+
     }
 
-    // Mostrar historial
-    function mostrarEntradas() {
+    mostrarEntradas() {
 
-        const entradas = obtenerDatos(ENTRADAS_KEY);
+        const entradas = this.obtenerDatos(this.ENTRADAS_KEY);
 
-        tablaEntradas.innerHTML = "";
+        this.tablaEntradas.innerHTML = "";
 
-        totalEntradas.textContent =
+        this.totalEntradas.textContent =
             `${entradas.length} ${entradas.length === 1 ? "registro" : "registros"}`;
 
         if (entradas.length === 0) {
@@ -56,7 +59,7 @@ document.addEventListener("DOMContentLoaded", () => {
             celda.textContent = "Todavía no hay entradas registradas.";
 
             fila.appendChild(celda);
-            tablaEntradas.appendChild(fila);
+            this.tablaEntradas.appendChild(fila);
 
             return;
         }
@@ -80,15 +83,15 @@ document.addEventListener("DOMContentLoaded", () => {
 
             });
 
-            tablaEntradas.appendChild(fila);
+            this.tablaEntradas.appendChild(fila);
 
         });
+
     }
 
-    // Actualizar las existencias
-    function actualizarInventario(entrada) {
+    actualizarInventario(entrada) {
 
-        const inventario = obtenerDatos(INVENTARIO_KEY);
+        const inventario = this.obtenerDatos(this.INVENTARIO_KEY);
 
         const codigo = entrada.codigo.toLowerCase().trim();
         const nombre = entrada.material.toLowerCase().trim();
@@ -107,7 +110,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
         });
 
-        // Crear material nuevo
         if (!material) {
 
             material = {
@@ -122,13 +124,13 @@ document.addEventListener("DOMContentLoaded", () => {
             };
 
             inventario.push(material);
+
         }
 
         if (!Array.isArray(material.stock)) {
             material.stock = [];
         }
 
-        // Sumar solamente dentro de la misma unidad
         const stockExistente = material.stock.find(item =>
             item.unidad.toLowerCase() === entrada.unidad.toLowerCase()
         );
@@ -148,11 +150,11 @@ document.addEventListener("DOMContentLoaded", () => {
 
         material.estado = "Confirmado";
 
-        guardarDatos(INVENTARIO_KEY, inventario);
+        this.guardarDatos(this.INVENTARIO_KEY, inventario);
+
     }
 
-    // Registrar entrada
-    formEntrada.addEventListener("submit", event => {
+    registrarEntrada(event) {
 
         event.preventDefault();
 
@@ -191,27 +193,27 @@ document.addEventListener("DOMContentLoaded", () => {
 
             alert("Completa correctamente los campos obligatorios.");
             return;
+
         }
 
         try {
 
-            const entradas = obtenerDatos(ENTRADAS_KEY);
+            const entradas = this.obtenerDatos(this.ENTRADAS_KEY);
 
-            // Actualizar inventario y guardar movimiento
-            actualizarInventario(nuevaEntrada);
+            this.actualizarInventario(nuevaEntrada);
 
             entradas.push(nuevaEntrada);
 
-            guardarDatos(ENTRADAS_KEY, entradas);
+            this.guardarDatos(this.ENTRADAS_KEY, entradas);
 
             alert("Entrada registrada y existencias actualizadas correctamente.");
 
-            formEntrada.reset();
+            this.formEntrada.reset();
 
             document.getElementById("fechaEntrada").value =
-                obtenerFechaActual();
+                this.obtenerFechaActual();
 
-            mostrarEntradas();
+            this.mostrarEntradas();
 
         } catch (error) {
 
@@ -221,10 +223,27 @@ document.addEventListener("DOMContentLoaded", () => {
 
         }
 
-    });
+    }
 
-    document.getElementById("fechaEntrada").value = obtenerFechaActual();
+    iniciar() {
 
-    mostrarEntradas();
+        this.formEntrada.addEventListener("submit", event => {
+            this.registrarEntrada(event);
+        });
+
+        document.getElementById("fechaEntrada").value =
+            this.obtenerFechaActual();
+
+        this.mostrarEntradas();
+
+    }
+
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    const entradas = new Entradas();
+
+    entradas.iniciar();
 
 });

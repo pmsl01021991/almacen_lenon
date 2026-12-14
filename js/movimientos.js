@@ -1,39 +1,78 @@
 
-// ==========================================
-// MEGA ESTRUCTURAS - FLUJO DE MOVIMIENTOS
-// ==========================================
+class Movimientos {
 
-document.addEventListener("DOMContentLoaded", () => {
+    constructor() {
 
-    const STORAGE_KEY = "mega_registro_diario_v1";
+        this.API_URL = "/api/registro-diario";
 
-    const selectorMes = document.getElementById("mesConsultar");
-    const canvas = document.getElementById("graficoMovimientos");
-    const tabla = document.getElementById("tablaFlujo");
+        this.registros = [];
+        this.datosGrafico = [];
 
-    const totalMovimientos = document.getElementById("totalMovimientos");
-    const diasActividad = document.getElementById("diasActividad");
-    const maximoDiario = document.getElementById("maximoDiario");
-    const fechaMaxima = document.getElementById("fechaMaxima");
-    const tituloGrafico = document.getElementById("tituloGrafico");
-    const totalTabla = document.getElementById("totalTablaFlujo");
+        this.selectorMes = document.getElementById("mesConsultar");
+        this.canvas = document.getElementById("graficoMovimientos");
+        this.tabla = document.getElementById("tablaFlujo");
 
-    const contexto = canvas.getContext("2d");
+        this.totalMovimientos = document.getElementById("totalMovimientos");
+        this.diasActividad = document.getElementById("diasActividad");
+        this.maximoDiario = document.getElementById("maximoDiario");
+        this.fechaMaxima = document.getElementById("fechaMaxima");
+        this.tituloGrafico = document.getElementById("tituloGrafico");
+        this.totalTabla = document.getElementById("totalTablaFlujo");
 
-    let datosGrafico = [];
+        this.grafico = new GraficoMovimientos(this.canvas);
 
-    function obtenerRegistros() {
+    }
+
+    normalizarFecha(fecha) {
+
+        if (!fecha) return "";
+
+        return String(fecha).slice(0, 10);
+
+    }
+
+    async obtenerRegistros() {
 
         try {
-            return JSON.parse(localStorage.getItem(STORAGE_KEY)) || [];
+
+            const respuesta = await fetch(this.API_URL);
+
+            if (!respuesta.ok) {
+                throw new Error("No se pudieron consultar los registros.");
+            }
+
+            const datos = await respuesta.json();
+
+            this.registros = datos.map(registro => ({
+
+                id: registro.id_registro,
+                fecha: this.normalizarFecha(registro.fecha),
+                dia: registro.dia,
+                tipo: registro.tipo_movimiento
+
+            }));
+
+            this.actualizarFlujo();
+
         } catch (error) {
-            console.error("Error leyendo registros:", error);
-            return [];
+
+            console.error("Error al obtener movimientos:", error);
+
+            this.tabla.innerHTML = `
+                <tr>
+                    <td colspan="3" class="empty-message">
+                        Error al conectar con el servidor.
+                    </td>
+                </tr>
+            `;
+
+            alert("No se pudieron cargar los movimientos desde MySQL.");
+
         }
 
     }
 
-    function formatoFecha(fecha) {
+    formatoFecha(fecha) {
 
         const [anio, mes, dia] = fecha.split("-");
 
@@ -41,7 +80,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
     }
 
-    function obtenerDia(fecha) {
+    obtenerDia(fecha) {
 
         const dias = [
             "domingo", "lunes", "martes", "miércoles",
@@ -54,27 +93,25 @@ document.addEventListener("DOMContentLoaded", () => {
 
     }
 
-    function crearCelda(fila, texto) {
+    crearCelda(fila, texto) {
 
         const celda = document.createElement("td");
+
         celda.textContent = texto;
 
         fila.appendChild(celda);
 
     }
 
-    // Obtener todos los días del mes seleccionado
-    function generarDatosMensuales(mesSeleccionado) {
+    generarDatosMensuales(mesSeleccionado) {
 
         const [anio, mes] = mesSeleccionado.split("-").map(Number);
 
         const cantidadDias = new Date(anio, mes, 0).getDate();
 
-        const registros = obtenerRegistros();
-
         const conteo = {};
 
-        registros.forEach(registro => {
+        this.registros.forEach(registro => {
 
             if (registro.fecha.startsWith(mesSeleccionado)) {
 
@@ -93,10 +130,12 @@ document.addEventListener("DOMContentLoaded", () => {
                 `${anio}-${String(mes).padStart(2, "0")}-${String(dia).padStart(2, "0")}`;
 
             datos.push({
+
                 fecha,
                 dia,
-                nombreDia: obtenerDia(fecha),
+                nombreDia: this.obtenerDia(fecha),
                 cantidad: conteo[fecha] || 0
+
             });
 
         }
@@ -105,173 +144,22 @@ document.addEventListener("DOMContentLoaded", () => {
 
     }
 
-    // Dibujar gráfico de barras
-    
-function dibujarGrafico() {
+    actualizarFlujo() {
 
-    const ancho = canvas.clientWidth;
-    const alto = canvas.clientHeight;
-
-    if (!ancho || !alto) return;
-
-    const escala = window.devicePixelRatio || 1;
-
-    canvas.width = ancho * escala;
-    canvas.height = alto * escala;
-
-    contexto.setTransform(escala, 0, 0, escala, 0, 0);
-    contexto.clearRect(0, 0, ancho, alto);
-
-    const margen = {
-        arriba: 25,
-        abajo: 55,
-        izquierda: 48,
-        derecha: 18
-    };
-
-    const anchoGrafico = ancho - margen.izquierda - margen.derecha;
-    const altoGrafico = alto - margen.arriba - margen.abajo;
-
-    const maximo = Math.max(
-        5,
-        ...datosGrafico.map(dato => dato.cantidad)
-    );
-
-    const paso = Math.max(1, Math.ceil(maximo / 5));
-    const maximoEscala = paso * 5;
-
-    // CUADRÍCULA Y EJE VERTICAL
-    contexto.font = "11px Arial";
-    contexto.textAlign = "right";
-    contexto.textBaseline = "middle";
-
-    for (let i = 0; i <= 5; i++) {
-
-        const valor = i * paso;
-
-        const y = margen.arriba +
-            altoGrafico -
-            (valor / maximoEscala) * altoGrafico;
-
-        contexto.beginPath();
-        contexto.strokeStyle = "#e8e8e8";
-        contexto.lineWidth = 1;
-
-        contexto.moveTo(margen.izquierda, y);
-        contexto.lineTo(ancho - margen.derecha, y);
-        contexto.stroke();
-
-        contexto.fillStyle = "#777";
-
-        contexto.fillText(
-            valor,
-            margen.izquierda - 12,
-            y
-        );
-    }
-
-    // BARRAS: UNA POSICIÓN PARA CADA DÍA
-    const espacio = anchoGrafico / datosGrafico.length;
-
-    const anchoBarra = Math.max(
-        3,
-        Math.min(19, espacio * 0.62)
-    );
-
-    datosGrafico.forEach((dato, indice) => {
-
-        const centroX =
-            margen.izquierda + indice * espacio + espacio / 2;
-
-        const altura =
-            (dato.cantidad / maximoEscala) * altoGrafico;
-
-        const y = margen.arriba + altoGrafico - altura;
-
-        // Dibujar barra únicamente si hay movimientos
-        if (dato.cantidad > 0) {
-
-            const gradiente = contexto.createLinearGradient(
-                0, y, 0, margen.arriba + altoGrafico
-            );
-
-            gradiente.addColorStop(0, "#ed343b");
-            gradiente.addColorStop(1, "#b9151b");
-
-            contexto.fillStyle = gradiente;
-
-            contexto.fillRect(
-                centroX - anchoBarra / 2,
-                y,
-                anchoBarra,
-                altura
-            );
-
-            // Cantidad encima de la barra
-            contexto.fillStyle = "#333";
-            contexto.font = "bold 10px Arial";
-            contexto.textAlign = "center";
-            contexto.textBaseline = "bottom";
-
-            contexto.fillText(
-                dato.cantidad,
-                centroX,
-                y - 5
-            );
-
-        }
-
-        // MOSTRAR TODOS LOS DÍAS, SIN OMITIR NINGUNO
-        contexto.fillStyle = "#666";
-        contexto.font = "9px Arial";
-        contexto.textAlign = "center";
-        contexto.textBaseline = "top";
-
-        contexto.fillText(
-            String(dato.dia).padStart(2, "0"),
-            centroX,
-            margen.arriba + altoGrafico + 12
-        );
-
-    });
-
-    // LÍNEA BASE
-    contexto.beginPath();
-    contexto.strokeStyle = "#aaa";
-    contexto.lineWidth = 1.2;
-
-    contexto.moveTo(
-        margen.izquierda,
-        margen.arriba + altoGrafico
-    );
-
-    contexto.lineTo(
-        ancho - margen.derecha,
-        margen.arriba + altoGrafico
-    );
-
-    contexto.stroke();
-
-}
-
-
-    // Actualizar tabla e indicadores
-    function actualizarFlujo() {
-
-        const mes = selectorMes.value;
+        const mes = this.selectorMes.value;
 
         if (!mes) return;
 
-        datosGrafico = generarDatosMensuales(mes);
+        this.datosGrafico = this.generarDatosMensuales(mes);
 
-        tabla.innerHTML = "";
+        this.tabla.innerHTML = "";
 
         let total = 0;
         let diasConActividad = 0;
 
         let mayor = null;
 
-        datosGrafico.forEach(dato => {
+        this.datosGrafico.forEach(dato => {
 
             total += dato.cantidad;
 
@@ -285,25 +173,25 @@ function dibujarGrafico() {
 
             const fila = document.createElement("tr");
 
-            crearCelda(fila, formatoFecha(dato.fecha));
-            crearCelda(fila, dato.nombreDia);
-            crearCelda(fila, dato.cantidad);
+            this.crearCelda(fila, this.formatoFecha(dato.fecha));
+            this.crearCelda(fila, dato.nombreDia);
+            this.crearCelda(fila, dato.cantidad);
 
-            tabla.appendChild(fila);
+            this.tabla.appendChild(fila);
 
         });
 
-        totalMovimientos.textContent = total;
-        diasActividad.textContent = diasConActividad;
+        this.totalMovimientos.textContent = total;
+        this.diasActividad.textContent = diasConActividad;
 
-        maximoDiario.textContent = mayor ? mayor.cantidad : 0;
+        this.maximoDiario.textContent = mayor ? mayor.cantidad : 0;
 
-        fechaMaxima.textContent =
+        this.fechaMaxima.textContent =
             mayor && mayor.cantidad > 0
-                ? formatoFecha(mayor.fecha)
+                ? this.formatoFecha(mayor.fecha)
                 : "Sin registros";
 
-        totalTabla.textContent = total;
+        this.totalTabla.textContent = total;
 
         const [anio, mesNumero] = mes.split("-").map(Number);
 
@@ -316,19 +204,38 @@ function dibujarGrafico() {
             year: "numeric"
         });
 
-        tituloGrafico.textContent =
+        this.tituloGrafico.textContent =
             `Movimientos de ${nombreMes}`;
 
-        dibujarGrafico();
+        this.grafico.dibujar(this.datosGrafico);
 
     }
 
-    // Eventos
-    selectorMes.addEventListener("change", actualizarFlujo);
+    configurarEventos() {
 
-    window.addEventListener("resize", dibujarGrafico);
+        this.selectorMes.addEventListener("change", () => {
+            this.actualizarFlujo();
+        });
 
-    // Inicializar
-    actualizarFlujo();
+        window.addEventListener("resize", () => {
+            this.grafico.dibujar(this.datosGrafico);
+        });
+
+    }
+
+    iniciar() {
+
+        this.configurarEventos();
+        this.obtenerRegistros();
+
+    }
+
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    const movimientos = new Movimientos();
+
+    movimientos.iniciar();
 
 });

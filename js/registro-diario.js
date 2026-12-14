@@ -1,33 +1,28 @@
 
-// ==========================================
-// MEGA ESTRUCTURAS - REGISTRO DIARIO
-// Datos almacenados en MySQL
-// ==========================================
+class RegistroDiario {
 
-document.addEventListener("DOMContentLoaded", () => {
+    constructor() {
 
-    const API_URL = "/api/registro-diario";
+        this.API_URL = "/api/registro-diario";
 
-    let registros = [];
+        this.registros = [];
 
-    const tabla = document.getElementById("tablaRegistros");
-    const buscador = document.getElementById("buscarRegistro");
-    const filtroFecha = document.getElementById("filtrarFecha");
-    const filtroTipo = document.getElementById("filtrarTipo");
+        this.tabla = document.getElementById("tablaRegistros");
+        this.buscador = document.getElementById("buscarRegistro");
+        this.filtroFecha = document.getElementById("filtrarFecha");
+        this.filtroTipo = document.getElementById("filtrarTipo");
 
-    const totalRegistros = document.getElementById("totalRegistros");
-    const fechaInicial = document.getElementById("fechaInicial");
-    const fechaFinal = document.getElementById("fechaFinal");
-    const registrosVisibles = document.getElementById("registrosVisibles");
+        this.totalRegistros = document.getElementById("totalRegistros");
+        this.fechaInicial = document.getElementById("fechaInicial");
+        this.fechaFinal = document.getElementById("fechaFinal");
+        this.registrosVisibles = document.getElementById("registrosVisibles");
 
-    const modal = document.getElementById("modalRegistro");
-    const form = document.getElementById("formRegistro");
+        this.modal = document.getElementById("modalRegistro");
+        this.form = document.getElementById("formRegistro");
 
-    // ==========================================
-    // FORMATEAR FECHAS
-    // ==========================================
+    }
 
-    function normalizarFecha(fecha) {
+    normalizarFecha(fecha) {
 
         if (!fecha) return "";
 
@@ -36,24 +31,22 @@ document.addEventListener("DOMContentLoaded", () => {
         }
 
         return String(fecha).slice(0, 10);
+
     }
 
-    function formatoFecha(fecha) {
+    formatoFecha(fecha) {
 
-        const fechaNormalizada = normalizarFecha(fecha);
+        const fechaNormalizada = this.normalizarFecha(fecha);
 
         if (!fechaNormalizada) return "";
 
         const [anio, mes, dia] = fechaNormalizada.split("-");
 
         return `${dia}/${mes}/${anio}`;
+
     }
 
-    // ==========================================
-    // FORMATEAR HORAS
-    // ==========================================
-
-    function formatoHora(hora) {
+    formatoHora(hora) {
 
         if (!hora) return "No indicado";
 
@@ -72,13 +65,10 @@ document.addEventListener("DOMContentLoaded", () => {
                 minute: "2-digit",
                 hour12: true
             });
+
     }
 
-    // ==========================================
-    // OBTENER DÍA DE LA SEMANA
-    // ==========================================
-
-    function obtenerDia(fecha) {
+    obtenerDia(fecha) {
 
         const dias = [
             "Domingo", "Lunes", "Martes", "Miércoles",
@@ -88,17 +78,14 @@ document.addEventListener("DOMContentLoaded", () => {
         const [anio, mes, dia] = fecha.split("-").map(Number);
 
         return dias[new Date(anio, mes - 1, dia).getDay()];
+
     }
 
-    // ==========================================
-    // CONSULTAR REGISTROS DESDE MYSQL
-    // ==========================================
-
-    async function obtenerRegistros() {
+    async obtenerRegistros() {
 
         try {
 
-            const respuesta = await fetch(API_URL);
+            const respuesta = await fetch(this.API_URL);
 
             if (!respuesta.ok) {
                 throw new Error("No se pudieron consultar los registros.");
@@ -106,10 +93,10 @@ document.addEventListener("DOMContentLoaded", () => {
 
             const datos = await respuesta.json();
 
-            registros = datos.map(registro => ({
+            this.registros = datos.map(registro => ({
 
                 id: registro.id_registro,
-                fecha: normalizarFecha(registro.fecha),
+                fecha: this.normalizarFecha(registro.fecha),
                 dia: registro.dia,
                 hora: registro.hora,
                 tipo: registro.tipo_movimiento,
@@ -118,13 +105,13 @@ document.addEventListener("DOMContentLoaded", () => {
 
             }));
 
-            mostrarRegistros();
+            this.mostrarRegistros();
 
         } catch (error) {
 
             console.error("Error al obtener registros:", error);
 
-            tabla.innerHTML = `
+            this.tabla.innerHTML = `
                 <tr>
                     <td colspan="6" class="empty-message">
                         Error al conectar con el servidor.
@@ -135,21 +122,18 @@ document.addEventListener("DOMContentLoaded", () => {
             alert("No se pudieron cargar los registros desde MySQL.");
 
         }
+
     }
 
-    // ==========================================
-    // CARGAR TIPOS DE MOVIMIENTO
-    // ==========================================
+    cargarTipos() {
 
-    function cargarTipos() {
-
-        const seleccionActual = filtroTipo.value;
+        const seleccionActual = this.filtroTipo.value;
 
         const tipos = [
-            ...new Set(registros.map(r => r.tipo))
+            ...new Set(this.registros.map(r => r.tipo))
         ].sort();
 
-        filtroTipo.innerHTML =
+        this.filtroTipo.innerHTML =
             '<option value="">Todos los movimientos</option>';
 
         tipos.forEach(tipo => {
@@ -159,11 +143,11 @@ document.addEventListener("DOMContentLoaded", () => {
             opcion.value = tipo;
             opcion.textContent = tipo;
 
-            filtroTipo.appendChild(opcion);
+            this.filtroTipo.appendChild(opcion);
 
         });
 
-        filtroTipo.value = tipos.includes(seleccionActual)
+        this.filtroTipo.value = tipos.includes(seleccionActual)
             ? seleccionActual
             : "";
 
@@ -184,13 +168,10 @@ document.addEventListener("DOMContentLoaded", () => {
             });
 
         }
+
     }
 
-    // ==========================================
-    // CREAR CELDAS
-    // ==========================================
-
-    function crearCelda(fila, texto) {
+    crearCelda(fila, texto) {
 
         const celda = document.createElement("td");
 
@@ -200,23 +181,19 @@ document.addEventListener("DOMContentLoaded", () => {
 
     }
 
-    // ==========================================
-    // MOSTRAR REGISTROS
-    // ==========================================
+    mostrarRegistros() {
 
-    function mostrarRegistros() {
+        const texto = this.buscador.value.toLowerCase().trim();
+        const fecha = this.filtroFecha.value;
+        const tipo = this.filtroTipo.value;
 
-        const texto = buscador.value.toLowerCase().trim();
-        const fecha = filtroFecha.value;
-        const tipo = filtroTipo.value;
-
-        const filtrados = registros.filter(registro => {
+        const filtrados = this.registros.filter(registro => {
 
             const contenido = [
 
                 registro.fecha,
                 registro.dia,
-                formatoHora(registro.hora),
+                this.formatoHora(registro.hora),
                 registro.tipo,
                 registro.persona,
                 registro.detalle
@@ -233,20 +210,20 @@ document.addEventListener("DOMContentLoaded", () => {
 
         });
 
-        tabla.innerHTML = "";
+        this.tabla.innerHTML = "";
 
         filtrados.forEach(registro => {
 
             const fila = document.createElement("tr");
 
-            crearCelda(fila, formatoFecha(registro.fecha));
-            crearCelda(fila, registro.dia);
-            crearCelda(fila, formatoHora(registro.hora));
-            crearCelda(fila, registro.tipo);
-            crearCelda(fila, registro.persona);
-            crearCelda(fila, registro.detalle);
+            this.crearCelda(fila, this.formatoFecha(registro.fecha));
+            this.crearCelda(fila, registro.dia);
+            this.crearCelda(fila, this.formatoHora(registro.hora));
+            this.crearCelda(fila, registro.tipo);
+            this.crearCelda(fila, registro.persona);
+            this.crearCelda(fila, registro.detalle);
 
-            tabla.appendChild(fila);
+            this.tabla.appendChild(fila);
 
         });
 
@@ -260,73 +237,48 @@ document.addEventListener("DOMContentLoaded", () => {
             celda.className = "empty-message";
 
             fila.appendChild(celda);
-            tabla.appendChild(fila);
+            this.tabla.appendChild(fila);
 
         }
 
-        totalRegistros.textContent = registros.length;
+        this.totalRegistros.textContent = this.registros.length;
 
-        registrosVisibles.textContent =
-            `${filtrados.length} de ${registros.length} registros`;
+        this.registrosVisibles.textContent =
+            `${filtrados.length} de ${this.registros.length} registros`;
 
-        const fechas = registros
+        const fechas = this.registros
             .map(r => r.fecha)
             .filter(Boolean)
             .sort();
 
-        fechaInicial.textContent =
-            fechas.length ? formatoFecha(fechas[0]) : "—";
+        this.fechaInicial.textContent =
+            fechas.length ? this.formatoFecha(fechas[0]) : "—";
 
-        fechaFinal.textContent =
-            fechas.length ? formatoFecha(fechas[fechas.length - 1]) : "—";
+        this.fechaFinal.textContent =
+            fechas.length ? this.formatoFecha(fechas[fechas.length - 1]) : "—";
 
-        cargarTipos();
+        this.cargarTipos();
 
     }
 
-    // ==========================================
-    // ABRIR Y CERRAR FORMULARIO
-    // ==========================================
+    abrirModal() {
 
-    function abrirModal() {
-
-        modal.classList.add("show");
+        this.modal.classList.add("show");
 
         document.getElementById("nuevaFecha").value =
             new Date().toLocaleDateString("en-CA");
 
     }
 
-    function cerrarModal() {
+    cerrarModal() {
 
-        modal.classList.remove("show");
+        this.modal.classList.remove("show");
 
-        form.reset();
+        this.form.reset();
 
     }
 
-    document.getElementById("btnNuevoRegistro")
-        .addEventListener("click", abrirModal);
-
-    document.getElementById("btnCerrarModal")
-        .addEventListener("click", cerrarModal);
-
-    document.getElementById("btnCancelar")
-        .addEventListener("click", cerrarModal);
-
-    modal.addEventListener("click", event => {
-
-        if (event.target === modal) {
-            cerrarModal();
-        }
-
-    });
-
-    // ==========================================
-    // GUARDAR REGISTRO EN MYSQL
-    // ==========================================
-
-    form.addEventListener("submit", async event => {
+    async registrarRegistro(event) {
 
         event.preventDefault();
 
@@ -338,7 +290,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
             fecha,
 
-            dia: obtenerDia(fecha),
+            dia: this.obtenerDia(fecha),
 
             hora: horaValor || null,
 
@@ -356,7 +308,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
         try {
 
-            const respuesta = await fetch(API_URL, {
+            const respuesta = await fetch(this.API_URL, {
 
                 method: "POST",
 
@@ -376,9 +328,9 @@ document.addEventListener("DOMContentLoaded", () => {
                 );
             }
 
-            cerrarModal();
+            this.cerrarModal();
 
-            await obtenerRegistros();
+            await this.obtenerRegistros();
 
             alert("Registro guardado correctamente en MySQL.");
 
@@ -390,33 +342,69 @@ document.addEventListener("DOMContentLoaded", () => {
 
         }
 
-    });
+    }
 
-    // ==========================================
-    // FILTROS
-    // ==========================================
+    configurarEventos() {
 
-    buscador.addEventListener("input", mostrarRegistros);
+        document.getElementById("btnNuevoRegistro")
+            .addEventListener("click", () => this.abrirModal());
 
-    filtroFecha.addEventListener("change", mostrarRegistros);
+        document.getElementById("btnCerrarModal")
+            .addEventListener("click", () => this.cerrarModal());
 
-    filtroTipo.addEventListener("change", mostrarRegistros);
+        document.getElementById("btnCancelar")
+            .addEventListener("click", () => this.cerrarModal());
 
-    document.getElementById("btnLimpiarFiltros")
-        .addEventListener("click", () => {
+        this.modal.addEventListener("click", event => {
 
-            buscador.value = "";
-            filtroFecha.value = "";
-            filtroTipo.value = "";
-
-            mostrarRegistros();
+            if (event.target === this.modal) {
+                this.cerrarModal();
+            }
 
         });
 
-    // ==========================================
-    // INICIALIZAR
-    // ==========================================
+        this.form.addEventListener("submit", event => {
+            this.registrarRegistro(event);
+        });
 
-    obtenerRegistros();
+        this.buscador.addEventListener("input", () => {
+            this.mostrarRegistros();
+        });
+
+        this.filtroFecha.addEventListener("change", () => {
+            this.mostrarRegistros();
+        });
+
+        this.filtroTipo.addEventListener("change", () => {
+            this.mostrarRegistros();
+        });
+
+        document.getElementById("btnLimpiarFiltros")
+            .addEventListener("click", () => {
+
+                this.buscador.value = "";
+                this.filtroFecha.value = "";
+                this.filtroTipo.value = "";
+
+                this.mostrarRegistros();
+
+            });
+
+    }
+
+    iniciar() {
+
+        this.configurarEventos();
+        this.obtenerRegistros();
+
+    }
+
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    const registroDiario = new RegistroDiario();
+
+    registroDiario.iniciar();
 
 });

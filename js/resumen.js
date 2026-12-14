@@ -1,124 +1,92 @@
 
-// ==========================================
-// MEGA ESTRUCTURAS - MÓDULO RESUMEN
-// ==========================================
+class Resumen {
 
-document.addEventListener("DOMContentLoaded", () => {
+    constructor() {
 
-    const STORAGE_KEY = "mega_registro_diario_v1";
+        this.API_URL = "/api/registro-diario";
 
-    const fechaInicialInput =
-        document.getElementById("fechaInicialResumen");
+        this.registros = [];
 
-    const fechaFinalInput =
-        document.getElementById("fechaFinalResumen");
+        this.calculos = new CalculoResumen();
 
-    const btnActualizar =
-        document.getElementById("btnActualizarResumen");
+        this.fechaInicialInput =
+            document.getElementById("fechaInicialResumen");
 
-    const tabla =
-        document.getElementById("tablaResumen");
+        this.fechaFinalInput =
+            document.getElementById("fechaFinalResumen");
 
-    const totalPeriodo =
-        document.getElementById("totalPeriodo");
+        this.btnActualizar =
+            document.getElementById("btnActualizarResumen");
 
-    const totalTabla =
-        document.getElementById("totalTabla");
+        this.tabla =
+            document.getElementById("tablaResumen");
 
-    const textoPeriodo =
-        document.getElementById("textoPeriodo");
+        this.totalPeriodo =
+            document.getElementById("totalPeriodo");
 
-    const cantidadDias =
-        document.getElementById("cantidadDias");
+        this.totalTabla =
+            document.getElementById("totalTabla");
 
-    // Leer registros del Registro Diario
-    function obtenerRegistros() {
+        this.textoPeriodo =
+            document.getElementById("textoPeriodo");
+
+        this.cantidadDias =
+            document.getElementById("cantidadDias");
+
+    }
+
+    async obtenerRegistros() {
 
         try {
 
-            return JSON.parse(
-                localStorage.getItem(STORAGE_KEY)
-            ) || [];
+            const respuesta = await fetch(this.API_URL);
+
+            if (!respuesta.ok) {
+                throw new Error("No se pudieron consultar los registros.");
+            }
+
+            const datos = await respuesta.json();
+
+            if (!Array.isArray(datos)) {
+                throw new Error("La respuesta del servidor no es válida.");
+            }
+
+            this.registros = datos.map(registro => ({
+
+                id: registro.id_registro,
+                fecha: this.calculos.normalizarFecha(registro.fecha),
+                dia: registro.dia,
+                tipo: registro.tipo_movimiento,
+                persona: registro.persona_empresa,
+                detalle: registro.detalle_registro
+
+            }));
+
+            return true;
 
         } catch (error) {
 
-            console.error("Error leyendo registros:", error);
-            return [];
+            console.error("Error al obtener registros:", error);
+
+            this.tabla.innerHTML = `
+                <tr>
+                    <td colspan="3">
+                        Error al conectar con el servidor.
+                    </td>
+                </tr>
+            `;
+
+            this.totalPeriodo.textContent = "0";
+            this.totalTabla.textContent = "0";
+            this.cantidadDias.textContent = "0 días";
+
+            return false;
 
         }
 
     }
 
-    // Formatear fecha para mostrar
-    function formatoFecha(fecha) {
-
-        const [anio, mes, dia] = fecha.split("-");
-
-        return `${dia}/${mes}/${anio}`;
-
-    }
-
-    // Obtener día de la semana
-    function obtenerDia(fecha) {
-
-        const dias = [
-            "domingo",
-            "lunes",
-            "martes",
-            "miércoles",
-            "jueves",
-            "viernes",
-            "sábado"
-        ];
-
-        const [anio, mes, dia] = fecha.split("-").map(Number);
-
-        return dias[new Date(anio, mes - 1, dia).getDay()];
-
-    }
-
-    // Generar fechas entre dos fechas, incluyendo ambas
-    function generarFechas(inicio, fin) {
-
-        const fechas = [];
-
-        const [anioInicio, mesInicio, diaInicio] =
-            inicio.split("-").map(Number);
-
-        const [anioFin, mesFin, diaFin] =
-            fin.split("-").map(Number);
-
-        const fechaActual = new Date(
-            anioInicio, mesInicio - 1, diaInicio
-        );
-
-        const fechaFinal = new Date(
-            anioFin, mesFin - 1, diaFin
-        );
-
-        while (fechaActual <= fechaFinal) {
-
-            const anio = fechaActual.getFullYear();
-            const mes = String(
-                fechaActual.getMonth() + 1
-            ).padStart(2, "0");
-
-            const dia = String(
-                fechaActual.getDate()
-            ).padStart(2, "0");
-
-            fechas.push(`${anio}-${mes}-${dia}`);
-
-            fechaActual.setDate(fechaActual.getDate() + 1);
-
-        }
-
-        return fechas;
-
-    }
-
-    // Crear celda
-    function agregarCelda(fila, contenido) {
+    agregarCelda(fila, contenido) {
 
         const celda = document.createElement("td");
 
@@ -128,15 +96,12 @@ document.addEventListener("DOMContentLoaded", () => {
 
     }
 
-    // Actualizar resumen
-    function actualizarResumen() {
+    actualizarResumen() {
 
-        const registros = obtenerRegistros();
+        const inicio = this.fechaInicialInput.value;
+        const fin = this.fechaFinalInput.value;
 
-        const inicio = fechaInicialInput.value;
-        const fin = fechaFinalInput.value;
-
-        tabla.innerHTML = "";
+        this.tabla.innerHTML = "";
 
         if (!inicio || !fin) {
 
@@ -152,22 +117,13 @@ document.addEventListener("DOMContentLoaded", () => {
 
         }
 
-        // Contar registros por fecha
-        const conteo = {};
+        const conteo = this.calculos.contarRegistros(
+            this.registros,
+            inicio,
+            fin
+        );
 
-        registros.forEach(registro => {
-
-            if (registro.fecha >= inicio && registro.fecha <= fin) {
-
-                conteo[registro.fecha] =
-                    (conteo[registro.fecha] || 0) + 1;
-
-            }
-
-        });
-
-        // Crear tabla diaria, incluyendo días sin movimientos
-        const fechas = generarFechas(inicio, fin);
+        const fechas = this.calculos.generarFechas(inicio, fin);
 
         let total = 0;
 
@@ -179,57 +135,91 @@ document.addEventListener("DOMContentLoaded", () => {
 
             const fila = document.createElement("tr");
 
-            agregarCelda(fila, formatoFecha(fecha));
-            agregarCelda(fila, obtenerDia(fecha));
-            agregarCelda(fila, cantidad);
+            this.agregarCelda(
+                fila,
+                this.calculos.formatoFecha(fecha)
+            );
 
-            tabla.appendChild(fila);
+            this.agregarCelda(
+                fila,
+                this.calculos.obtenerDia(fecha)
+            );
+
+            this.agregarCelda(fila, cantidad);
+
+            this.tabla.appendChild(fila);
 
         });
 
-        // Actualizar indicadores
-        totalPeriodo.textContent = total;
-        totalTabla.textContent = total;
+        this.totalPeriodo.textContent = total;
+        this.totalTabla.textContent = total;
 
-        textoPeriodo.textContent =
-            `${formatoFecha(inicio)} al ${formatoFecha(fin)}`;
+        this.textoPeriodo.textContent =
+            `${this.calculos.formatoFecha(inicio)} al ${this.calculos.formatoFecha(fin)}`;
 
-        cantidadDias.textContent =
+        this.cantidadDias.textContent =
             `${fechas.length} ${fechas.length === 1 ? "día" : "días"}`;
 
     }
 
-    // Establecer fecha final según el último registro
-    function inicializarFechas() {
+    inicializarFechas() {
 
-        const registros = obtenerRegistros();
+        if (this.registros.length > 0) {
 
-        if (registros.length > 0) {
-
-            const fechas = registros
+            const fechas = this.registros
                 .map(registro => registro.fecha)
                 .filter(Boolean)
                 .sort();
 
-            fechaFinalInput.value = fechas[fechas.length - 1];
+            this.fechaFinalInput.value = fechas[fechas.length - 1];
 
         } else {
 
-            fechaFinalInput.value = fechaInicialInput.value;
+            this.fechaFinalInput.value =
+                this.fechaInicialInput.value;
 
         }
 
     }
 
-    // Eventos
-    btnActualizar.addEventListener("click", actualizarResumen);
+    configurarEventos() {
 
-    fechaInicialInput.addEventListener("change", actualizarResumen);
+        this.btnActualizar.addEventListener("click", () => {
+            this.actualizarResumen();
+        });
 
-    fechaFinalInput.addEventListener("change", actualizarResumen);
+        this.fechaInicialInput.addEventListener("change", () => {
+            this.actualizarResumen();
+        });
 
-    // Inicializar
-    inicializarFechas();
-    actualizarResumen();
+        this.fechaFinalInput.addEventListener("change", () => {
+            this.actualizarResumen();
+        });
+
+    }
+
+    async iniciar() {
+
+        this.configurarEventos();
+
+        const conectado = await this.obtenerRegistros();
+
+        if (conectado) {
+
+            this.inicializarFechas();
+
+            this.actualizarResumen();
+
+        }
+
+    }
+
+}
+
+document.addEventListener("DOMContentLoaded", () => {
+
+    const resumen = new Resumen();
+
+    resumen.iniciar();
 
 });
