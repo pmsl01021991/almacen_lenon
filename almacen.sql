@@ -1,4 +1,4 @@
-CREATE DATABASE almacen_megaestructuras
+CREATE DATABASE IF NOT EXISTS almacen_megaestructuras
 CHARACTER SET utf8mb4
 COLLATE utf8mb4_unicode_ci;
 
@@ -8,7 +8,7 @@ CREATE TABLE registro_diario (
     id_registro INT AUTO_INCREMENT PRIMARY KEY,
     fecha DATE NOT NULL,
     dia VARCHAR(15) NOT NULL,
-    hora TIME NOT NULL,
+    hora TIME NULL,
     tipo_movimiento VARCHAR(50) NOT NULL,
     persona_empresa VARCHAR(150),
     detalle_registro TEXT,
@@ -321,5 +321,8 @@ VALUES
 ('2026-12-04', 'Viernes', NULL, 'Préstamo / salida de herramienta', 'Huaso', 'entrega de broca para tornillo autoroscante');
 
 COMMIT;
+
+SELECT COUNT(*) AS total_registros
+FROM registro_diario;
 
 
