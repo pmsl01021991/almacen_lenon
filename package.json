@@ -1,11 +1,14 @@
+
 {
   "name": "almacen_megaestructura",
   "version": "1.0.0",
-  "description": "Paso 1. Instalar Firebase CLI\r Vamos a hacerlo desde VS Code, sin necesidad de Android Studio ni de configurar servidores locales.",
-  "main": "index.js",
+  "description": "Sistema de Control de Almacen - MEGA ESTRUCTURAS",
+  "main": "main.js",
   "scripts": {
     "start": "node server.js",
-    "dev": "nodemon server.js"
+    "dev": "nodemon server.js",
+    "electron": "electron .",
+    "build:win": "electron-builder --win nsis"
   },
   "repository": {
     "type": "git",
@@ -27,6 +30,28 @@
     "mysql2": "^3.26.1"
   },
   "devDependencies": {
+    "electron": "^45.7.0",
+    "electron-builder": "^26.18.0",
     "nodemon": "^3.1.14"
+  },
+  "build": {
+    "appId": "com.megastructuras.almacen",
+    "productName": "MEGA ESTRUCTURAS",
+    "directories": {
+      "output": "dist"
+    },
+    "files": [
+      "main.js",
+      "package.json"
+    ],
+    "win": {
+      "target": "nsis"
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true
+    }
   }
 }
