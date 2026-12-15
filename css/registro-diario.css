@@ -290,6 +290,24 @@
     margin-top: 24px;
 }
 
+.btn-editar-registro {
+    padding: 7px 14px;
+    border: 1px solid #1D5B91;
+    border-radius: 7px;
+    background: #E4EDF7;
+    color: #12345A;
+    font-size: 12px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.25s ease;
+}
+
+.btn-editar-registro:hover {
+    background: #12345A;
+    color: #ffffff;
+    transform: translateY(-1px);
+}
+
 @media (max-width: 900px) {
     .daily-filters {
         flex-wrap: wrap;

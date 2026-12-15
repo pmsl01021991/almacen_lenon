@@ -33,24 +33,15 @@ export function notificarError(mensaje) {
 }
 
 
+
 export function notificarAdvertencia(mensaje) {
-    Swal.fire({
+    toast.fire({
         icon: "warning",
-        title: "¡Atención!",
-        text: mensaje,
-        confirmButtonText: "Entendido",
-        confirmButtonColor: "#12345A",
-        background: "#ffffff",
-        color: "#0B1F38",
-        backdrop: "rgba(5, 18, 35, 0.75)",
-        allowOutsideClick: false,
-        customClass: {
-            popup: "mega-alerta-central",
-            title: "mega-alerta-titulo",
-            confirmButton: "mega-alerta-boton"
-        }
+        title: mensaje,
+        timer: 4000
     });
 }
+
 
 
 // Mensaje informativo
