@@ -1,0 +1,2618 @@
+[
+  {
+    "fecha": "2026-11-07",
+    "dia": "Sábado",
+    "hora": "11:42 a. m.",
+    "tipo_movimiento": "Visita / servicio",
+    "persona_empresa": "Carlos Huón",
+    "detalle_registro": "Llegó un carro para colocar silicona en los costados de un furgón chico."
+  },
+  {
+    "fecha": "2026-11-07",
+    "dia": "Sábado",
+    "hora": "11:42 a. m.",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "No indicado",
+    "detalle_registro": "Se recibieron 2 cilindros."
+  },
+  {
+    "fecha": "2026-11-09",
+    "dia": "Lunes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Visita / mantenimiento",
+    "persona_empresa": "Señor Chaucha",
+    "detalle_registro": "Vino para darle un mantenimiento a una carroceria de camión"
+  },
+  {
+    "fecha": "2026-11-09",
+    "dia": "Lunes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Visita / cotización",
+    "persona_empresa": "Luis Alonso; recomendado por Abel Anhuasco (su primo)",
+    "detalle_registro": "Solicita cotización para un furgón de 7 toneladas."
+  },
+  {
+    "fecha": "2026-11-09",
+    "dia": "Lunes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "No indicado",
+    "detalle_registro": "Vinieron a dejar los bidones de agua."
+  },
+  {
+    "fecha": "2026-11-09",
+    "dia": "Lunes",
+    "hora": "12:36 p. m.",
+    "tipo_movimiento": "Visita",
+    "persona_empresa": "Empresa de enfrente",
+    "detalle_registro": "Vinieron personas de la empresa ubicada al frente."
+  },
+  {
+    "fecha": "2026-11-10",
+    "dia": "Martes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Francisco",
+    "detalle_registro": "Entrega de guantes blancos."
+  },
+  {
+    "fecha": "2026-11-10",
+    "dia": "Martes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Visita / repuesto",
+    "persona_empresa": "No indicado",
+    "detalle_registro": "Llegó un jebe de puerta y “zapatos de pasamano”."
+  },
+  {
+    "fecha": "2026-11-10",
+    "dia": "Martes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Observación de stock",
+    "persona_empresa": "No indicado",
+    "detalle_registro": "Se anotó falta de disco escareador"
+  },
+  {
+    "fecha": "2026-11-10",
+    "dia": "Martes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Jesús Peso",
+    "detalle_registro": "Entrega de tapa oído."
+  },
+  {
+    "fecha": "2026-11-10",
+    "dia": "Martes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Jesús Peso",
+    "detalle_registro": "Entrega de guantes blancos"
+  },
+  {
+    "fecha": "2026-11-10",
+    "dia": "Martes",
+    "hora": "9:50 a. m.",
+    "tipo_movimiento": "Recojo de vehículo",
+    "persona_empresa": "Empresa Kalpa",
+    "detalle_registro": "Llegaron a recoger una furgoneta que había ingresado por mantenimiento."
+  },
+  {
+    "fecha": "2026-11-10",
+    "dia": "Martes",
+    "hora": "10:18 a. m.",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "No indicado",
+    "detalle_registro": "Se registraron 2 botellas de mezcla."
+  },
+  {
+    "fecha": "2026-11-10",
+    "dia": "Martes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Víctor Silva",
+    "detalle_registro": "Entrega de guantes blancos."
+  },
+  {
+    "fecha": "2026-11-10",
+    "dia": "Martes",
+    "hora": "10:53 a. m.",
+    "tipo_movimiento": "Visita / recojo de vehículo",
+    "persona_empresa": "Personas de Puente Piedra; empresa de alimentos generales",
+    "detalle_registro": "Llegaron para recoger un camión y darle mantenimiento al termostín"
+  },
+  {
+    "fecha": "2026-11-10",
+    "dia": "Martes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Sebastián",
+    "detalle_registro": "Entrega de guantes blancos."
+  },
+  {
+    "fecha": "2026-11-10",
+    "dia": "Martes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "No indicado",
+    "detalle_registro": "Llegó material Poxica 37 con su diluyente y thinner Índigo 21"
+  },
+  {
+    "fecha": "2026-11-10",
+    "dia": "Martes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Armengol",
+    "detalle_registro": "Entrega de guantes blancos y lentes transparentes."
+  },
+  {
+    "fecha": "2026-11-11",
+    "dia": "Miércoles",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Toño",
+    "detalle_registro": "Entrega de lentes negros."
+  },
+  {
+    "fecha": "2026-11-11",
+    "dia": "Miércoles",
+    "hora": "No indicado",
+    "tipo_movimiento": "Recepción / visita",
+    "persona_empresa": "No indicado",
+    "detalle_registro": "Llegó material de ambulancia."
+  },
+  {
+    "fecha": "2026-11-11",
+    "dia": "Miércoles",
+    "hora": "No indicado",
+    "tipo_movimiento": "Observación de stock",
+    "persona_empresa": "No indicado",
+    "detalle_registro": "falta lija de 2000"
+  },
+  {
+    "fecha": "2026-11-11",
+    "dia": "Miércoles",
+    "hora": "12:40 p.m",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "No indicado",
+    "detalle_registro": "Llegó 1 plancha delgada y tubos galvanizados rectangular 7; también 10 planchas / tubos galvanizados redondo 20"
+  },
+  {
+    "fecha": "2026-11-11",
+    "dia": "Miércoles",
+    "hora": "3:10 p. m.",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "No indicado",
+    "detalle_registro": "Llegaron 10 kilos de soldadura de acero."
+  },
+  {
+    "fecha": "2026-11-11",
+    "dia": "Miércoles",
+    "hora": "No indicado",
+    "tipo_movimiento": "Observación de stock",
+    "persona_empresa": "No indicado",
+    "detalle_registro": "Se anotó que faltan hojas para sierra."
+  },
+  {
+    "fecha": "2026-11-11",
+    "dia": "Miércoles",
+    "hora": "3:20 p. m.",
+    "tipo_movimiento": "Recojo de vehículo",
+    "persona_empresa": "Jesús Medrano",
+    "detalle_registro": "Vino a recoger su vehículo “3.5” (vino buscando a Javier)."
+  },
+  {
+    "fecha": "2026-11-11",
+    "dia": "Miércoles",
+    "hora": "3:55 p. m.",
+    "tipo_movimiento": "Recojo de material",
+    "persona_empresa": "Gálvez Bruce",
+    "detalle_registro": "Llegaron a recoger 2 bolsas de suspensión."
+  },
+  {
+    "fecha": "2026-11-11",
+    "dia": "Miércoles",
+    "hora": "4:23 p. m.",
+    "tipo_movimiento": "Visita",
+    "persona_empresa": "Dos personas (sin identificar)",
+    "detalle_registro": "Vinieron 2 chicas."
+  },
+  {
+    "fecha": "2026-11-11",
+    "dia": "Miércoles",
+    "hora": "No indicado",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "Empresa JN",
+    "detalle_registro": "Dejó 50 planchas."
+  },
+  {
+    "fecha": "2026-11-12",
+    "dia": "Jueves",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Marlón",
+    "detalle_registro": "Máscara kit para pintar."
+  },
+  {
+    "fecha": "2026-11-12",
+    "dia": "Jueves",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Jhoney",
+    "detalle_registro": "Entrega de guantes blancos."
+  },
+  {
+    "fecha": "2026-11-12",
+    "dia": "Jueves",
+    "hora": "7:58 a. m.",
+    "tipo_movimiento": "Recojo de material",
+    "persona_empresa": "No indicado",
+    "detalle_registro": "Vinieron a recoger planchas al doblador"
+  },
+  {
+    "fecha": "2026-11-12",
+    "dia": "Jueves",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Orlando",
+    "detalle_registro": "Entrega de guantes plomos."
+  },
+  {
+    "fecha": "2026-11-12",
+    "dia": "Jueves",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Jair",
+    "detalle_registro": "Entrega de guantes plomos."
+  },
+  {
+    "fecha": "2026-11-12",
+    "dia": "Jueves",
+    "hora": "9:01 a. m.",
+    "tipo_movimiento": "Visita / servicio",
+    "persona_empresa": "Empresa Chapi",
+    "detalle_registro": "Vinieron para que coloquen riel."
+  },
+  {
+    "fecha": "2026-11-12",
+    "dia": "Jueves",
+    "hora": "No indicado",
+    "tipo_movimiento": "Visita / mantenimiento",
+    "persona_empresa": "Empresa Kalpa",
+    "detalle_registro": "Vinieron para darle mantenimiento a un furgón."
+  },
+  {
+    "fecha": "2026-11-12",
+    "dia": "Jueves",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Sebastián",
+    "detalle_registro": "Entrega de pistola para soplete."
+  },
+  {
+    "fecha": "2026-11-12",
+    "dia": "Jueves",
+    "hora": "11:15 a.m",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "Aceros Arequipa",
+    "detalle_registro": "Llegaron 6 tubos galvanizados de 6 metros."
+  },
+  {
+    "fecha": "2026-11-12",
+    "dia": "Jueves",
+    "hora": "12:40 p. m.",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "Aceros Arequipa",
+    "detalle_registro": "Llegó tubos galbanizados rectangular (1.5 *  2.5 * 5 * 6) 48; tubo galbanizado cuadrado 5; tubo galbanizado rectangular (2 * 4 * 8 *6) 12; tubo galbanizado redondo 50."
+  },
+  {
+    "fecha": "2026-11-12",
+    "dia": "Jueves",
+    "hora": "1:40 p.m",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "Aceros Arequipa",
+    "detalle_registro": "Llegaron 3 planchas."
+  },
+  {
+    "fecha": "2026-11-12",
+    "dia": "Jueves",
+    "hora": "2:40 p. m.",
+    "tipo_movimiento": "Préstamo / salida de herramienta",
+    "persona_empresa": "Jair",
+    "detalle_registro": "Se llevaron una llave de taladro y dado para autoperforante"
+  },
+  {
+    "fecha": "2026-11-12",
+    "dia": "Jueves",
+    "hora": "No indicado",
+    "tipo_movimiento": "Salida / préstamo de material",
+    "persona_empresa": "Cordova",
+    "detalle_registro": "Llevó una puntilla y un disco de amoladora"
+  },
+  {
+    "fecha": "2026-11-12",
+    "dia": "Jueves",
+    "hora": "No indicado",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "No indicado",
+    "detalle_registro": "Pintura:  verde 30; aluminio fino 4; azul electrico 3; azul naval 4; azul ultramar 4; rojo bermellón 4; rojo oxido 8."
+  },
+  {
+    "fecha": "2026-11-13",
+    "dia": "Viernes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Samir",
+    "detalle_registro": "Entrega de tapa oído."
+  },
+  {
+    "fecha": "2026-11-13",
+    "dia": "Viernes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Víctor Silva",
+    "detalle_registro": "Entrega de tapa oído."
+  },
+  {
+    "fecha": "2026-11-13",
+    "dia": "Viernes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Jonathan",
+    "detalle_registro": "Entrega de guantes blancos."
+  },
+  {
+    "fecha": "2026-11-13",
+    "dia": "Viernes",
+    "hora": "9:20 a. m.",
+    "tipo_movimiento": "Recojo de vehículo",
+    "persona_empresa": "Empresa Kalpa",
+    "detalle_registro": "Vinieron a recoger un carro H-100"
+  },
+  {
+    "fecha": "2026-11-13",
+    "dia": "Viernes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "No indicado",
+    "detalle_registro": "Entrega de tapa oído."
+  },
+  {
+    "fecha": "2026-11-13",
+    "dia": "Viernes",
+    "hora": "12:00 p. m.",
+    "tipo_movimiento": "Recojo de material",
+    "persona_empresa": "Empresa Kukuyá",
+    "detalle_registro": "Vinieron a recoger una plancha."
+  },
+  {
+    "fecha": "2026-11-13",
+    "dia": "Viernes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Préstamo / salida de herramienta",
+    "persona_empresa": "Víctor Silva",
+    "detalle_registro": "Prestamo de broca grande"
+  },
+  {
+    "fecha": "2026-11-13",
+    "dia": "Viernes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Visita / cotización",
+    "persona_empresa": "Raul",
+    "detalle_registro": "Cotizar un camión para hacer un eje retractil (vino en dia de ayer)"
+  },
+  {
+    "fecha": "2026-11-13",
+    "dia": "Viernes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Préstamo / salida de herramienta",
+    "persona_empresa": "Víctor Silva",
+    "detalle_registro": "entrega de huincha para pasa cable"
+  },
+  {
+    "fecha": "2026-11-13",
+    "dia": "Viernes",
+    "hora": "4:52 p.m",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "Aceros Arequipa",
+    "detalle_registro": "Legó 1 plancha"
+  },
+  {
+    "fecha": "2026-11-14",
+    "dia": "Sábado",
+    "hora": "8:20 a.m",
+    "tipo_movimiento": "Visita / servicio",
+    "persona_empresa": "Jesús",
+    "detalle_registro": "Vino para que le modifiquen una carrocería (indica que vino ayer)"
+  },
+  {
+    "fecha": "2026-11-14",
+    "dia": "Sábado",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Elias",
+    "detalle_registro": "entrega de guantes blancos"
+  },
+  {
+    "fecha": "2026-11-14",
+    "dia": "Sábado",
+    "hora": "No indicado",
+    "tipo_movimiento": "Préstamo / salida de herramienta",
+    "persona_empresa": "Armengol",
+    "detalle_registro": "se llevo el dado para autoperforante"
+  },
+  {
+    "fecha": "2026-11-14",
+    "dia": "Sábado",
+    "hora": "No indicado",
+    "tipo_movimiento": "Devolución de material",
+    "persona_empresa": "Cordova",
+    "detalle_registro": "devolvió los 2 discos de madera"
+  },
+  {
+    "fecha": "2026-11-14",
+    "dia": "Sábado",
+    "hora": "No indicado",
+    "tipo_movimiento": "Observación de stock",
+    "persona_empresa": "No indicado",
+    "detalle_registro": "falta cintillo 4*8"
+  },
+  {
+    "fecha": "2026-11-14",
+    "dia": "Sábado",
+    "hora": "11:50 a.m",
+    "tipo_movimiento": "Préstamo / salida de herramienta",
+    "persona_empresa": "Cordova (toño)",
+    "detalle_registro": "prestamo de disco para madera"
+  },
+  {
+    "fecha": "2026-11-16",
+    "dia": "Lunes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Jhoney",
+    "detalle_registro": "entrega de lentes transparentes"
+  },
+  {
+    "fecha": "2026-11-16",
+    "dia": "Lunes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "cristian(bancho)",
+    "detalle_registro": "entrega de guantes rojos"
+  },
+  {
+    "fecha": "2026-11-16",
+    "dia": "Lunes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Observación de stock",
+    "persona_empresa": "No indicado",
+    "detalle_registro": "falta bisagra de acero"
+  },
+  {
+    "fecha": "2026-11-16",
+    "dia": "Lunes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Préstamo / salida de herramienta",
+    "persona_empresa": "Víctor Silva",
+    "detalle_registro": "entrega de llave de taladro"
+  },
+  {
+    "fecha": "2026-11-16",
+    "dia": "Lunes",
+    "hora": "9:28 a.m",
+    "tipo_movimiento": "Visita / cotización",
+    "persona_empresa": "Benancio (recomendado por agustín)",
+    "detalle_registro": "vino para cotizar una furgón H-100"
+  },
+  {
+    "fecha": "2026-11-16",
+    "dia": "Lunes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Préstamo / salida de herramienta",
+    "persona_empresa": "Jair",
+    "detalle_registro": "Entrega de la broca mas grande"
+  },
+  {
+    "fecha": "2026-11-16",
+    "dia": "Lunes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Kevin",
+    "detalle_registro": "Entrega de guantes rojos"
+  },
+  {
+    "fecha": "2026-11-16",
+    "dia": "Lunes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Préstamo / salida de herramienta",
+    "persona_empresa": "Cristian Ruiz",
+    "detalle_registro": "entrega de broca de 35 mm y su guia"
+  },
+  {
+    "fecha": "2026-11-17",
+    "dia": "Martes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Orlando",
+    "detalle_registro": "Entrega de tapa oído."
+  },
+  {
+    "fecha": "2026-11-17",
+    "dia": "Martes",
+    "hora": "10:50 a.m",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "No indicado",
+    "detalle_registro": "llego visagra mariposa"
+  },
+  {
+    "fecha": "2026-11-17",
+    "dia": "Martes",
+    "hora": "11:20 a.m",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "ELCOPE",
+    "detalle_registro": "llegó cables: rojos 5 ; negro 5; azul 5; verde 5; amarillo 5; blanco 5."
+  },
+  {
+    "fecha": "2026-11-17",
+    "dia": "Martes",
+    "hora": "2:58 p.m",
+    "tipo_movimiento": "Visita / servicio",
+    "persona_empresa": "Polioretano Peru",
+    "detalle_registro": "vino para su revisión de rampa"
+  },
+  {
+    "fecha": "2026-11-17",
+    "dia": "Martes",
+    "hora": "4:00 p.m",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "Indigo Química",
+    "detalle_registro": "llegó pintura: negro 100; blanco 80"
+  },
+  {
+    "fecha": "2026-11-17",
+    "dia": "Martes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Gerly",
+    "detalle_registro": "Entrega de lentes negros."
+  },
+  {
+    "fecha": "2026-11-17",
+    "dia": "Martes",
+    "hora": "17:32 p.m",
+    "tipo_movimiento": "Devolución de material",
+    "persona_empresa": "Armengol",
+    "detalle_registro": "devolvió el dado para el autoperforante"
+  },
+  {
+    "fecha": "2026-11-17",
+    "dia": "Martes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Devolución de material",
+    "persona_empresa": "Cristian Ruiz",
+    "detalle_registro": "devolvió la broca de 35 mm y su guía"
+  },
+  {
+    "fecha": "2026-11-17",
+    "dia": "Martes",
+    "hora": "17:42 p.m",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "No indicado",
+    "detalle_registro": "Llegó un rollo de piso para ambulancia"
+  },
+  {
+    "fecha": "2026-11-18",
+    "dia": "Miercoles",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Erick",
+    "detalle_registro": "entrega de tapa oido"
+  },
+  {
+    "fecha": "2026-11-18",
+    "dia": "Miercoles",
+    "hora": "8:25 a.m",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "Aceros Arequipa",
+    "detalle_registro": "llegó 30 planchas"
+  },
+  {
+    "fecha": "2026-11-18",
+    "dia": "Miercoles",
+    "hora": "No indicado",
+    "tipo_movimiento": "Préstamo / salida de herramienta",
+    "persona_empresa": "Alan",
+    "detalle_registro": "entrega de disco de madera"
+  },
+  {
+    "fecha": "2026-11-18",
+    "dia": "Miercoles",
+    "hora": "No indicado",
+    "tipo_movimiento": "Devolución de material",
+    "persona_empresa": "Alan",
+    "detalle_registro": "devolvió el disco de madera"
+  },
+  {
+    "fecha": "2026-11-18",
+    "dia": "Miercoles",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Nando",
+    "detalle_registro": "entrega de wincha de 5 metros"
+  },
+  {
+    "fecha": "2026-11-18",
+    "dia": "Miercoles",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Jhoney",
+    "detalle_registro": "entrega de guantes rojos"
+  },
+  {
+    "fecha": "2026-11-18",
+    "dia": "Miercoles",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Kevin",
+    "detalle_registro": "entrega de lentes negros"
+  },
+  {
+    "fecha": "2026-11-18",
+    "dia": "Miercoles",
+    "hora": "10:18 a.m",
+    "tipo_movimiento": "Visita / mantenimiento",
+    "persona_empresa": "Magallanes",
+    "detalle_registro": "vino para instalación de una puerta"
+  },
+  {
+    "fecha": "2026-11-18",
+    "dia": "Miercoles",
+    "hora": "No indicado",
+    "tipo_movimiento": "Préstamo / salida de herramienta",
+    "persona_empresa": "Víctor Silva",
+    "detalle_registro": "entrega de sacabocado de 25 mm"
+  },
+  {
+    "fecha": "2026-11-18",
+    "dia": "Miercoles",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Cristian Ruiz",
+    "detalle_registro": "entrega de guantes blancos"
+  },
+  {
+    "fecha": "2026-11-18",
+    "dia": "Miercoles",
+    "hora": "11:15 a.m",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "No indicado",
+    "detalle_registro": "llegaron 30 bidones de agua y el dispensador"
+  },
+  {
+    "fecha": "2026-11-18",
+    "dia": "Miercoles",
+    "hora": "12:30 p.m",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "Aceros Arequipa",
+    "detalle_registro": "llegó tubo galbanizado rectangular (2.0 * 4.0 * 8.0 * 6 m) 10; plancha delgada 20; tubo galbanizado cuadrado 55; tubo galvabizado rectangular (1.5 * 2.5 * 5 * 6)  9; plancha (3.9 * 1.20 m * 2.40 m) 11; plancha (4.5 * 1.50 m * 3 m) 5"
+  },
+  {
+    "fecha": "2026-11-18",
+    "dia": "Miercoles",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Harly",
+    "detalle_registro": "entrega de guantes rojos"
+  },
+  {
+    "fecha": "2026-11-18",
+    "dia": "Miercoles",
+    "hora": "No indicado",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "No indicado",
+    "detalle_registro": "llegó thinner extra Oro 30"
+  },
+  {
+    "fecha": "2026-11-18",
+    "dia": "Miercoles",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Huaso",
+    "detalle_registro": "entrega de guantes blancos"
+  },
+  {
+    "fecha": "2026-11-18",
+    "dia": "Miercoles",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Erick",
+    "detalle_registro": "entrega de lentes transparentes"
+  },
+  {
+    "fecha": "2026-11-19",
+    "dia": "Jueves",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Nando",
+    "detalle_registro": "entrega de llave para taladro"
+  },
+  {
+    "fecha": "2026-11-19",
+    "dia": "Jueves",
+    "hora": "No indicado",
+    "tipo_movimiento": "Préstamo / salida de herramienta",
+    "persona_empresa": "Toño",
+    "detalle_registro": "entrega de llave para taladro"
+  },
+  {
+    "fecha": "2026-11-19",
+    "dia": "Jueves",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Orlando",
+    "detalle_registro": "entrega de guantes blancos"
+  },
+  {
+    "fecha": "2026-11-19",
+    "dia": "Jueves",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Marlón",
+    "detalle_registro": "entrega de tapa oido"
+  },
+  {
+    "fecha": "2026-11-19",
+    "dia": "Jueves",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Marlón",
+    "detalle_registro": "entrega de guantes blancos"
+  },
+  {
+    "fecha": "2026-11-19",
+    "dia": "Jueves",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Erick",
+    "detalle_registro": "entrega de wincha de 5 metros"
+  },
+  {
+    "fecha": "2026-11-19",
+    "dia": "Jueves",
+    "hora": "3:45 p.m",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "Empresa Lenmex",
+    "detalle_registro": "llegó brocas: 1/4 20; 5/16 40; 3/8 5; 3/16 cobaltado 36; 1/8 cobaltado 24; 1/8 20; 3/16 40"
+  },
+  {
+    "fecha": "2026-11-19",
+    "dia": "Jueves",
+    "hora": "No indicado",
+    "tipo_movimiento": "Observación de stock",
+    "persona_empresa": "No indicado",
+    "detalle_registro": "falta silicona amarilla"
+  },
+  {
+    "fecha": "2026-11-19",
+    "dia": "Jueves",
+    "hora": "4:05 p.m",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "Hermana Diana",
+    "detalle_registro": "llegó bisagras de 14 ' : 23"
+  },
+  {
+    "fecha": "2026-11-19",
+    "dia": "Jueves",
+    "hora": "No indicado",
+    "tipo_movimiento": "Observación de stock",
+    "persona_empresa": "Urber",
+    "detalle_registro": "devolver macilla al señor urber"
+  },
+  {
+    "fecha": "2026-11-20",
+    "dia": "Viernes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Nando",
+    "detalle_registro": "entrega de guantes blancos"
+  },
+  {
+    "fecha": "2026-11-20",
+    "dia": "Viernes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Cordova",
+    "detalle_registro": "entrega de guantes blancos"
+  },
+  {
+    "fecha": "2026-11-20",
+    "dia": "Viernes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Jair",
+    "detalle_registro": "entrega de guantes rojos (gruesos)"
+  },
+  {
+    "fecha": "2026-11-20",
+    "dia": "Viernes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Juan",
+    "detalle_registro": "entrega de tapa oido"
+  },
+  {
+    "fecha": "2026-11-20",
+    "dia": "Viernes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Gerly",
+    "detalle_registro": "entrega de guantes plomos"
+  },
+  {
+    "fecha": "2026-11-20",
+    "dia": "Viernes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Leonardo",
+    "detalle_registro": "entrega de huincha de 5 metros"
+  },
+  {
+    "fecha": "2026-11-20",
+    "dia": "Viernes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Bacilio",
+    "detalle_registro": "entrega guantes blancos"
+  },
+  {
+    "fecha": "2026-11-20",
+    "dia": "Viernes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Jesús peso",
+    "detalle_registro": "entrega de llave para taladro"
+  },
+  {
+    "fecha": "2026-11-21",
+    "dia": "Sábado",
+    "hora": "8:20 a.m",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "Yafec",
+    "detalle_registro": "llegó : escobilla de copa 4; silicona para carro 6; afloja todo 6; llave para taladro 3; sacabocado de 25 mm 3; fusibles de 30 amperios 6 cajas; relay de 12 voltios 10 cajas; wincha de 8 m 2 cajas; cinta refractoria rojo y blanco 2 cajas"
+  },
+  {
+    "fecha": "2026-11-21",
+    "dia": "Sábado",
+    "hora": "No indicado",
+    "tipo_movimiento": "Préstamo / salida de herramienta",
+    "persona_empresa": "samir",
+    "detalle_registro": "entrega de sacabocado de 25 mm"
+  },
+  {
+    "fecha": "2026-11-21",
+    "dia": "Sábado",
+    "hora": "No indicado",
+    "tipo_movimiento": "Préstamo / salida de herramienta",
+    "persona_empresa": "Cristian Ruiz",
+    "detalle_registro": "entrega de sacabocado de 35 mm"
+  },
+  {
+    "fecha": "2026-11-21",
+    "dia": "Sábado",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Erick",
+    "detalle_registro": "entrega de guantes blancos"
+  },
+  {
+    "fecha": "2026-11-23",
+    "dia": "Lunes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Observación de stock",
+    "persona_empresa": "segundo",
+    "detalle_registro": "se llevó uba caja de disco de desbaste para el almacen de abajo"
+  },
+  {
+    "fecha": "2026-11-23",
+    "dia": "Lunes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Visita / cotización",
+    "persona_empresa": "Cesar Aylas",
+    "detalle_registro": "vino para cotizar una furgón , hablo con lenon hoy a las 7 a.m"
+  },
+  {
+    "fecha": "2026-11-23",
+    "dia": "Lunes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Leonardo",
+    "detalle_registro": "entrega de guantes blancos"
+  },
+  {
+    "fecha": "2026-11-23",
+    "dia": "Lunes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Fernando",
+    "detalle_registro": "entrega de tapa oido"
+  },
+  {
+    "fecha": "2026-11-23",
+    "dia": "Lunes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Toño",
+    "detalle_registro": "entrega de puntilla para taladro"
+  },
+  {
+    "fecha": "2026-11-23",
+    "dia": "Lunes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Toño",
+    "detalle_registro": "entrega de guantes blancos"
+  },
+  {
+    "fecha": "2026-11-23",
+    "dia": "Lunes",
+    "hora": "11:50 a.m",
+    "tipo_movimiento": "Visita / servicio",
+    "persona_empresa": "Javier Noriega",
+    "detalle_registro": "vino para que le instalen la carrocería a su camión"
+  },
+  {
+    "fecha": "2026-11-23",
+    "dia": "Lunes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Toño",
+    "detalle_registro": "entrega de lentes blancos"
+  },
+  {
+    "fecha": "2026-11-23",
+    "dia": "Lunes",
+    "hora": "12:00 p.m",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "No indicado",
+    "detalle_registro": "recepcioné 2 balones de gas"
+  },
+  {
+    "fecha": "2026-11-23",
+    "dia": "Lunes",
+    "hora": "2:05 p.m",
+    "tipo_movimiento": "Visita / servicio",
+    "persona_empresa": "patricio garay",
+    "detalle_registro": "llegó para ver su avance de su camión (se comunico con luis ya que es su cliente)"
+  },
+  {
+    "fecha": "2026-11-24",
+    "dia": "Martes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Samir",
+    "detalle_registro": "entrega de guantes plomos"
+  },
+  {
+    "fecha": "2026-11-24",
+    "dia": "Martes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Fernando",
+    "detalle_registro": "entrega de guantes blancos"
+  },
+  {
+    "fecha": "2026-11-24",
+    "dia": "Martes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "Zumba (vidieria Perez)",
+    "detalle_registro": "llegó 2 vidrios para ambulancia"
+  },
+  {
+    "fecha": "2026-11-24",
+    "dia": "Martes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Armengol",
+    "detalle_registro": "entrega de guantes blancos"
+  },
+  {
+    "fecha": "2026-11-24",
+    "dia": "Martes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Devolución de material",
+    "persona_empresa": "Nando",
+    "detalle_registro": "devolvió la llave para taladro"
+  },
+  {
+    "fecha": "2026-11-24",
+    "dia": "Martes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Gerly",
+    "detalle_registro": "entrega de guantes rojos"
+  },
+  {
+    "fecha": "2026-11-24",
+    "dia": "Martes",
+    "hora": "11:30 a.m",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "Yafec",
+    "detalle_registro": "llegó 2 cajas de lunas negras (100) ; respirador 3M 6; respirador ASA 6; paquete de cinta negra de (10 unidades ) 5; 1 paquete luna transparente (100 unidades)"
+  },
+  {
+    "fecha": "2026-11-24",
+    "dia": "Martes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Alan",
+    "detalle_registro": "se le entregó las 2 lunas de ambulancia"
+  },
+  {
+    "fecha": "2026-11-24",
+    "dia": "Martes",
+    "hora": "11:55 a.m",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "Indigo",
+    "detalle_registro": "llegó 1 galón de pintura azul electrico"
+  },
+  {
+    "fecha": "2026-11-24",
+    "dia": "Martes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Alan",
+    "detalle_registro": "entrega de wincha de 5 m"
+  },
+  {
+    "fecha": "2026-11-24",
+    "dia": "Martes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Huaso",
+    "detalle_registro": "entrega de 1 manga para soldadura"
+  },
+  {
+    "fecha": "2026-11-24",
+    "dia": "Martes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Visita / servicio",
+    "persona_empresa": "Ceven Farma",
+    "detalle_registro": "vino para recoger su vehiculo kia 250"
+  },
+  {
+    "fecha": "2026-11-24",
+    "dia": "Martes",
+    "hora": "3:15 p.m",
+    "tipo_movimiento": "Entrega de productos",
+    "persona_empresa": "Empresa Gloria",
+    "detalle_registro": "llegarón todos los productos para la canasta"
+  },
+  {
+    "fecha": "2026-11-24",
+    "dia": "Martes",
+    "hora": "4:40 p.m",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "Yafec",
+    "detalle_registro": "llegó 4 cajas de soldadura gruesa y 1 caja de delgada"
+  },
+  {
+    "fecha": "2026-11-25",
+    "dia": "Miercoles",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "cristian llave",
+    "detalle_registro": "entrega de guantes blancos, lentes transparentes y tapa oido"
+  },
+  {
+    "fecha": "2026-11-25",
+    "dia": "Miercoles",
+    "hora": "9:50 a.m",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "Aceros Arequipa",
+    "detalle_registro": "llegó plancha de ( 1.45 mm * 1.20 m * 2.40 m) 10; plancha de ( 6 mm * 1.50 m * 3 m) 5; tubo galvanizado rectangular 1.5 mm * 2.5 mm * 5 mm * 6 m) 20; plancha de (4.5 mm * 1.50 m * 3 m) 10; plancha de (3.9 mm * 1.20 m * 2.40 m) 5; tubo galvanizado cuadrado 1.5 mm * 3 mm * 3 mm * 6 m) 30; tubo galvanizado cuadrado 1.5 mm * 2.5 mm * 2.5 mm * 6 m) 30; plancha delgada de (2.4 mm * 1.20 m * 2.40 m) 10"
+  },
+  {
+    "fecha": "2026-11-25",
+    "dia": "Miercoles",
+    "hora": "10:19 a.m",
+    "tipo_movimiento": "Visita / servicio",
+    "persona_empresa": "Nícolas Yataco",
+    "detalle_registro": "vino para que le pongan la carrocerí a su camión"
+  },
+  {
+    "fecha": "2026-11-25",
+    "dia": "Miercoles",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Toño",
+    "detalle_registro": "entrega de wincha de 8 m"
+  },
+  {
+    "fecha": "2026-11-25",
+    "dia": "Miercoles",
+    "hora": "No indicado",
+    "tipo_movimiento": "Devolución de material",
+    "persona_empresa": "Cristian Ruiz",
+    "detalle_registro": "devolvió el sacabocado de 35 mm"
+  },
+  {
+    "fecha": "2026-11-25",
+    "dia": "Miercoles",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Víctor Silva",
+    "detalle_registro": "entrega de guantes plomos"
+  },
+  {
+    "fecha": "2026-11-25",
+    "dia": "Miercoles",
+    "hora": "2:18 p.m",
+    "tipo_movimiento": "Visita / servicio",
+    "persona_empresa": "Villa puc",
+    "detalle_registro": "llegó para dejar su camión"
+  },
+  {
+    "fecha": "2026-11-25",
+    "dia": "Miercoles",
+    "hora": "No indicado",
+    "tipo_movimiento": "Préstamo / salida de herramienta",
+    "persona_empresa": "Alan",
+    "detalle_registro": "llevó un disco de madera"
+  },
+  {
+    "fecha": "2026-11-25",
+    "dia": "Miercoles",
+    "hora": "No indicado",
+    "tipo_movimiento": "Préstamo / salida de herramienta",
+    "persona_empresa": "Armengol",
+    "detalle_registro": "se le entregó una escuadra"
+  },
+  {
+    "fecha": "2026-11-25",
+    "dia": "Miercoles",
+    "hora": "No indicado",
+    "tipo_movimiento": "Visita / servicio",
+    "persona_empresa": "Empresa Renzo Caña",
+    "detalle_registro": "vinieron 2 personas a recoger la carroceria de su camión"
+  },
+  {
+    "fecha": "2026-11-25",
+    "dia": "Miercoles",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Cordova",
+    "detalle_registro": "entrega de wincha de 8 m"
+  },
+  {
+    "fecha": "2026-11-25",
+    "dia": "Miercoles",
+    "hora": "No indicado",
+    "tipo_movimiento": "Devolución de material",
+    "persona_empresa": "Alan",
+    "detalle_registro": "devolvió el disco de madera"
+  },
+  {
+    "fecha": "2026-11-25",
+    "dia": "Miercoles",
+    "hora": "No indicado",
+    "tipo_movimiento": "Préstamo / salida de herramienta",
+    "persona_empresa": "Nando",
+    "detalle_registro": "entrega de llave para taladro"
+  },
+  {
+    "fecha": "2026-11-26",
+    "dia": "Jueves",
+    "hora": "No indicado",
+    "tipo_movimiento": "Préstamo / salida de herramienta",
+    "persona_empresa": "Nando",
+    "detalle_registro": "entrega de broca 5/16"
+  },
+  {
+    "fecha": "2026-11-26",
+    "dia": "Jueves",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Orlando",
+    "detalle_registro": "entrega de guantes plomos"
+  },
+  {
+    "fecha": "2026-11-26",
+    "dia": "Jueves",
+    "hora": "No indicado",
+    "tipo_movimiento": "Préstamo / salida de herramienta",
+    "persona_empresa": "Toño",
+    "detalle_registro": "entrega de disco de madera"
+  },
+  {
+    "fecha": "2026-11-26",
+    "dia": "Jueves",
+    "hora": "No indicado",
+    "tipo_movimiento": "Préstamo / salida de herramienta",
+    "persona_empresa": "Juan",
+    "detalle_registro": "entrega de broca 5/16"
+  },
+  {
+    "fecha": "2026-11-26",
+    "dia": "Jueves",
+    "hora": "No indicado",
+    "tipo_movimiento": "Préstamo / salida de herramienta",
+    "persona_empresa": "Huaso",
+    "detalle_registro": "entrega de broca 5/16 y 3/8"
+  },
+  {
+    "fecha": "2026-11-26",
+    "dia": "Jueves",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "cristian llave",
+    "detalle_registro": "entrega de wincha usado"
+  },
+  {
+    "fecha": "2026-11-26",
+    "dia": "Jueves",
+    "hora": "No indicado",
+    "tipo_movimiento": "Préstamo / salida de herramienta",
+    "persona_empresa": "Huaso",
+    "detalle_registro": "entrega de llave para taladro"
+  },
+  {
+    "fecha": "2026-11-26",
+    "dia": "Jueves",
+    "hora": "No indicado",
+    "tipo_movimiento": "Devolución de material",
+    "persona_empresa": "Juan",
+    "detalle_registro": "devolvió la broca 5/16"
+  },
+  {
+    "fecha": "2026-11-26",
+    "dia": "Jueves",
+    "hora": "No indicado",
+    "tipo_movimiento": "Devolución de material",
+    "persona_empresa": "Toño",
+    "detalle_registro": "devolvió el disco de madera y la llave para taladro"
+  },
+  {
+    "fecha": "2026-11-26",
+    "dia": "Jueves",
+    "hora": "11:15 a.m",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "Aceros Arequipa",
+    "detalle_registro": "llegó 15 planchas  de (2.9 mm * 1.20 m * 2.40 m)"
+  },
+  {
+    "fecha": "2026-11-26",
+    "dia": "Jueves",
+    "hora": "2:28 p.m",
+    "tipo_movimiento": "Visita / servicio",
+    "persona_empresa": "Milda",
+    "detalle_registro": "vinieron preguntando por luis de la cruz para un servicio , indican que vienen departe de milda"
+  },
+  {
+    "fecha": "2026-11-26",
+    "dia": "Jueves",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Kevin",
+    "detalle_registro": "entrega de guantes plomos"
+  },
+  {
+    "fecha": "2026-11-27",
+    "dia": "Viernes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "cristian bancho",
+    "detalle_registro": "entrega de wincha de 5 m"
+  },
+  {
+    "fecha": "2026-11-27",
+    "dia": "Viernes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Alan",
+    "detalle_registro": "entrega de tapa oido"
+  },
+  {
+    "fecha": "2026-11-27",
+    "dia": "Viernes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Jesús peso",
+    "detalle_registro": "entrega de guantes rojos"
+  },
+  {
+    "fecha": "2026-11-27",
+    "dia": "Viernes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Préstamo / salida de herramienta",
+    "persona_empresa": "Huaso",
+    "detalle_registro": "entrega de broca 3/8 y llave para taladro"
+  },
+  {
+    "fecha": "2026-11-27",
+    "dia": "Viernes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Devolución de material",
+    "persona_empresa": "Alan",
+    "detalle_registro": "devolvió el sacabocado de 25 mm y su guía"
+  },
+  {
+    "fecha": "2026-11-27",
+    "dia": "Viernes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Nando",
+    "detalle_registro": "entrega de wincha de 5 metros"
+  },
+  {
+    "fecha": "2026-11-27",
+    "dia": "Viernes",
+    "hora": "3:30 p.m",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "Empresa brama",
+    "detalle_registro": "llegó 15 planchas de acero"
+  },
+  {
+    "fecha": "2026-11-27",
+    "dia": "Viernes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Gregorio",
+    "detalle_registro": "entrega de lentes transparentes"
+  },
+  {
+    "fecha": "2026-11-27",
+    "dia": "Viernes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Devolución de material",
+    "persona_empresa": "Huaso",
+    "detalle_registro": "devolvió broca 3/8 y llave para taladro"
+  },
+  {
+    "fecha": "2026-11-27",
+    "dia": "Viernes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Préstamo / salida de herramienta",
+    "persona_empresa": "Harly",
+    "detalle_registro": "entrega de broca de 5/16"
+  },
+  {
+    "fecha": "2026-11-28",
+    "dia": "Sábado",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Kevin",
+    "detalle_registro": "entrega de guantes rojos"
+  },
+  {
+    "fecha": "2026-11-28",
+    "dia": "Sábado",
+    "hora": "9:40 a.m",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "Implementos Perú",
+    "detalle_registro": "llegó bisabras de furgón : 30"
+  },
+  {
+    "fecha": "2026-11-28",
+    "dia": "Sábado",
+    "hora": "No indicado",
+    "tipo_movimiento": "Devolución de material",
+    "persona_empresa": "Harly",
+    "detalle_registro": "devolvió la broca de 5/16"
+  },
+  {
+    "fecha": "2026-11-28",
+    "dia": "Sábado",
+    "hora": "12:30 p.m",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "Empresa Indugaser",
+    "detalle_registro": "entregó 1 balon de gas 062"
+  },
+  {
+    "fecha": "2026-11-30",
+    "dia": "Lunes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Jhoney",
+    "detalle_registro": "entrega de guantes rojos"
+  },
+  {
+    "fecha": "2026-11-30",
+    "dia": "Lunes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "cristian llave",
+    "detalle_registro": "entrega de guantes rojos"
+  },
+  {
+    "fecha": "2026-11-30",
+    "dia": "Lunes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Préstamo / salida de herramienta",
+    "persona_empresa": "Huaso",
+    "detalle_registro": "entrega de broca 5/16 y llave para taladro"
+  },
+  {
+    "fecha": "2026-11-30",
+    "dia": "Lunes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Préstamo / salida de herramienta",
+    "persona_empresa": "Juan",
+    "detalle_registro": "entrega de  sacabocado de 25 mm"
+  },
+  {
+    "fecha": "2026-11-30",
+    "dia": "Lunes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Devolución de material",
+    "persona_empresa": "Armengol",
+    "detalle_registro": "devolvió la escuadra"
+  },
+  {
+    "fecha": "2026-11-30",
+    "dia": "Lunes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Gregorio",
+    "detalle_registro": "entrega de tapa oido"
+  },
+  {
+    "fecha": "2026-11-30",
+    "dia": "Lunes",
+    "hora": "11:23 a.m",
+    "tipo_movimiento": "Visita / servicio",
+    "persona_empresa": "No indicado",
+    "detalle_registro": "vino un cliente de luis de la cruz para firmar un documento"
+  },
+  {
+    "fecha": "2026-11-30",
+    "dia": "Lunes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Víctor Silva",
+    "detalle_registro": "entrega de guantes plomos"
+  },
+  {
+    "fecha": "2026-11-30",
+    "dia": "Lunes",
+    "hora": "1:57 p.m",
+    "tipo_movimiento": "Visita / servicio",
+    "persona_empresa": "JW",
+    "detalle_registro": "vinieron a recoger su vehículo"
+  },
+  {
+    "fecha": "2026-11-30",
+    "dia": "Lunes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "victor canales",
+    "detalle_registro": "entrega de tapa oido"
+  },
+  {
+    "fecha": "2026-11-30",
+    "dia": "Lunes",
+    "hora": "3:45 p.m",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "Importaciones Miraldi",
+    "detalle_registro": "llegó guante conductor cromo 72; guante rojo palma negro 36; guante de nylon negro 12; guante soldador rojo 12; lentes transparentes 48; respirador 2 vias con filtros 6; mandil de cuero cromo para soldador 6; mangas de cuero cromo para soldador 6."
+  },
+  {
+    "fecha": "2026-11-30",
+    "dia": "Lunes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Devolución de material",
+    "persona_empresa": "Juan",
+    "detalle_registro": "devolvió el sacabocado de 25 mm y su guía"
+  },
+  {
+    "fecha": "2026-11-30",
+    "dia": "Lunes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Devolución de material",
+    "persona_empresa": "Huaso",
+    "detalle_registro": "devolvió broca 5/16 y llave para taladro"
+  },
+  {
+    "fecha": "2026-11-30",
+    "dia": "Lunes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Huaso",
+    "detalle_registro": "entrega de guantes blancos"
+  },
+  {
+    "fecha": "2026-11-30",
+    "dia": "Lunes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Jesús peso",
+    "detalle_registro": "entrega de guantes blancos"
+  },
+  {
+    "fecha": "2026-11-30",
+    "dia": "Lunes",
+    "hora": "5:40 p.m",
+    "tipo_movimiento": "Visita / servicio",
+    "persona_empresa": "placido",
+    "detalle_registro": "vino a recoger su vehiculo"
+  },
+  {
+    "fecha": "2026-11-30",
+    "dia": "Lunes",
+    "hora": "5:57 p.m",
+    "tipo_movimiento": "Préstamo / salida de herramienta",
+    "persona_empresa": "victor canales",
+    "detalle_registro": "entrega de sacabocado de 25 mm"
+  },
+  {
+    "fecha": "2026-12-01",
+    "dia": "Martes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Préstamo / salida de herramienta",
+    "persona_empresa": "Elias",
+    "detalle_registro": "entrega de broca para tornillo autoroscante"
+  },
+  {
+    "fecha": "2026-12-01",
+    "dia": "Martes",
+    "hora": "12:40 p.m",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "empresa Global Perla",
+    "detalle_registro": "llegó luces cortabiento rojas 200 y amarillo 100"
+  },
+  {
+    "fecha": "2026-12-01",
+    "dia": "Martes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Cordova",
+    "detalle_registro": "entrega de guantes blancos"
+  },
+  {
+    "fecha": "2026-12-01",
+    "dia": "Martes",
+    "hora": "4:20 p.m",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "DE RAMPER SAC",
+    "detalle_registro": "llegó silicona 12 cajas de 12 y la pistola para silicona"
+  },
+  {
+    "fecha": "2026-12-01",
+    "dia": "Martes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Préstamo / salida de herramienta",
+    "persona_empresa": "Víctor Silva",
+    "detalle_registro": "entrega de sacabocado de 60 mm con su guia"
+  },
+  {
+    "fecha": "2026-12-01",
+    "dia": "Martes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Devolución de material",
+    "persona_empresa": "Alan",
+    "detalle_registro": "devolvió el disco de madera"
+  },
+  {
+    "fecha": "2026-12-01",
+    "dia": "Martes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Devolución de material",
+    "persona_empresa": "victor canales",
+    "detalle_registro": "devolvió el sacabocado de 25 mm y su guía"
+  },
+  {
+    "fecha": "2026-12-02",
+    "dia": "Miercoles",
+    "hora": "10:50 a.m",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "jamiro",
+    "detalle_registro": "llegó 6 brocas grandes y un lapiz de metal que todo se va para punta hermosa"
+  },
+  {
+    "fecha": "2026-12-02",
+    "dia": "Miercoles",
+    "hora": "11:00 a.m",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "No indicado",
+    "detalle_registro": "llegó 2 cajas de disco de corte chico; 3 cajas de disco pulifan y 7 unidades de disco de corte de 7 pulgadas"
+  },
+  {
+    "fecha": "2026-12-02",
+    "dia": "Miercoles",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Nando",
+    "detalle_registro": "entrega de mandil blanco"
+  },
+  {
+    "fecha": "2026-12-02",
+    "dia": "Miercoles",
+    "hora": "No indicado",
+    "tipo_movimiento": "Préstamo / salida de herramienta",
+    "persona_empresa": "Huaso",
+    "detalle_registro": "entrega de huincha de 16 m"
+  },
+  {
+    "fecha": "2026-12-03",
+    "dia": "Jueves",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Víctor Silva",
+    "detalle_registro": "entrega de tapa oido"
+  },
+  {
+    "fecha": "2026-12-03",
+    "dia": "Jueves",
+    "hora": "No indicado",
+    "tipo_movimiento": "Devolución de material",
+    "persona_empresa": "Huaso",
+    "detalle_registro": "devolvió la wincha de 16 m"
+  },
+  {
+    "fecha": "2026-12-03",
+    "dia": "Jueves",
+    "hora": "No indicado",
+    "tipo_movimiento": "Visita / servicio",
+    "persona_empresa": "edwin",
+    "detalle_registro": "vino buscando a jhonatan el de ambulancia"
+  },
+  {
+    "fecha": "2026-12-03",
+    "dia": "Jueves",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "benjamin",
+    "detalle_registro": "entrega de respirador"
+  },
+  {
+    "fecha": "2026-12-03",
+    "dia": "Jueves",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Nando",
+    "detalle_registro": "entrega de guantes blancos"
+  },
+  {
+    "fecha": "2026-12-03",
+    "dia": "Jueves",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Alan",
+    "detalle_registro": "entrega de guantes blancos"
+  },
+  {
+    "fecha": "2026-12-03",
+    "dia": "Jueves",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "jhonatan",
+    "detalle_registro": "entrega de tapa oido"
+  },
+  {
+    "fecha": "2026-12-04",
+    "dia": "Viernes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Erick",
+    "detalle_registro": "entrega de guantes blancos"
+  },
+  {
+    "fecha": "2026-12-04",
+    "dia": "Viernes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Leonardo",
+    "detalle_registro": "entrega de lentes transparentes"
+  },
+  {
+    "fecha": "2026-12-04",
+    "dia": "Viernes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "Leonardo",
+    "detalle_registro": "dejo 2 asientos para ambulancia"
+  },
+  {
+    "fecha": "2026-12-04",
+    "dia": "Viernes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "Leonardo",
+    "detalle_registro": "dejo 2 fibras de ambulancia"
+  },
+  {
+    "fecha": "2026-12-04",
+    "dia": "Viernes",
+    "hora": "9:30 a.m",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "Indigo",
+    "detalle_registro": "thinner indigo 15; base zincromato 20; pintura aluminio 8; pintura amarillo 15"
+  },
+  {
+    "fecha": "2026-12-04",
+    "dia": "Viernes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Fernando",
+    "detalle_registro": "entrega de respirador"
+  },
+  {
+    "fecha": "2026-12-04",
+    "dia": "Viernes",
+    "hora": "11:30 a.m",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "Yafec",
+    "detalle_registro": "sacabocado trupper de 19 mm: 12 ; sacabocado bahco de 21 mm: 6; escobilla de copa : 24"
+  },
+  {
+    "fecha": "2026-12-04",
+    "dia": "Viernes",
+    "hora": "2:36 p.m",
+    "tipo_movimiento": "Visita / servicio",
+    "persona_empresa": "empresa saget",
+    "detalle_registro": "vinieron buscando a isac para dejar su camión"
+  },
+  {
+    "fecha": "2026-12-04",
+    "dia": "Viernes",
+    "hora": "2:53 p.m",
+    "tipo_movimiento": "Visita / servicio",
+    "persona_empresa": "No indicado",
+    "detalle_registro": "vino 2 camiones de parte de yesabe"
+  },
+  {
+    "fecha": "2026-12-04",
+    "dia": "Viernes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Préstamo / salida de herramienta",
+    "persona_empresa": "Huaso",
+    "detalle_registro": "entrega de broca para tornillo autoroscante"
+  },
+  {
+    "fecha": "2026-12-05",
+    "dia": "Sábado",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Nando",
+    "detalle_registro": "entrega de respirador"
+  },
+  {
+    "fecha": "2026-12-05",
+    "dia": "Sábado",
+    "hora": "9:40 a.m",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "No indicado",
+    "detalle_registro": "llegó 20 latas de macilla; 15 cajas de disco purpura; una caja de cinta amarilla; 10 cajas de papel; 1 endurecedor; 1 disolvente; 1 pulierotano"
+  },
+  {
+    "fecha": "2026-12-05",
+    "dia": "Sábado",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Huaso",
+    "detalle_registro": "entrega de broca 5/16 cobaltado"
+  },
+  {
+    "fecha": "2026-12-05",
+    "dia": "Sábado",
+    "hora": "12:30 p.m",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "Aceros Arequipa",
+    "detalle_registro": "tubo galvanizado cuadrado (1.5 cm * 3 cm * 3 cm * 6 m) 60; tubo galvanizado cuadrado (1.5 cm * 2.5 cm *2.5 cm * 6 m) 60; tubo galvanizado cuadrado 38 (1.5 * 6 m) 40; tubo galvanizado rectangular (1.5 cm * 2.5 cm 5 cm * 6 m) 60; tubo galvanizado rectangular (2 cm * 4 cm * 6 cm * 6 m) 40."
+  },
+  {
+    "fecha": "2026-12-07",
+    "dia": "Lunes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Orlando",
+    "detalle_registro": "entrega de guantes plomos"
+  },
+  {
+    "fecha": "2026-12-07",
+    "dia": "Lunes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Leonardo",
+    "detalle_registro": "entrega de sacabocado de 25 mm y su guia"
+  },
+  {
+    "fecha": "2026-12-07",
+    "dia": "Lunes",
+    "hora": "9:35 a.m",
+    "tipo_movimiento": "visita/recojo",
+    "persona_empresa": "Immer Peru",
+    "detalle_registro": "vinieron 2 personas a recoger un camión grua"
+  },
+  {
+    "fecha": "2026-12-07",
+    "dia": "Lunes",
+    "hora": "10:45 a.m",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "Aceros Arequipa",
+    "detalle_registro": "plancha delgada (2.9 mm * 1.20 m * 2.40 m) 20; plancha (3.9 * 1.20 m * 2.40 m) 10"
+  },
+  {
+    "fecha": "2026-12-07",
+    "dia": "Lunes",
+    "hora": "12:47 p.m",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "Jamiro",
+    "detalle_registro": "2 brocas , 1 se lo di a lenon y otro a beto"
+  },
+  {
+    "fecha": "2026-12-07",
+    "dia": "Lunes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Orlando",
+    "detalle_registro": "entrega de tapa oido"
+  },
+  {
+    "fecha": "2026-12-07",
+    "dia": "Lunes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Devolución de material",
+    "persona_empresa": "Leonardo",
+    "detalle_registro": "devolvió el sacabocado de 25 mm y su guía"
+  },
+  {
+    "fecha": "2026-12-07",
+    "dia": "Lunes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Juan",
+    "detalle_registro": "entrega de sacabocado de 25 mm y su guia"
+  },
+  {
+    "fecha": "2026-12-07",
+    "dia": "Lunes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Luis de la Cruz",
+    "detalle_registro": "entrega de wincha"
+  },
+  {
+    "fecha": "2026-12-07",
+    "dia": "Lunes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Jair",
+    "detalle_registro": "entrega de tapa oido"
+  },
+  {
+    "fecha": "2026-12-07",
+    "dia": "Lunes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "cristian bancho",
+    "detalle_registro": "entrega de guantes rojos"
+  },
+  {
+    "fecha": "2026-12-07",
+    "dia": "Lunes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Observación de stock",
+    "persona_empresa": "No indicado",
+    "detalle_registro": "falta fil"
+  },
+  {
+    "fecha": "2026-12-07",
+    "dia": "Lunes",
+    "hora": "4:23 p.m",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "ADAICO (alvaro)",
+    "detalle_registro": "entregó  4 barras de aluminio botellero de 2.40 m"
+  },
+  {
+    "fecha": "2026-12-08",
+    "dia": "Martes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Huaso",
+    "detalle_registro": "entrega de escuadra"
+  },
+  {
+    "fecha": "2026-12-08",
+    "dia": "Martes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Jair",
+    "detalle_registro": "entrega de mandil blanco"
+  },
+  {
+    "fecha": "2026-12-08",
+    "dia": "Martes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Jair",
+    "detalle_registro": "entrega de guantes plomos"
+  },
+  {
+    "fecha": "2026-12-08",
+    "dia": "Martes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Jesús peso",
+    "detalle_registro": "entrega de mandil blanco"
+  },
+  {
+    "fecha": "2026-12-08",
+    "dia": "Martes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "reyson",
+    "detalle_registro": "entrega de respirador"
+  },
+  {
+    "fecha": "2026-12-09",
+    "dia": "Miercoles",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Jesús peso",
+    "detalle_registro": "entrega de guantes blancos"
+  },
+  {
+    "fecha": "2026-12-09",
+    "dia": "Miercoles",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "beto",
+    "detalle_registro": "entrega de broca de 1/2 y 5/16"
+  },
+  {
+    "fecha": "2026-12-09",
+    "dia": "Miercoles",
+    "hora": "No indicado",
+    "tipo_movimiento": "Observación de stock",
+    "persona_empresa": "No indicado",
+    "detalle_registro": "pedir pulifan"
+  },
+  {
+    "fecha": "2026-12-09",
+    "dia": "Miercoles",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Juan",
+    "detalle_registro": "entrega de guantes blancos"
+  },
+  {
+    "fecha": "2026-12-09",
+    "dia": "Miercoles",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Toño",
+    "detalle_registro": "entrega de tapa oido"
+  },
+  {
+    "fecha": "2026-12-09",
+    "dia": "Miercoles",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Kevin",
+    "detalle_registro": "entrega de guantes rojos"
+  },
+  {
+    "fecha": "2026-12-09",
+    "dia": "Miercoles",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Orlando",
+    "detalle_registro": "entrega de mascara para soldar"
+  },
+  {
+    "fecha": "2026-12-09",
+    "dia": "Miercoles",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Nando",
+    "detalle_registro": "entrega de escuadra"
+  },
+  {
+    "fecha": "2026-12-10",
+    "dia": "Jueves",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Elias",
+    "detalle_registro": "entrega de llave para taladro"
+  },
+  {
+    "fecha": "2026-12-10",
+    "dia": "Jueves",
+    "hora": "9:15 a.m",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Aceros Arequipa",
+    "detalle_registro": "llegó plancha estriada (2.9  cm * 1.20 m * 2.40 m) 30"
+  },
+  {
+    "fecha": "2026-12-10",
+    "dia": "Jueves",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Víctor Silva",
+    "detalle_registro": "entrega de guantes plomos"
+  },
+  {
+    "fecha": "2026-12-10",
+    "dia": "Jueves",
+    "hora": "11:00 a.m",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "Luis pinto",
+    "detalle_registro": "trajo cortavienvo para instalar en un vehículo"
+  },
+  {
+    "fecha": "2026-12-10",
+    "dia": "Jueves",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Toño",
+    "detalle_registro": "entrega de lentes transparentes"
+  },
+  {
+    "fecha": "2026-12-10",
+    "dia": "Jueves",
+    "hora": "No indicado",
+    "tipo_movimiento": "Devolución de material",
+    "persona_empresa": "Elias",
+    "detalle_registro": "devolvió la llave para taladro"
+  },
+  {
+    "fecha": "2026-12-11",
+    "dia": "Viernes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Cordova",
+    "detalle_registro": "entrega de tapa oido y lentes transparentes"
+  },
+  {
+    "fecha": "2026-12-11",
+    "dia": "Viernes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Orlando",
+    "detalle_registro": "entrega de mandil blanco"
+  },
+  {
+    "fecha": "2026-12-11",
+    "dia": "Viernes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Jair",
+    "detalle_registro": "entrega de mascara para soldar"
+  },
+  {
+    "fecha": "2026-12-11",
+    "dia": "Viernes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "segundo",
+    "detalle_registro": "entrega de escoba"
+  },
+  {
+    "fecha": "2026-12-11",
+    "dia": "Viernes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Marlón",
+    "detalle_registro": "entrega de lentes transparentes"
+  },
+  {
+    "fecha": "2026-12-11",
+    "dia": "Viernes",
+    "hora": "8:58 a.m",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "No indicado",
+    "detalle_registro": "llegó 6 cajas   de 6 unidades de thinner"
+  },
+  {
+    "fecha": "2026-12-11",
+    "dia": "Viernes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Toño",
+    "detalle_registro": "entrega de guantes plomos"
+  },
+  {
+    "fecha": "2026-12-11",
+    "dia": "Viernes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Francisco",
+    "detalle_registro": "entrega de respirador"
+  },
+  {
+    "fecha": "2026-12-11",
+    "dia": "Viernes",
+    "hora": "10:25 a.m",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "Indigo",
+    "detalle_registro": "llegó un cilindro de thinner"
+  },
+  {
+    "fecha": "2026-12-11",
+    "dia": "Viernes",
+    "hora": "2:25 p.m",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "JN Aceros",
+    "detalle_registro": "llegó planchas de (7 mm * 1.22 m * 2.44 m) 50; (1 mm * 1.22 m * 2.44 m) 2"
+  },
+  {
+    "fecha": "2026-12-11",
+    "dia": "Viernes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Francisco",
+    "detalle_registro": "entrega de una caja de disco pulifan"
+  },
+  {
+    "fecha": "2026-12-11",
+    "dia": "Viernes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Jhoney",
+    "detalle_registro": "entrega de tapa oido"
+  },
+  {
+    "fecha": "2026-12-12",
+    "dia": "Sábado",
+    "hora": "10:15 a.m",
+    "tipo_movimiento": "Visita / servicio",
+    "persona_empresa": "Luis Malca",
+    "detalle_registro": "vino para ver su camión phernet"
+  },
+  {
+    "fecha": "2026-12-12",
+    "dia": "Sábado",
+    "hora": "10:50 a.m",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "Lenon",
+    "detalle_registro": "llegó 20 ganchos y 11 bisagras negras"
+  },
+  {
+    "fecha": "2026-12-12",
+    "dia": "Sábado",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Cordova",
+    "detalle_registro": "entrega de guantes blancos"
+  },
+  {
+    "fecha": "2026-12-14",
+    "dia": "Lunes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "JavierJorge",
+    "detalle_registro": "entrega de guantes rojos y tapa oido"
+  },
+  {
+    "fecha": "2026-12-14",
+    "dia": "Lunes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Elias",
+    "detalle_registro": "entrega de plumon negro"
+  },
+  {
+    "fecha": "2026-12-14",
+    "dia": "Lunes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Leonardo",
+    "detalle_registro": "entrega de sacabocado de 25 mm"
+  },
+  {
+    "fecha": "2026-12-14",
+    "dia": "Lunes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Cristian Ruiz",
+    "detalle_registro": "entrega de guantes blancos"
+  },
+  {
+    "fecha": "2026-12-14",
+    "dia": "Lunes",
+    "hora": "10:10 a.m",
+    "tipo_movimiento": "Visita / servicio",
+    "persona_empresa": "David",
+    "detalle_registro": "vino buscando a isaac para dejar un vehiculo"
+  },
+  {
+    "fecha": "2026-12-14",
+    "dia": "Lunes",
+    "hora": "12:53 p.m",
+    "tipo_movimiento": "Visita / servicio",
+    "persona_empresa": "2 personas",
+    "detalle_registro": "vinieron para hacer un pedidode furgón"
+  },
+  {
+    "fecha": "2026-12-14",
+    "dia": "Lunes",
+    "hora": "2:30 p.m",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "INDUGASER",
+    "detalle_registro": "dejaron 2 balones de mezcla"
+  },
+  {
+    "fecha": "2026-12-14",
+    "dia": "Lunes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Jair",
+    "detalle_registro": "entrega de escuadra"
+  },
+  {
+    "fecha": "2026-12-14",
+    "dia": "Lunes",
+    "hora": "3:45 p.m",
+    "tipo_movimiento": "Visita / servicio",
+    "persona_empresa": "patricio garay",
+    "detalle_registro": "vino buscando a luis de la cruz"
+  },
+  {
+    "fecha": "2026-12-14",
+    "dia": "Lunes",
+    "hora": "4:35 p.m",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "Yafec",
+    "detalle_registro": "trajo de parte de Urber 4 galones de epoxico"
+  },
+  {
+    "fecha": "2026-12-14",
+    "dia": "Lunes",
+    "hora": "4:35 p.m",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "Jesús peso",
+    "detalle_registro": "trajo 10 bisagras grandes de 14 pulgadas"
+  },
+  {
+    "fecha": "2026-12-15",
+    "dia": "Martes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Jhoney",
+    "detalle_registro": "entrega de guantes rojos"
+  },
+  {
+    "fecha": "2026-12-15",
+    "dia": "Martes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Toño",
+    "detalle_registro": "entrega de disco de madera"
+  },
+  {
+    "fecha": "2026-12-15",
+    "dia": "Martes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Devolución de material",
+    "persona_empresa": "Leonardo",
+    "detalle_registro": "devolvió el sacabocado de 25 mm"
+  },
+  {
+    "fecha": "2026-12-15",
+    "dia": "Martes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Gerly",
+    "detalle_registro": "entrega de guantes blancos"
+  },
+  {
+    "fecha": "2026-12-15",
+    "dia": "Martes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Toño",
+    "detalle_registro": "entrega de puntilla para taladro"
+  },
+  {
+    "fecha": "2026-12-15",
+    "dia": "Martes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Jesús peso",
+    "detalle_registro": "entrega de puntilla para taladro"
+  },
+  {
+    "fecha": "2026-12-15",
+    "dia": "Martes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Devolución de material",
+    "persona_empresa": "Jesús peso",
+    "detalle_registro": "devolvió la puntilla para taladro y el plumón"
+  },
+  {
+    "fecha": "2026-12-15",
+    "dia": "Martes",
+    "hora": "12:35 p.m",
+    "tipo_movimiento": "Visita / servicio",
+    "persona_empresa": "Soldamundo",
+    "detalle_registro": "se llevó las 2 maquinas para soldar y le entregue su guí a, es decir, un documento que atestigua lo que se le entregó"
+  },
+  {
+    "fecha": "2026-12-15",
+    "dia": "Martes",
+    "hora": "2:15 p.m",
+    "tipo_movimiento": "Visita / servicio",
+    "persona_empresa": "Gustavo guterrez",
+    "detalle_registro": "vino buscando a luis de la cruz para ver su vehículo"
+  },
+  {
+    "fecha": "2026-12-15",
+    "dia": "Martes",
+    "hora": "2:40 p.m",
+    "tipo_movimiento": "Visita / servicio",
+    "persona_empresa": "M Y M",
+    "detalle_registro": "vinieron buscando a isaac porque ya habian hablado con javier arrieta"
+  },
+  {
+    "fecha": "2026-12-15",
+    "dia": "Martes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Jair",
+    "detalle_registro": "entrega de traje blanco"
+  },
+  {
+    "fecha": "2026-12-16",
+    "dia": "Miercoles",
+    "hora": "No indicado",
+    "tipo_movimiento": "Devolución de material",
+    "persona_empresa": "Elias",
+    "detalle_registro": "devolvió el plumón negro"
+  },
+  {
+    "fecha": "2026-12-16",
+    "dia": "Miercoles",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Juan",
+    "detalle_registro": "entrega de sacabocado de 35 mm con su guía"
+  },
+  {
+    "fecha": "2026-12-16",
+    "dia": "Miercoles",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Huaso",
+    "detalle_registro": "entrega de guantes blancos"
+  },
+  {
+    "fecha": "2026-12-16",
+    "dia": "Miercoles",
+    "hora": "2:55 p.m",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "Yafec",
+    "detalle_registro": "trajó 12 garruchas; sacabocado de 25 mm con su guía : 4; tornillo autoperforante 6 * 2: 3 cajas de mil cada uno; tornillo cabeza de lenteja  (8 * 1), 5 cajas de mil cada uno ;  tornillo cabeza de lenteja  (8 * 1 1/2), 5 cajas de mil cada uno ; remache  (1/8 * 1) 2 cajas ; remache (1/8 * 1/2) 1 caja; escobilla de copa de 3 pulgadas 9 cajas"
+  },
+  {
+    "fecha": "2026-12-16",
+    "dia": "Miercoles",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Jhoney",
+    "detalle_registro": "entrega de escuadra"
+  },
+  {
+    "fecha": "2026-12-17",
+    "dia": "Jueves",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Huaso",
+    "detalle_registro": "entrega de wincha de 8 m"
+  },
+  {
+    "fecha": "2026-12-17",
+    "dia": "Jueves",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Jhon",
+    "detalle_registro": "entrega de guantes rojos y tapa oidos"
+  },
+  {
+    "fecha": "2026-12-17",
+    "dia": "Jueves",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "jhonatan",
+    "detalle_registro": "entrega de guantes blancos 2; 1 rojo y 1 escuadra"
+  },
+  {
+    "fecha": "2026-12-17",
+    "dia": "Jueves",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Armengol",
+    "detalle_registro": "entrega de sacabocado de 25 mm y su guia"
+  },
+  {
+    "fecha": "2026-12-17",
+    "dia": "Jueves",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Jhoney Gonzales",
+    "detalle_registro": "entrega de mascara para soldar"
+  },
+  {
+    "fecha": "2026-12-17",
+    "dia": "Jueves",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "cristian llave",
+    "detalle_registro": "entrega de guantes rojos"
+  },
+  {
+    "fecha": "2026-12-17",
+    "dia": "Jueves",
+    "hora": "4:15 p.m",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "Aceros Arequipa",
+    "detalle_registro": ""
+  },
+  {
+    "fecha": "2026-12-17",
+    "dia": "Jueves",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Samir",
+    "detalle_registro": "entrega de guantes plomos"
+  },
+  {
+    "fecha": "2026-12-18",
+    "dia": "Viernes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Orlando",
+    "detalle_registro": "entrega de guantes blancos y tapa oido"
+  },
+  {
+    "fecha": "2026-12-18",
+    "dia": "Viernes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Devolución de material",
+    "persona_empresa": "Juan",
+    "detalle_registro": "devolvió el sacabocado de 35 mm con su guía"
+  },
+  {
+    "fecha": "2026-12-18",
+    "dia": "Viernes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Francisco",
+    "detalle_registro": "entrega de tapa oido"
+  },
+  {
+    "fecha": "2026-12-18",
+    "dia": "Viernes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Jair",
+    "detalle_registro": "entrega de llave para taladro"
+  },
+  {
+    "fecha": "2026-12-18",
+    "dia": "Viernes",
+    "hora": "12:10 p.m",
+    "tipo_movimiento": "Visita / servicio",
+    "persona_empresa": "Empresa Virgen del chapi",
+    "detalle_registro": "vino para que le de su mantenimiento al termostin de su camión"
+  },
+  {
+    "fecha": "2026-12-18",
+    "dia": "Viernes",
+    "hora": "2:00 p.m",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "Yafec",
+    "detalle_registro": "trajó 4 sprite de color amarillo , 4 de color blanco y 4 de color negro; sacabocado de 35 mm: 6; sacabocado  de 25 mm: 6; 1 llave francesa de 15 pulgadas; guia para sacabocado de 25 mm: 3; guia para sacabocado de 35 mm: 3; cinta negra 60; wincha de 8 m: 24; wincha de 5 m: 24; escobilla de copa de 3 pulgadas : 24"
+  },
+  {
+    "fecha": "2026-12-18",
+    "dia": "Viernes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "reyson",
+    "detalle_registro": "entrega de guantes blancos"
+  },
+  {
+    "fecha": "2026-12-18",
+    "dia": "Viernes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Marlón",
+    "detalle_registro": "entrega de guantes blancos"
+  },
+  {
+    "fecha": "2026-12-18",
+    "dia": "Viernes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Préstamo / salida de herramienta",
+    "persona_empresa": "jhonatan",
+    "detalle_registro": "entrega de broca de 3/8"
+  },
+  {
+    "fecha": "2026-12-18",
+    "dia": "Viernes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Jhon",
+    "detalle_registro": "entrega de guantes rojos y mandil blanco"
+  },
+  {
+    "fecha": "2026-12-18",
+    "dia": "Viernes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Devolución de material",
+    "persona_empresa": "Armengol",
+    "detalle_registro": "devolvió sacabocado de 25 mm"
+  },
+  {
+    "fecha": "2026-12-18",
+    "dia": "Viernes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Préstamo / salida de herramienta",
+    "persona_empresa": "Armengol",
+    "detalle_registro": "entrega de sacabocado de 25 mm y su guia"
+  },
+  {
+    "fecha": "2026-12-19",
+    "dia": "Sábado",
+    "hora": "No indicado",
+    "tipo_movimiento": "Préstamo / salida de herramienta",
+    "persona_empresa": "Orlando",
+    "detalle_registro": "entrega de broca 5/16 y llave para taladro"
+  },
+  {
+    "fecha": "2026-12-19",
+    "dia": "Sábado",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Jhorvel",
+    "detalle_registro": "entrega de lentes transparentes"
+  },
+  {
+    "fecha": "2026-12-19",
+    "dia": "Sábado",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Fernando",
+    "detalle_registro": "entrega de lentes transparentes"
+  },
+  {
+    "fecha": "2026-12-19",
+    "dia": "Sábado",
+    "hora": "No indicado",
+    "tipo_movimiento": "Devolución de material",
+    "persona_empresa": "Orlando",
+    "detalle_registro": "devolvió la broca 5/16 y la llave para taladro"
+  },
+  {
+    "fecha": "2026-12-21",
+    "dia": "Lunes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Nando",
+    "detalle_registro": "entrega de guantes blancos"
+  },
+  {
+    "fecha": "2026-12-21",
+    "dia": "Lunes",
+    "hora": "No indicado",
+    "tipo_movimiento": "Entrega de EPP",
+    "persona_empresa": "Orlando",
+    "detalle_registro": "entrega de 1 manga para soldadura"
+  },
+  {
+    "fecha": "2026-12-21",
+    "dia": "Lunes",
+    "hora": "10:56 a.m",
+    "tipo_movimiento": "Visita / servicio",
+    "persona_empresa": "Gustavo gutierrez",
+    "detalle_registro": "vino para entregar 6 faros y para ver como va el avance de su carro"
+  },
+  {
+    "fecha": "2026-12-21",
+    "dia": "Lunes",
+    "hora": "2:16 p.m",
+    "tipo_movimiento": "Recepción de material",
+    "persona_empresa": "JN Aceros",
+    "detalle_registro": "plancha inox (1.50 mm * 1.22 m * 2.44 m) 10"
+  }
+]
