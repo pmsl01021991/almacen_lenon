@@ -1,0 +1,336 @@
+
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>MEGA ESTRUCTURAS | Personal</title>
+
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/personal.css">
+
+    <script type="module" src="js/personal.js"></script>
+    <script type="module" src="js/proteger.js"></script>
+    <script type="module" src="js/cerrar-sesion.js"></script>
+</head>
+
+<body>
+
+    <div class="app-container">
+
+        <!-- MENÚ LATERAL -->
+        <aside class="sidebar">
+
+            <div class="logo-container">
+                <img src="assets/Logo_Mega_Estructuras.png"
+                     alt="MEGA ESTRUCTURAS">
+            </div>
+
+            <div class="menu-title">MENÚ PRINCIPAL</div>
+
+            <nav class="menu">
+
+                <a href="index.html" class="menu-item">
+                    <span>▦</span>
+                    Dashboard
+                </a>
+
+                <a href="inventario.html" class="menu-item">
+                    <span>▤</span>
+                    Inventario
+                </a>
+
+                <a href="entrada.html" class="menu-item">
+                    <span>＋</span>
+                    Registrar entrada
+                </a>
+
+                <a href="salida.html" class="menu-item">
+                    <span>−</span>
+                    Registrar salida
+                </a>
+
+                <a href="registro-diario.html" class="menu-item">
+                    <span>☷</span>
+                    Registro diario
+                </a>
+
+                <a href="resumen.html" class="menu-item">
+                    <span>▥</span>
+                    Reportes
+                </a>
+
+                <a href="movimientos.html" class="menu-item">
+                    <span>▥</span>
+                    Movimientos
+                </a>
+
+                <a href="productos.html" class="menu-item">
+                    <span>▣</span>
+                    Productos
+                </a>
+
+                <a href="personal.html" class="menu-item active">
+                    <span>♙</span>
+                    Personal
+                </a>
+
+            </nav>
+
+            <div class="sidebar-footer">
+                Sistema de gestión de almacén
+                <small>MEGA ESTRUCTURAS</small>
+            </div>
+
+        </aside>
+
+        <!-- CONTENIDO PRINCIPAL -->
+        <main class="main-content">
+
+            <!-- ENCABEZADO -->
+            <header class="topbar">
+
+                <div>
+                    <span class="company-name">MEGA ESTRUCTURAS</span>
+                    <h1>Personal</h1>
+                </div>
+
+                <div class="topbar-actions">
+
+                    <div class="user-info">
+                        <span class="user-indicator"></span>
+                        Almacén
+                    </div>
+
+                    <button id="btnCerrarSesion" class="btn-cerrar-sesion">
+                        <span>↪</span>
+                        Cerrar sesión
+                    </button>
+
+                </div>
+
+            </header>
+
+            <!-- PRESENTACIÓN -->
+            <section class="personnel-header">
+
+                <div>
+                    <h2>Directorio de personal</h2>
+
+                    <p>
+                        Consulta y administra la información del personal
+                        que solicita materiales y accesorios para trabajar.
+                    </p>
+                </div>
+
+                <button class="btn-primary" id="btnNuevoPersonal">
+                    ＋ Nuevo trabajador
+                </button>
+
+            </section>
+
+            <!-- INDICADORES -->
+            <section class="personnel-stats">
+
+                <article class="personnel-stat">
+                    <span>Personal registrado</span>
+                    <h2 id="totalPersonal">0</h2>
+                    <small>Total de trabajadores</small>
+                </article>
+
+                <article class="personnel-stat">
+                    <span>Personal activo</span>
+                    <h2 id="totalActivos">0</h2>
+                    <small>Trabajadores activos</small>
+                </article>
+
+                <article class="personnel-stat">
+                    <span>Personal inactivo</span>
+                    <h2 id="totalInactivos">0</h2>
+                    <small>Trabajadores inactivos</small>
+                </article>
+
+            </section>
+
+            <!-- BUSCADOR -->
+            <section class="personnel-filters">
+
+                <div class="search-box">
+
+                    <label for="buscarPersonal">
+                        Buscar trabajador
+                    </label>
+
+                    <input
+                        type="search"
+                        id="buscarPersonal"
+                        placeholder="Buscar por nombre y apellidos..."
+                    >
+
+                </div>
+
+            </section>
+
+            <!-- DIRECTORIO -->
+            <section class="personnel-section">
+
+                <div class="table-heading">
+
+                    <div>
+                        <h3>Directorio de trabajadores</h3>
+
+                        <p>
+                            Personal registrado en el sistema.
+                        </p>
+                    </div>
+
+                    <button class="btn-secondary" id="btnActualizarPersonal">
+                        ↻ Actualizar
+                    </button>
+
+                </div>
+
+                <div id="contenedorPersonal" class="personnel-grid">
+
+                    <div class="personnel-empty">
+                        <span>♙</span>
+                        <h3>Cargando personal...</h3>
+                        <p>Los trabajadores registrados aparecerán aquí.</p>
+                    </div>
+
+                </div>
+
+            </section>
+
+            <!-- MODAL NUEVO TRABAJADOR -->
+            <div class="personnel-modal" id="modalPersonal">
+
+                <div class="personnel-modal-content">
+
+                    <div class="personnel-modal-header">
+
+                        <div>
+                            <h2 id="tituloModalPersonal">Nuevo trabajador</h2>
+                            <p>Registra la información del trabajador.</p>
+                        </div>
+
+                        <button
+                            type="button"
+                            id="btnCerrarModalPersonal"
+                            class="btn-close-modal">
+                            ×
+                        </button>
+
+                    </div>
+
+                    <form id="formPersonal">
+
+                        <div class="form-group">
+
+                            <label for="nombrePersonal">
+                                Nombre completo
+                            </label>
+
+                            <input
+                                type="text"
+                                id="nombrePersonal"
+                                placeholder="Ej. Juan Pérez López"
+                                required
+                            >
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="fechaRegistroPersonal">
+                                Fecha de registro
+                            </label>
+
+                            <input
+                                type="date"
+                                id="fechaRegistroPersonal"
+                                required
+                            >
+
+                            <small>
+                                Fecha en que solicitó material por primera vez.
+                            </small>
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="estadoPersonal">
+                                Estado del trabajador
+                            </label>
+
+                            <select id="estadoPersonal" required>
+                                <option value="Activo">Activo</option>
+                                <option value="Inactivo">Inactivo</option>
+                            </select>
+
+                        </div>
+
+                        <div class="form-group">
+
+                            <label for="imagenPersonal">
+                                Fotografía del trabajador
+                            </label>
+
+                            <input
+                                type="file"
+                                id="imagenPersonal"
+                                accept="image/*"
+                            >
+
+                            <small>
+                                Selecciona una fotografía del trabajador.
+                            </small>
+
+                        </div>
+
+                        <div class="personnel-image-preview"
+                             id="vistaPreviaPersonal">
+
+                            <span>♙</span>
+                            <p>Vista previa de la fotografía</p>
+
+                        </div>
+
+                        <div class="personnel-modal-actions">
+
+                            <button
+                                type="button"
+                                class="btn-secondary"
+                                id="btnCancelarPersonal">
+                                Cancelar
+                            </button>
+
+                            <button
+                                type="submit"
+                                class="btn-primary"
+                                id="btnGuardarPersonal">
+                                Guardar trabajador
+                            </button>
+
+                        </div>
+
+                    </form>
+
+                </div>
+
+            </div>
+
+            <footer class="main-footer">
+                © 2026 MEGA ESTRUCTURAS - Sistema de gestión de almacén
+            </footer>
+
+        </main>
+
+    </div>
+
+</body>
+
+</html>

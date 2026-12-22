@@ -182,6 +182,7 @@ Ya conectamos tu carpeta local con el proyecto almacen-lenon. Además, se crearo
 - .gitignore: archivos que Git debe ignorar.
 Siguiente paso: publicar tu sistema
 En la misma terminal ejecuta:
+
 firebase deploy --only hosting
 
 https://almacen-lenon.web.app
