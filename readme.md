@@ -184,6 +184,8 @@ Siguiente paso: publicar tu sistema
 En la misma terminal ejecuta:
 firebase deploy --only hosting
 
+https://almacen-lenon.web.app
+
 
 Presiona Enter y espera a que termine.
 
