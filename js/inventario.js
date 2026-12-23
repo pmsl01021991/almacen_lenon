@@ -1,4 +1,16 @@
 
+import {
+    consultarInventario,
+    registrarMaterial
+} from "./inventario-firebase.js";
+
+import {
+    notificarExito,
+    notificarError,
+    notificarAdvertencia
+} from "./notificaciones.js";
+
+
 class Inventario {
 
     constructor() {
@@ -7,90 +19,47 @@ class Inventario {
         this.buscador = document.getElementById("buscarMaterial");
         this.filtroCategoria = document.getElementById("filtrarCategoria");
         this.filtroEstado = document.getElementById("filtrarEstado");
+
         this.btnActualizar = document.getElementById("btnActualizar");
+        this.btnNuevoMaterial = document.getElementById("btnNuevoMaterial");
 
         this.totalMateriales = document.getElementById("totalMateriales");
         this.materialesConfirmados = document.getElementById("materialesConfirmados");
         this.materialesPendientes = document.getElementById("materialesPendientes");
 
-        this.STORAGE_KEY = "mega_inventario";
+        this.modal = document.getElementById("modalNuevoMaterial");
+        this.formulario = document.getElementById("formNuevoMaterial");
+
+        this.btnCerrarModal = document.getElementById("btnCerrarModal");
+        this.btnCancelarMaterial = document.getElementById("btnCancelarMaterial");
+        this.btnGuardarMaterial = document.getElementById("btnGuardarMaterial");
+
+        this.materiales = [];
 
     }
 
-    obtenerInventario() {
+    // CONSULTAR FIRESTORE
+    async obtenerInventario() {
 
-        const guardado = localStorage.getItem(this.STORAGE_KEY);
+        try {
 
-        if (guardado) {
+            this.materiales = await consultarInventario();
 
-            try {
-                return JSON.parse(guardado);
-            } catch (error) {
-                console.error("Error leyendo inventario:", error);
-            }
+            return this.materiales;
+
+        } catch (error) {
+
+            console.error("Error consultando inventario:", error);
+
+            notificarError("No se pudo cargar el inventario.");
+
+            return null;
 
         }
 
-        const materiales = Array.from(this.tabla.querySelectorAll("tr"))
-            .filter(fila => fila.cells.length === 8)
-            .map(fila => {
-
-                const cantidad = fila.cells[3].textContent.trim();
-                const unidad = fila.cells[4].textContent.trim();
-                const estado = fila.cells[6].textContent.trim();
-
-                let stock = [];
-
-                if (cantidad === "5 paquetes + 7 unidades") {
-
-                    stock = [
-                        { unidad: "Paquetes", cantidad: 5 },
-                        { unidad: "Unidades", cantidad: 7 }
-                    ];
-
-                } else if (
-                    cantidad !== "—" &&
-                    !isNaN(Number(cantidad)) &&
-                    unidad !== "—" &&
-                    unidad !== "Mixto"
-                ) {
-
-                    stock = [
-                        { unidad, cantidad: Number(cantidad) }
-                    ];
-
-                }
-
-                return {
-
-                    codigo: fila.cells[0].textContent.trim(),
-                    categoria: fila.cells[1].textContent.trim(),
-                    material: fila.cells[2].textContent.trim(),
-                    cantidadAnotada: cantidad,
-                    unidadAnotada: unidad,
-                    estado,
-                    observaciones: fila.cells[7].textContent.trim(),
-                    stock
-
-                };
-
-            });
-
-        this.guardarInventario(materiales);
-
-        return materiales;
-
     }
 
-    guardarInventario(materiales) {
-
-        localStorage.setItem(
-            this.STORAGE_KEY,
-            JSON.stringify(materiales)
-        );
-
-    }
-
+    // MOSTRAR STOCK
     mostrarStock(stock) {
 
         if (!stock || stock.length === 0) {
@@ -103,59 +72,80 @@ class Inventario {
 
     }
 
-    mostrarInventario() {
+    // MOSTRAR TABLA
+    async mostrarInventario() {
 
-        const materiales = this.obtenerInventario();
+        const materiales = await this.obtenerInventario();
+
+        if (materiales === null) return;
 
         this.tabla.innerHTML = "";
 
-        materiales.forEach(material => {
+        if (materiales.length === 0) {
 
             const fila = document.createElement("tr");
+            const celda = document.createElement("td");
 
-            const valores = [
-                material.codigo || "—",
-                material.categoria,
-                material.material,
-                material.cantidadAnotada || "—",
-                material.unidadAnotada || "—",
-                this.mostrarStock(material.stock),
-                material.estado,
-                material.observaciones || "—"
-            ];
+            celda.colSpan = 8;
+            celda.textContent = "Todavía no hay materiales registrados.";
+            celda.style.textAlign = "center";
+            celda.style.padding = "30px";
+            celda.style.color = "#999";
 
-            valores.forEach((valor, indice) => {
+            fila.appendChild(celda);
+            this.tabla.appendChild(fila);
 
-                const celda = document.createElement("td");
+        } else {
 
-                if (indice === 6) {
+            materiales.forEach(material => {
 
-                    const estado = document.createElement("span");
+                const fila = document.createElement("tr");
 
-                    estado.className =
-                        material.estado === "Confirmado"
-                            ? "status-confirmed"
-                            : material.estado === "Mixto"
-                                ? "status-mixed"
-                                : "status-pending";
+                const valores = [
+                    material.codigo || "—",
+                    material.categoria || "—",
+                    material.material || "—",
+                    material.cantidadAnotada || "—",
+                    material.unidadAnotada || "—",
+                    this.mostrarStock(material.stock),
+                    material.estado || "Por confirmar",
+                    material.observaciones || "—"
+                ];
 
-                    estado.textContent = material.estado;
+                valores.forEach((valor, indice) => {
 
-                    celda.appendChild(estado);
+                    const celda = document.createElement("td");
 
-                } else {
+                    if (indice === 6) {
 
-                    celda.textContent = valor;
+                        const estado = document.createElement("span");
 
-                }
+                        estado.className =
+                            material.estado === "Confirmado"
+                                ? "status-confirmed"
+                                : material.estado === "Mixto"
+                                    ? "status-mixed"
+                                    : "status-pending";
 
-                fila.appendChild(celda);
+                        estado.textContent = material.estado || "Por confirmar";
+
+                        celda.appendChild(estado);
+
+                    } else {
+
+                        celda.textContent = valor;
+
+                    }
+
+                    fila.appendChild(celda);
+
+                });
+
+                this.tabla.appendChild(fila);
 
             });
 
-            this.tabla.appendChild(fila);
-
-        });
+        }
 
         this.actualizarIndicadores(materiales);
         this.cargarCategorias(materiales);
@@ -163,6 +153,7 @@ class Inventario {
 
     }
 
+    // INDICADORES
     actualizarIndicadores(materiales) {
 
         const confirmados = materiales.filter(material =>
@@ -179,12 +170,13 @@ class Inventario {
 
     }
 
+    // CATEGORÍAS
     cargarCategorias(materiales) {
 
         const categoriaActual = this.filtroCategoria.value;
 
         const categorias = [...new Set(
-            materiales.map(material => material.categoria)
+            materiales.map(material => material.categoria).filter(Boolean)
         )];
 
         this.filtroCategoria.innerHTML =
@@ -201,10 +193,12 @@ class Inventario {
 
         });
 
-        this.filtroCategoria.value = categoriaActual;
+        this.filtroCategoria.value =
+            categorias.includes(categoriaActual) ? categoriaActual : "";
 
     }
 
+    // FILTROS
     filtrarMateriales() {
 
         const texto = this.buscador.value.toLowerCase().trim();
@@ -212,6 +206,8 @@ class Inventario {
         const estado = this.filtroEstado.value;
 
         Array.from(this.tabla.querySelectorAll("tr")).forEach(fila => {
+
+            if (fila.cells.length !== 8) return;
 
             const codigo = fila.cells[0].textContent.toLowerCase();
             const nombre = fila.cells[2].textContent.toLowerCase();
@@ -236,6 +232,100 @@ class Inventario {
 
     }
 
+    // ABRIR MODAL
+    abrirModal() {
+
+        this.formulario.reset();
+        this.modal.classList.add("activo");
+
+        document.getElementById("codigoMaterial").focus();
+
+    }
+
+    // CERRAR MODAL
+    cerrarModal() {
+
+        this.modal.classList.remove("activo");
+
+        this.formulario.reset();
+
+    }
+
+    // GUARDAR MATERIAL
+    async guardarNuevoMaterial(evento) {
+
+        evento.preventDefault();
+
+        const datos = {
+
+            codigo: document.getElementById("codigoMaterial").value.trim().toUpperCase(),
+
+            categoria: document.getElementById("categoriaMaterial").value.trim(),
+
+            material: document.getElementById("nombreMaterial").value.trim(),
+
+            cantidadAnotada: document.getElementById("cantidadAnotada").value.trim(),
+
+            unidadAnotada: document.getElementById("unidadMaterial").value.trim(),
+
+            observaciones: document.getElementById("observacionesMaterial").value.trim()
+
+        };
+
+        if (!datos.codigo || !datos.categoria || !datos.material) {
+
+            notificarAdvertencia("Completa el código, la categoría y el material.");
+
+            return;
+
+        }
+
+        this.btnGuardarMaterial.disabled = true;
+        this.btnGuardarMaterial.textContent = "Guardando...";
+
+        try {
+
+            // EVITAR CÓDIGOS DUPLICADOS
+            const codigoExiste = this.materiales.some(material =>
+                (material.codigo || "").toUpperCase() === datos.codigo
+            );
+
+            if (codigoExiste) {
+
+                notificarAdvertencia("Ya existe un material con ese código.");
+
+                return;
+
+            }
+
+            await registrarMaterial(datos);
+
+            this.cerrarModal();
+
+            this.buscador.value = "";
+            this.filtroCategoria.value = "";
+            this.filtroEstado.value = "";
+
+            await this.mostrarInventario();
+
+            notificarExito("Material registrado correctamente.");
+
+        } catch (error) {
+
+            console.error("Error registrando material:", error);
+
+            notificarError("No se pudo registrar el material en Firestore.");
+
+        } finally {
+
+            this.btnGuardarMaterial.disabled = false;
+            this.btnGuardarMaterial.textContent = "Guardar material";
+
+        }
+
+    }
+
+    // EVENTOS
     configurarEventos() {
 
         this.buscador.addEventListener("input", () => {
@@ -260,16 +350,43 @@ class Inventario {
 
         });
 
+        this.btnNuevoMaterial.addEventListener("click", () => {
+            this.abrirModal();
+        });
+
+        this.btnCerrarModal.addEventListener("click", () => {
+            this.cerrarModal();
+        });
+
+        this.btnCancelarMaterial.addEventListener("click", () => {
+            this.cerrarModal();
+        });
+
+        this.formulario.addEventListener("submit", evento => {
+            this.guardarNuevoMaterial(evento);
+        });
+
+        this.modal.addEventListener("click", evento => {
+
+            if (evento.target === this.modal) {
+                this.cerrarModal();
+            }
+
+        });
+
     }
 
-    iniciar() {
+    // INICIAR
+    async iniciar() {
 
         this.configurarEventos();
-        this.mostrarInventario();
+
+        await this.mostrarInventario();
 
     }
 
 }
+
 
 document.addEventListener("DOMContentLoaded", () => {
 

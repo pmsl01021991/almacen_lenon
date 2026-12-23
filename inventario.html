@@ -10,7 +10,7 @@
 
     <link rel="stylesheet" href="css/style.css">
     <link rel="stylesheet" href="css/inventario.css">
-    <script src="js/inventario.js" defer></script>
+    <script type="module" src="js/inventario.js"></script>
     <script type="module" src="js/proteger.js"></script>
     <script type="module" src="js/cerrar-sesion.js"></script>
 </head>
@@ -224,92 +224,7 @@
                         </thead>
 
                         <tbody id="tablaInventario">
-
-                            <tr>
-                                <td>LIJ-001</td>
-                                <td>Abrasivos</td>
-                                <td>Lija grano 40</td>
-                                <td>4</td>
-                                <td>Paquetes</td>
-                                <td>
-                                    <span class="status-confirmed">
-                                        Confirmado
-                                    </span>
-                                </td>
-                                <td>—</td>
-                            </tr>
-
-                            <tr>
-                                <td>LIJ-002</td>
-                                <td>Abrasivos</td>
-                                <td>Lija grano 80</td>
-                                <td>2</td>
-                                <td>Paquetes</td>
-                                <td>
-                                    <span class="status-confirmed">
-                                        Confirmado
-                                    </span>
-                                </td>
-                                <td>—</td>
-                            </tr>
-
-                            <tr>
-                                <td>DIS-001</td>
-                                <td>Abrasivos</td>
-                                <td>Disco de corte chico</td>
-                                <td>3</td>
-                                <td>Cajas</td>
-                                <td>
-                                    <span class="status-confirmed">
-                                        Confirmado
-                                    </span>
-                                </td>
-                                <td>—</td>
-                            </tr>
-
-                            <tr>
-                                <td>DIS-002</td>
-                                <td>Abrasivos</td>
-                                <td>Disco pulifón</td>
-                                <td>—</td>
-                                <td>—</td>
-                                <td>
-                                    <span class="status-pending">
-                                        Por confirmar
-                                    </span>
-                                </td>
-                                <td>En el apunte no figura cantidad.</td>
-                            </tr>
-
-                            <tr>
-                                <td>DIS-003</td>
-                                <td>Abrasivos</td>
-                                <td>Disco de desbaste</td>
-                                <td>—</td>
-                                <td>—</td>
-                                <td>
-                                    <span class="status-pending">
-                                        Por confirmar
-                                    </span>
-                                </td>
-                                <td>En el apunte no figura cantidad.</td>
-                            </tr>
-
-                            <tr>
-                                <td>BRO-002</td>
-                                <td>Perforación</td>
-                                <td>Broca 3/16 pulgada</td>
-                                <td>5 paquetes + 7 unidades</td>
-                                <td>Mixto</td>
-                                <td>
-                                    <span class="status-confirmed">
-                                        Confirmado
-                                    </span>
-                                </td>
-                                <td>Se conserva la cantidad tal como está anotada.</td>
-                            </tr>
-
-                        </tbody>
+                            </tbody>
 
                     </table>
 
@@ -325,6 +240,116 @@
             <footer class="main-footer">
                 © 2026 MEGA ESTRUCTURAS - Sistema de gestión de almacén
             </footer>
+
+
+                <!-- MODAL NUEVO MATERIAL -->
+                <div class="modal-inventario" id="modalNuevoMaterial">
+
+                    <div class="modal-inventario-content">
+
+                        <div class="modal-inventario-header">
+                            <div>
+                                <h2>Registrar nuevo material</h2>
+                                <p>Completa los datos del material que deseas agregar.</p>
+                            </div>
+
+                            <button type="button" id="btnCerrarModal" class="btn-modal-cerrar">
+                                &times;
+                            </button>
+                        </div>
+
+                        <form id="formNuevoMaterial">
+
+                            <div class="form-inventario-grid">
+
+                                <div class="campo-inventario">
+                                    <label for="codigoMaterial">Código</label>
+                                    <input
+                                        type="text"
+                                        id="codigoMaterial"
+                                        placeholder="Ej. LIJ-001"
+                                        required
+                                        maxlength="30"
+                                    >
+                                </div>
+
+                                <div class="campo-inventario">
+                                    <label for="categoriaMaterial">Categoría</label>
+                                    <input
+                                        type="text"
+                                        id="categoriaMaterial"
+                                        placeholder="Ej. Abrasivos"
+                                        required
+                                        maxlength="80"
+                                    >
+                                </div>
+
+                                <div class="campo-inventario campo-completo">
+                                    <label for="nombreMaterial">Material / descripción</label>
+                                    <input
+                                        type="text"
+                                        id="nombreMaterial"
+                                        placeholder="Nombre del material"
+                                        required
+                                        maxlength="150"
+                                    >
+                                </div>
+
+                                <div class="campo-inventario">
+                                    <label for="cantidadAnotada">Cantidad anotada (opcional)</label>
+                                    <input
+                                        type="text"
+                                        id="cantidadAnotada"
+                                        placeholder="Ej. 5 paquetes"
+                                    >
+                                </div>
+
+                                <div class="campo-inventario">
+                                    <label for="unidadMaterial">Unidad / presentación</label>
+                                    <input
+                                        type="text"
+                                        id="unidadMaterial"
+                                        placeholder="Ej. Paquetes, cajas, unidades"
+                                    >
+                                </div>
+
+                                <div class="campo-inventario campo-completo">
+                                    <label for="observacionesMaterial">Observaciones</label>
+                                    <textarea
+                                        id="observacionesMaterial"
+                                        rows="3"
+                                        placeholder="Observaciones adicionales..."
+                                    ></textarea>
+                                </div>
+
+                            </div>
+
+                            <div class="modal-inventario-actions">
+
+                                <button
+                                    type="button"
+                                    class="btn-cancelar-modal"
+                                    id="btnCancelarMaterial"
+                                >
+                                    Cancelar
+                                </button>
+
+                                <button
+                                    type="submit"
+                                    class="btn-primary"
+                                    id="btnGuardarMaterial"
+                                >
+                                    Guardar material
+                                </button>
+
+                            </div>
+
+                        </form>
+
+                    </div>
+
+                </div>
+
 
         </main>
 
