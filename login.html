@@ -5,7 +5,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Acceso | MEGA ESTRUCTURAS</title>
+
     <link rel="stylesheet" href="css/login.css">
+    <link rel="stylesheet" href="css/seguridad-login.css">
 </head>
 
 <body>
@@ -114,6 +116,69 @@
 
                     </form>
 
+                    <!-- SEGURIDAD JARVIS -->
+                    <section
+                        id="seguridadAdmin"
+                        class="seguridad-container"
+                        hidden
+                        aria-live="polite"
+                    >
+
+                        <div class="seguridad-icono">🛡️</div>
+
+                        <h2>Seguridad JARVIS</h2>
+
+                        <p id="mensajeSeguridad">
+                            Preparando verificación de identidad...
+                        </p>
+
+                        <!-- RECONOCIMIENTO FACIAL -->
+                        <div
+                            id="panelRostro"
+                            class="panel-rostro"
+                            hidden
+                        >
+
+                            <video
+                                id="videoRostro"
+                                autoplay
+                                muted
+                                playsinline
+                                width="640"
+                                height="480"
+                            ></video>
+
+                            <p class="seguridad-ayuda">
+                                Coloca tu rostro frente a la cámara.
+                            </p>
+
+                        </div>
+
+                        <!-- VERIFICACIÓN DE VOZ -->
+                        <div
+                            id="panelVoz"
+                            class="panel-voz"
+                            hidden
+                        >
+
+                            <div class="voz-icono">🎙️</div>
+
+                            <p id="mensajeVoz">
+                                Prepárate para decir tu frase de seguridad.
+                            </p>
+
+                            <button
+                                type="button"
+                                id="btnEscucharVoz"
+                                class="btn-seguridad"
+                            >
+                                Iniciar reconocimiento de voz
+                            </button>
+
+                        </div>
+
+                    </section>
+
                     <div class="login-security">
                         <span>♧</span>
                         Acceso seguro y privado
@@ -143,6 +208,7 @@
 
             campo.type = mostrar ? "text" : "password";
             boton.textContent = mostrar ? "Ocultar" : "Ver";
+
             boton.setAttribute(
                 "aria-label",
                 mostrar ? "Ocultar contraseña" : "Mostrar contraseña"
