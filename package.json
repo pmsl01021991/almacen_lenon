@@ -42,8 +42,17 @@
     },
     "files": [
       "main.js",
+      "preload.js",
       "package.json"
     ],
+
+    "extraResources": [
+        {
+            "from": "whisper/Release",
+            "to": "whisper"
+        }
+    ],
+
     "win": {
       "target": "nsis"
     },

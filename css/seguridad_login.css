@@ -1,0 +1,101 @@
+/* CONTENEDOR PRINCIPAL */
+.seguridad-container {
+    width: 100%;
+    margin-top: 25px;
+    padding: 25px;
+    border: 1px solid #dce3ec;
+    border-radius: 14px;
+    background: #f8fafc;
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.seguridad-container[hidden],
+.panel-rostro[hidden],
+.panel-voz[hidden] {
+    display: none !important;
+}
+
+.seguridad-icono {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.seguridad-container h2 {
+    margin-bottom: 10px;
+    color: #172b4d;
+    font-size: 21px;
+}
+
+.seguridad-container > p {
+    color: #526174;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+/* RECONOCIMIENTO FACIAL */
+.panel-rostro {
+    margin-top: 20px;
+}
+
+.panel-rostro video {
+    width: 100%;
+    max-width: 380px;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 12px;
+    border: 3px solid #d7e0eb;
+    background: #111827;
+    transform: scaleX(-1);
+}
+
+.seguridad-ayuda {
+    margin-top: 12px;
+    color: #526174;
+    font-size: 13px;
+}
+
+/* RECONOCIMIENTO DE VOZ */
+.panel-voz {
+    margin-top: 20px;
+}
+
+.voz-icono {
+    font-size: 38px;
+    margin-bottom: 12px;
+}
+
+.btn-seguridad {
+    width: 100%;
+    max-width: 280px;
+    margin-top: 15px;
+    padding: 13px 20px;
+    border: none;
+    border-radius: 9px;
+    background: #173f70;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+.btn-seguridad:hover {
+    background: #102e54;
+}
+
+.btn-seguridad:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+/* RESPONSIVE */
+@media (max-width: 480px) {
+    .seguridad-container {
+        padding: 18px;
+    }
+
+    .seguridad-container h2 {
+        font-size: 19px;
+    }
+}
