@@ -410,6 +410,24 @@
     transform: none;
 }
 
+.btn-editar-material {
+    background: #eaf2ff;
+    color: #2563eb;
+    border: 1px solid #bfdbfe;
+    padding: 8px 13px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+    white-space: nowrap;
+}
+
+.btn-editar-material:hover {
+    background: #2563eb;
+    color: #ffffff;
+}
+
 @media (max-width: 600px) {
 
     .modal-inventario-content {

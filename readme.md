@@ -185,6 +185,10 @@ En la misma terminal ejecuta:
 
 firebase deploy --only hosting
 
+$env:GOOGLE_APPLICATION_CREDENTIALS="C:\Users\ALMACEN\almacen-lenon-firebase-adminsdk-fbsvc-6159ff1465.json"
+
+node migrar-inventario-firestore.js
+
 https://almacen-lenon.web.app
 
 
