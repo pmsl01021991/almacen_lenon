@@ -1,0 +1,310 @@
+
+/* ==========================================
+   MODAL - REGISTRAR Y EDITAR MATERIAL
+========================================== */
+
+.modal-inventario {
+    display: none;
+    position: fixed;
+    inset: 0;
+    z-index: 1000;
+    background: rgba(10, 20, 35, 0.55);
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.modal-inventario.activo {
+    display: flex;
+}
+
+.modal-inventario-content {
+    background: #fff;
+    width: 100%;
+    max-width: 650px;
+    max-height: 90vh;
+    overflow-y: auto;
+    border-radius: 12px;
+    padding: 28px;
+    box-shadow: 0 15px 45px #00000030;
+    animation: aparecerModal 0.2s ease;
+}
+
+@keyframes aparecerModal {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.modal-inventario-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.modal-inventario-header h2 {
+    font-size: 20px;
+    color: #202020;
+    margin-bottom: 7px;
+}
+
+.modal-inventario-header p {
+    font-size: 12px;
+    color: #888;
+}
+
+.btn-modal-cerrar {
+    border: none;
+    background: #f3f3f3;
+    color: #555;
+    width: 32px;
+    height: 32px;
+    border-radius: 6px;
+    font-size: 23px;
+    cursor: pointer;
+}
+
+.btn-modal-cerrar:hover {
+    background: #ffe8e8;
+    color: #e51d2a;
+}
+
+.form-inventario-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 18px;
+}
+
+.campo-inventario {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.campo-completo {
+    grid-column: 1 / -1;
+}
+
+.campo-inventario label {
+    color: #555;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.campo-inventario input,
+.campo-inventario textarea {
+    width: 100%;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    padding: 12px;
+    font-family: inherit;
+    font-size: 12px;
+    color: #444;
+    outline: none;
+    resize: vertical;
+}
+
+.campo-inventario input {
+    height: 42px;
+}
+
+.campo-inventario input:focus,
+.campo-inventario textarea:focus {
+    border-color: #e51d2a;
+    box-shadow: 0 0 0 3px #e51d2a12;
+}
+
+.estado-inicial {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 22px;
+}
+
+.estado-inicial small {
+    font-size: 11px;
+    color: #888;
+}
+
+.modal-inventario-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+    margin-top: 28px;
+    padding-top: 20px;
+    border-top: 1px solid #eee;
+}
+
+.btn-cancelar-modal {
+    background: #fff;
+    border: 1px solid #ddd;
+    color: #555;
+    padding: 12px 18px;
+    border-radius: 7px;
+    font-size: 12px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.btn-cancelar-modal:hover {
+    background: #f5f5f5;
+}
+
+.btn-primary:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+    transform: none;
+}
+
+
+/* ==========================================
+   MODAL - CONFIRMAR ELIMINACIÓN
+========================================== */
+
+.modal-confirmacion-inventario {
+    display: none;
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(15, 23, 42, 0.55);
+    backdrop-filter: blur(3px);
+    z-index: 9999;
+    align-items: center;
+    justify-content: center;
+    padding: 20px;
+}
+
+.modal-confirmacion-inventario.activo {
+    display: flex;
+}
+
+.contenido-confirmacion {
+    background: #fff;
+    width: 100%;
+    max-width: 420px;
+    padding: 28px;
+    border-radius: 12px;
+    box-shadow: 0 15px 40px rgba(0, 0, 0, 0.18);
+    animation: aparecerConfirmacion 0.2s ease;
+}
+
+.contenido-confirmacion h3 {
+    margin: 0 0 15px;
+    color: #1e293b;
+    font-size: 20px;
+}
+
+.contenido-confirmacion p {
+    color: #64748b;
+    font-size: 14px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+}
+
+.contenido-confirmacion strong {
+    color: #1e293b;
+}
+
+.acciones-confirmacion {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+#btnCancelarEliminar,
+#btnConfirmarEliminar {
+    padding: 10px 15px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s ease;
+}
+
+#btnCancelarEliminar {
+    background: #f1f5f9;
+    color: #475569;
+    border: 1px solid #cbd5e1;
+}
+
+#btnCancelarEliminar:hover {
+    background: #e2e8f0;
+}
+
+#btnConfirmarEliminar {
+    background: #dc2626;
+    color: #fff;
+    border: 1px solid #dc2626;
+}
+
+#btnConfirmarEliminar:hover {
+    background: #b91c1c;
+}
+
+#btnConfirmarEliminar:disabled {
+    opacity: 0.6;
+    cursor: not-allowed;
+}
+
+@keyframes aparecerConfirmacion {
+    from {
+        opacity: 0;
+        transform: translateY(10px) scale(0.97);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+
+/* ==========================================
+   RESPONSIVE DE MODALES
+========================================== */
+
+@media (max-width: 600px) {
+
+    .modal-inventario-content {
+        padding: 20px;
+    }
+
+    .form-inventario-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .campo-completo {
+        grid-column: auto;
+    }
+
+    .modal-inventario-actions {
+        flex-direction: column-reverse;
+    }
+
+    .modal-inventario-actions button {
+        width: 100%;
+    }
+
+    .contenido-confirmacion {
+        padding: 22px;
+    }
+
+    .acciones-confirmacion {
+        flex-direction: column-reverse;
+    }
+
+    .acciones-confirmacion button {
+        width: 100%;
+    }
+
+}

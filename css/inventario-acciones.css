@@ -1,0 +1,74 @@
+
+/* ==========================================
+   CONTENEDOR DE ACCIONES
+========================================== */
+
+#tablaInventario td:last-child {
+    white-space: nowrap;
+}
+
+
+/* ==========================================
+   BOTÓN EDITAR
+========================================== */
+
+.btn-editar-material {
+    background: #eaf2ff;
+    color: #2563eb;
+    border: 1px solid #cbdcfb;
+    padding: 8px 13px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    margin-right: 6px;
+    transition: all 0.2s ease;
+    white-space: nowrap;
+}
+
+.btn-editar-material:hover {
+    background: #dbeafe;
+    border-color: #93baf8;
+}
+
+.btn-editar-material:active {
+    background: #bfdbfe;
+}
+
+
+/* ==========================================
+   BOTÓN ELIMINAR
+========================================== */
+
+.btn-eliminar-material {
+    background: #fff1f2;
+    color: #dc2626;
+    border: 1px solid #fecdd3;
+    padding: 8px 13px;
+    border-radius: 7px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.2s ease;
+    white-space: nowrap;
+}
+
+.btn-eliminar-material:hover {
+    background: #ffe4e6;
+    border-color: #fda4af;
+}
+
+.btn-eliminar-material:active {
+    background: #fecdd3;
+}
+
+
+/* ==========================================
+   ACCESIBILIDAD
+========================================== */
+
+.btn-editar-material:focus-visible,
+.btn-eliminar-material:focus-visible {
+    outline: 3px solid #93c5fd;
+    outline-offset: 2px;
+}

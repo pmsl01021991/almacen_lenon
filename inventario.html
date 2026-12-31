@@ -216,7 +216,7 @@
                                 <th>Material / descripción</th>
                                 <th>Cantidad anotada</th>
                                 <th>Unidad / presentación</th>
-                                <th>Stock actual</th>
+                                <th>Observaciones</th>
                                 <th>Acciones</th>
                             </tr>
                         </thead>
@@ -352,6 +352,34 @@
         </main>
 
     </div>
+
+    <!-- MODAL CONFIRMAR ELIMINACIÓN -->
+<div class="modal-confirmacion-inventario" id="modalConfirmarEliminar">
+
+    <div class="contenido-confirmacion">
+
+        <h3>Eliminar material</h3>
+
+        <p>
+            ¿Estás seguro de que deseas eliminar
+            <strong id="nombreMaterialEliminar"></strong>?
+        </p>
+
+        <div class="acciones-confirmacion">
+
+            <button type="button" id="btnCancelarEliminar">
+                Cancelar
+            </button>
+
+            <button type="button" id="btnConfirmarEliminar">
+                Eliminar material
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
 
 </body>
 

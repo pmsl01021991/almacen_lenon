@@ -1,14 +1,13 @@
 
 import {
-    consultarInventario,
-    registrarMaterial,
-    actualizarMaterial
+    consultarInventario
 } from "./inventario-firebase.js";
 
+import InventarioOperaciones from "./inventario-operaciones.js";
+import InventarioEliminar from "./inventario-eliminar.js";
+
 import {
-    notificarExito,
-    notificarError,
-    notificarAdvertencia
+    notificarError
 } from "./notificaciones.js";
 
 
@@ -21,21 +20,15 @@ class Inventario {
         this.filtroCategoria = document.getElementById("filtrarCategoria");
 
         this.btnActualizar = document.getElementById("btnActualizar");
-        this.btnNuevoMaterial = document.getElementById("btnNuevoMaterial");
-
         this.totalMateriales = document.getElementById("totalMateriales");
-        this.modal = document.getElementById("modalNuevoMaterial");
-        this.formulario = document.getElementById("formNuevoMaterial");
-
-        this.btnCerrarModal = document.getElementById("btnCerrarModal");
-        this.btnCancelarMaterial = document.getElementById("btnCancelarMaterial");
-        this.btnGuardarMaterial = document.getElementById("btnGuardarMaterial");
-        this.modalTitulo = document.getElementById("modalTitulo");
 
         this.materiales = [];
-        this.materialEditando = null;
+
+        this.operaciones = null;
+        this.eliminacion = null;
 
     }
+
 
     // CONSULTAR FIRESTORE
     async obtenerInventario() {
@@ -58,20 +51,8 @@ class Inventario {
 
     }
 
-    // MOSTRAR STOCK
-    mostrarStock(stock) {
 
-        if (!stock || stock.length === 0) {
-            return "Sin existencias confirmadas";
-        }
-
-        return stock.map(item =>
-            `${item.cantidad} ${item.unidad.toLowerCase()}`
-        ).join(" + ");
-
-    }
-
-    // MOSTRAR TABLA
+    // MOSTRAR INVENTARIO
     async mostrarInventario() {
 
         const materiales = await this.obtenerInventario();
@@ -87,6 +68,7 @@ class Inventario {
 
             celda.colSpan = 7;
             celda.textContent = "Todavía no hay materiales registrados.";
+
             celda.style.textAlign = "center";
             celda.style.padding = "30px";
             celda.style.color = "#999";
@@ -106,17 +88,19 @@ class Inventario {
                     material.material || "—",
                     material.cantidadAnotada || "—",
                     material.unidadAnotada || "—",
-                    this.mostrarStock(material.stock)
+                    material.observaciones || "—"
                 ];
 
                 valores.forEach(valor => {
 
                     const celda = document.createElement("td");
+
                     celda.textContent = valor;
 
                     fila.appendChild(celda);
 
                 });
+
 
                 // COLUMNA ACCIONES
                 const celdaAcciones = document.createElement("td");
@@ -128,7 +112,16 @@ class Inventario {
                 btnEditar.textContent = "✎ Editar";
                 btnEditar.dataset.id = material.id;
 
+                const btnEliminar = document.createElement("button");
+
+                btnEliminar.type = "button";
+                btnEliminar.className = "btn-eliminar-material";
+                btnEliminar.textContent = "🗑 Eliminar";
+                btnEliminar.dataset.id = material.id;
+
                 celdaAcciones.appendChild(btnEditar);
+                celdaAcciones.appendChild(btnEliminar);
+
                 fila.appendChild(celdaAcciones);
 
                 this.tabla.appendChild(fila);
@@ -143,14 +136,16 @@ class Inventario {
 
     }
 
-    // INDICADORES
+
+    // ACTUALIZAR INDICADORES
     actualizarIndicadores(materiales) {
 
         this.totalMateriales.textContent = materiales.length;
 
     }
 
-    // CATEGORÍAS
+
+    // CARGAR CATEGORÍAS
     cargarCategorias(materiales) {
 
         const categoriaActual = this.filtroCategoria.value;
@@ -178,7 +173,8 @@ class Inventario {
 
     }
 
-    // FILTROS
+
+    // FILTRAR MATERIALES
     filtrarMateriales() {
 
         const texto = this.buscador.value.toLowerCase().trim();
@@ -199,209 +195,14 @@ class Inventario {
                 !categoria || categoriaFila === categoria;
 
             fila.style.display =
-            coincideTexto && coincideCategoria
-                ? ""
-                : "none";
+                coincideTexto && coincideCategoria ? "" : "none";
 
         });
 
     }
 
-    // ABRIR MODAL PARA NUEVO MATERIAL
-    abrirModal() {
 
-        this.materialEditando = null;
-
-        this.formulario.reset();
-
-        this.modalTitulo.textContent = "Registrar nuevo material";
-        this.btnGuardarMaterial.textContent = "Guardar material";
-
-        document.getElementById("codigoMaterial").disabled = false;
-
-        this.modal.classList.add("activo");
-
-        document.getElementById("codigoMaterial").focus();
-
-    }
-
-    // ABRIR MODAL PARA EDITAR
-    editarMaterial(id) {
-
-        const material = this.materiales.find(item =>
-            item.id === id
-        );
-
-        if (!material) {
-
-            notificarError("No se encontró el material seleccionado.");
-
-            return;
-
-        }
-
-        this.materialEditando = id;
-
-        document.getElementById("codigoMaterial").value =
-            material.codigo || "";
-
-        document.getElementById("categoriaMaterial").value =
-            material.categoria || "";
-
-        document.getElementById("nombreMaterial").value =
-            material.material || "";
-
-        document.getElementById("cantidadAnotada").value =
-            material.cantidadAnotada === "—"
-                ? ""
-                : material.cantidadAnotada || "";
-
-        document.getElementById("unidadMaterial").value =
-            material.unidadAnotada === "—"
-                ? ""
-                : material.unidadAnotada || "";
-
-        document.getElementById("observacionesMaterial").value =
-            material.observaciones === "—"
-                ? ""
-                : material.observaciones || "";
-
-        this.modalTitulo.textContent = "Editar material";
-        this.btnGuardarMaterial.textContent = "Guardar cambios";
-
-        document.getElementById("codigoMaterial").disabled = false;
-
-        this.modal.classList.add("activo");
-
-        document.getElementById("codigoMaterial").focus();
-
-    }
-
-    // CERRAR MODAL
-    cerrarModal() {
-
-        this.modal.classList.remove("activo");
-
-        this.formulario.reset();
-
-        this.materialEditando = null;
-
-        this.modalTitulo.textContent = "Registrar nuevo material";
-        this.btnGuardarMaterial.textContent = "Guardar material";
-
-        document.getElementById("codigoMaterial").disabled = false;
-
-    }
-
-    // GUARDAR O ACTUALIZAR MATERIAL
-    async guardarNuevoMaterial(evento) {
-
-        evento.preventDefault();
-
-        const datos = {
-
-            codigo: document.getElementById("codigoMaterial").value.trim().toUpperCase(),
-
-            categoria: document.getElementById("categoriaMaterial").value.trim(),
-
-            material: document.getElementById("nombreMaterial").value.trim(),
-
-            cantidadAnotada: document.getElementById("cantidadAnotada").value.trim(),
-
-            unidadAnotada: document.getElementById("unidadMaterial").value.trim(),
-
-            observaciones: document.getElementById("observacionesMaterial").value.trim()
-
-        };
-
-        if (!datos.codigo || !datos.categoria || !datos.material) {
-
-            notificarAdvertencia(
-                "Completa el código, la categoría y el material."
-            );
-
-            return;
-
-        }
-
-        this.btnGuardarMaterial.disabled = true;
-
-        this.btnGuardarMaterial.textContent = "Guardando...";
-
-        try {
-
-            // EVITAR CÓDIGOS DUPLICADOS
-            const codigoExiste = this.materiales.some(material =>
-                (material.codigo || "").toUpperCase() === datos.codigo &&
-                material.id !== this.materialEditando
-            );
-
-            if (codigoExiste) {
-
-                notificarAdvertencia(
-                    "Ya existe un material con ese código."
-                );
-
-                return;
-
-            }
-
-            // ACTUALIZAR MATERIAL EXISTENTE
-            if (this.materialEditando) {
-
-                await actualizarMaterial(
-                    this.materialEditando,
-                    datos
-                );
-
-                this.cerrarModal();
-
-                await this.mostrarInventario();
-
-                notificarExito(
-                    "Material actualizado correctamente."
-                );
-
-            } else {
-
-                // REGISTRAR MATERIAL NUEVO
-                await registrarMaterial(datos);
-
-                this.cerrarModal();
-
-                this.buscador.value = "";
-                this.filtroCategoria.value = "";
-
-                await this.mostrarInventario();
-
-                notificarExito(
-                    "Material registrado correctamente."
-                );
-
-            }
-
-        } catch (error) {
-
-            console.error("Error guardando material:", error);
-
-            notificarError(
-                "No se pudo guardar el material en Firestore."
-            );
-
-        } finally {
-
-            this.btnGuardarMaterial.disabled = false;
-
-            this.btnGuardarMaterial.textContent =
-                this.materialEditando
-                    ? "Guardar cambios"
-                    : "Guardar material";
-
-        }
-
-    }
-
-    // EVENTOS
+    // CONFIGURAR EVENTOS
     configurarEventos() {
 
         this.buscador.addEventListener("input", () => {
@@ -412,7 +213,6 @@ class Inventario {
             this.filtrarMateriales();
         });
 
-
         this.btnActualizar.addEventListener("click", () => {
 
             this.buscador.value = "";
@@ -422,49 +222,35 @@ class Inventario {
 
         });
 
-        this.btnNuevoMaterial.addEventListener("click", () => {
-            this.abrirModal();
-        });
-
-        this.btnCerrarModal.addEventListener("click", () => {
-            this.cerrarModal();
-        });
-
-        this.btnCancelarMaterial.addEventListener("click", () => {
-            this.cerrarModal();
-        });
-
-        this.formulario.addEventListener("submit", evento => {
-            this.guardarNuevoMaterial(evento);
-        });
-
-        // EVENTO PARA EDITAR
-        this.tabla.addEventListener("click", evento => {
-
-            const botonEditar = evento.target.closest(
-                ".btn-editar-material"
-            );
-
-            if (!botonEditar) return;
-
-            this.editarMaterial(botonEditar.dataset.id);
-
-        });
-
-        this.modal.addEventListener("click", evento => {
-
-            if (evento.target === this.modal) {
-                this.cerrarModal();
-            }
-
-        });
-
     }
+
 
     // INICIAR
     async iniciar() {
 
         this.configurarEventos();
+
+        this.operaciones = new InventarioOperaciones({
+
+            obtenerMateriales: () => this.materiales,
+
+            actualizarInventario: () => this.mostrarInventario()
+
+        });
+
+        this.operaciones.iniciar();
+
+        this.eliminacion = new InventarioEliminar({
+
+            tabla: this.tabla,
+
+            obtenerMateriales: () => this.materiales,
+
+            actualizarInventario: () => this.mostrarInventario()
+
+        });
+
+        this.eliminacion.iniciar();
 
         await this.mostrarInventario();
 

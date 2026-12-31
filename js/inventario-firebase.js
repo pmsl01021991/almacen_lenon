@@ -1,14 +1,5 @@
-
 import { db } from "./firebase-config.js";
-
-import {
-    collection,
-    getDocs,
-    addDoc,
-    doc,
-    updateDoc,
-    serverTimestamp
-} from "https://www.gstatic.com/firebasejs/13.5.0/firebase-firestore.js";
+import { collection, getDocs, addDoc, doc, updateDoc, deleteDoc, serverTimestamp} from "https://www.gstatic.com/firebasejs/13.5.0/firebase-firestore.js";
 
 const coleccionInventario = collection(db, "inventario");
 
@@ -54,4 +45,13 @@ export async function actualizarMaterial(id, datos) {
         observaciones: datos.observaciones.trim() || "—",
         fecha_actualizacion: serverTimestamp()
     });
+}
+
+// ELIMINAR MATERIAL
+export async function eliminarMaterial(id) {
+
+    const referencia = doc(db, "inventario", id);
+
+    return await deleteDoc(referencia);
+
 }

@@ -1,193 +1,94 @@
 
 [
   {
-    "codigo": "EMB-001",
-    "categoria": "Accesorios",
-    "material": "Embudo",
-    "cantidadAnotada": "1 + 5",
-    "unidadAnotada": "Paquete y unidades",
-    "observaciones": "Paquete de 100 unidades y 5 unidades adicionales"
+    "codigo": "PIN-004",
+    "categoria": "Pinturas",
+    "material": "Pintura aluminio fino",
+    "cantidadAnotada": "14",
+    "unidadAnotada": "Galones"
   },
   {
-    "codigo": "AFL-001",
-    "categoria": "Herramientas",
-    "material": "Aflojatodo",
+    "codigo": "PIN-005",
+    "categoria": "Pinturas",
+    "material": "Pintura azul ultramar",
     "cantidadAnotada": "4",
-    "unidadAnotada": "Unidades"
+    "unidadAnotada": "Galones"
   },
   {
-    "codigo": "LAM-001",
-    "categoria": "Iluminación",
-    "material": "Lámpara color ámbar",
+    "codigo": "PIN-006",
+    "categoria": "Pinturas",
+    "material": "Pintura naval",
     "cantidadAnotada": "4",
-    "unidadAnotada": "Unidades"
+    "unidadAnotada": "Galones"
   },
   {
-    "codigo": "LAM-002",
-    "categoria": "Iluminación",
-    "material": "Lámpara color rojo",
-    "cantidadAnotada": "3",
-    "unidadAnotada": "Unidades"
+    "codigo": "PIN-007",
+    "categoria": "Pinturas",
+    "material": "Pintura negra",
+    "cantidadAnotada": "52",
+    "unidadAnotada": "Galones"
   },
   {
-    "codigo": "LAM-003",
-    "categoria": "Iluminación",
-    "material": "Lámpara color blanco",
-    "cantidadAnotada": "3",
-    "unidadAnotada": "Unidades"
+    "codigo": "PIN-008",
+    "categoria": "Pinturas",
+    "material": "Pintura rojo óxido",
+    "cantidadAnotada": "17",
+    "unidadAnotada": "Galones"
   },
   {
-    "codigo": "LAM-004",
-    "categoria": "Iluminación",
-    "material": "Lámpara lateral LED blanca",
-    "cantidadAnotada": "1",
-    "unidadAnotada": "Unidad"
-  },
-  {
-    "codigo": "CIN-012",
-    "categoria": "Iluminación",
-    "material": "Cinta LED",
-    "cantidadAnotada": "1",
-    "unidadAnotada": "Unidad"
-  },
-  {
-    "codigo": "LAM-005",
-    "categoria": "Iluminación",
-    "material": "Lámpara lateral LED roja",
-    "cantidadAnotada": "1",
-    "unidadAnotada": "Unidad"
-  },
-  {
-    "codigo": "LAM-006",
-    "categoria": "Iluminación",
-    "material": "Lámpara color amarillo",
-    "cantidadAnotada": "3",
-    "unidadAnotada": "Unidades"
-  },
-  {
-    "codigo": "PIN-001",
-    "categoria": "Herramientas",
-    "material": "Pinza para tierra",
-    "cantidadAnotada": "1",
-    "unidadAnotada": "Unidad"
-  },
-  {
-    "codigo": "LUZ-001",
-    "categoria": "Iluminación",
-    "material": "Luz cortaviento amarillo",
-    "cantidadAnotada": "116",
-    "unidadAnotada": "Unidades"
-  },
-  {
-    "codigo": "LAM-007",
-    "categoria": "Iluminación",
-    "material": "Lámpara lateral ovalada LED blanca",
-    "cantidadAnotada": "5",
-    "unidadAnotada": "Unidades"
-  },
-  {
-    "codigo": "LAM-008",
-    "categoria": "Iluminación",
-    "material": "Lámpara lateral ovalada LED amarilla",
-    "cantidadAnotada": "3",
-    "unidadAnotada": "Unidades"
-  },
-  {
-    "codigo": "LAM-009",
-    "categoria": "Iluminación",
-    "material": "Lámpara rectangular amarilla",
-    "cantidadAnotada": "3",
-    "unidadAnotada": "Unidades"
-  },
-  {
-    "codigo": "LAM-010",
-    "categoria": "Iluminación",
-    "material": "Lámpara rectangular roja",
-    "cantidadAnotada": "2",
-    "unidadAnotada": "Unidades"
-  },
-  {
-    "codigo": "LUZ-002",
-    "categoria": "Iluminación",
-    "material": "Luz LED amarilla",
-    "cantidadAnotada": "30",
-    "unidadAnotada": "Unidades"
-  },
-  {
-    "codigo": "LUZ-003",
-    "categoria": "Iluminación",
-    "material": "Luz LED roja",
-    "cantidadAnotada": "40",
-    "unidadAnotada": "Unidades"
-  },
-  {
-    "codigo": "ROL-002",
-    "categoria": "Cables",
-    "material": "Rollo de cable rojo",
-    "cantidadAnotada": "4",
-    "unidadAnotada": "Rollos"
-  },
-  {
-    "codigo": "ROL-003",
-    "categoria": "Cables",
-    "material": "Rollo de cable blanco",
-    "cantidadAnotada": "8",
-    "unidadAnotada": "Rollos"
-  },
-  {
-    "codigo": "ROL-004",
-    "categoria": "Cables",
-    "material": "Rollo de cable verde",
-    "cantidadAnotada": "5",
-    "unidadAnotada": "Rollos"
-  },
-  {
-    "codigo": "ROL-005",
-    "categoria": "Cables",
-    "material": "Rollo de cable amarillo",
-    "cantidadAnotada": "2",
-    "unidadAnotada": "Rollos"
-  },
-  {
-    "codigo": "ROL-006",
-    "categoria": "Cables",
-    "material": "Rollo de cable azul",
-    "cantidadAnotada": "3",
-    "unidadAnotada": "Rollos"
-  },
-  {
-    "codigo": "ROL-007",
-    "categoria": "Cables",
-    "material": "Rollo de cable negro",
-    "cantidadAnotada": "1 + 1/2",
-    "unidadAnotada": "Rollos"
-  },
-  {
-    "codigo": "SPR-001",
-    "categoria": "Accesorios",
-    "material": "Sprit blanco",
-    "cantidadAnotada": "11",
-    "unidadAnotada": "Unidades"
-  },
-  {
-    "codigo": "SPR-002",
-    "categoria": "Accesorios",
-    "material": "Sprit negro",
+    "codigo": "PIN-009",
+    "categoria": "Pinturas",
+    "material": "Pintura bermellón",
     "cantidadAnotada": "6",
-    "unidadAnotada": "Unidades"
+    "unidadAnotada": "Galones"
   },
   {
-    "codigo": "SPR-003",
-    "categoria": "Accesorios",
-    "material": "Sprit amarillo",
-    "cantidadAnotada": "4",
-    "unidadAnotada": "Unidades"
+    "codigo": "PIN-010",
+    "categoria": "Pinturas",
+    "material": "Pintura blanca",
+    "cantidadAnotada": "17",
+    "unidadAnotada": "Galones"
   },
   {
-    "codigo": "GUA-001",
-    "categoria": "Protección personal",
-    "material": "Guantes quirúrgicos color verde",
-    "cantidadAnotada": "2",
-    "unidadAnotada": "Cajas"
+    "codigo": "ZIN-001",
+    "categoria": "Pinturas",
+    "material": "Zincromato verde",
+    "cantidadAnotada": "20",
+    "unidadAnotada": "Galones"
+  },
+  {
+    "codigo": "THI-001",
+    "categoria": "Solventes",
+    "material": "Thinner oro",
+    "cantidadAnotada": "15",
+    "unidadAnotada": "Galones"
+  },
+  {
+    "codigo": "MAS-002",
+    "categoria": "Pinturas",
+    "material": "Masilla",
+    "cantidadAnotada": "16",
+    "unidadAnotada": "Galones"
+  },
+  {
+    "codigo": "THI-002",
+    "categoria": "Solventes",
+    "material": "Thinner índigo",
+    "cantidadAnotada": "7.5",
+    "unidadAnotada": "Galones"
+  },
+  {
+    "codigo": "DIS-007",
+    "categoria": "Solventes",
+    "material": "Disolvente poliestireno",
+    "cantidadAnotada": "1",
+    "unidadAnotada": "Galón"
+  },
+  {
+    "codigo": "BAL-001",
+    "categoria": "Gases",
+    "material": "Balón de gas refrigerante 404A",
+    "cantidadAnotada": "7",
+    "unidadAnotada": "Unidades"
   }
 ]
